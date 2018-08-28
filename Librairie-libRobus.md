@@ -1,0 +1,456 @@
+Cette section présente les fonctions disponible dans la librarie LibRobus. 
+
+* [Utilisation de libRobus](#utilisation-de-librobus)
+* [Initialisation libRobus](#initialisation-librobus)
+* [Contrôle des moteurs](#contrôle-des-moteurs)
+* [Contrôle des encodeurs des moteurs](#contrôle-des-encodeurs-des-moteurs)
+* [Commandes audio](#commandes-audio)
+* [Commandes sonar](#commandes-sonar)
+* [Commandes d'affichage sur LCD](#commandes-daffichage-sur-lcd)
+* [Commandes des périphériques sur l'Arduino X](#commandes-des-périphériques-sur-larduino-x)
+* [Commandes de servomoteurs](#commandes-de-servomoteurs)
+* [Commandes de gestion des rappels de fonction](#commandes-de-gestion-des-rappels-de-fonction)
+<br>
+
+## Utilisation de libRobus
+
+Pour utiliser la librairie libRobus il faut l'importer dans votre code. Pour ce faire, assurez-vous d'ajouter le ligne suivante au début de votre code.
+
+` #include <librobus.h> `
+
+
+
+## Initialisation libRobus
+
+Cette sous-section présente la fonction qui permet d'initialiser la libraire libRobus.
+
+#### void BoardInit()
+
+Fonction qui initialise toute les variables utilisé dans la libraire libRobus.
+
+| Entrées  / Sorties | Nom du paramètre | Type | Description |
+|--------|----------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+
+## Contrôle des moteurs
+
+Cette sous-section présente la fonction qui permet de contrôler les deux [moteurs DC](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#moteur-dc) de la plateforme robotique.
+
+#### void MOTOR_SetSpeed(uint8_t id, float speed)
+
+Fonction pour contrôler la vitesse de rotation des deux moteurs DC du robot.
+
+| Entrées  / Sorties | Nom du paramètre | Type | Description |
+|--------|----------|------|-------------|
+| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | speed | float | Direction et amplitude de la commande de PWM entre [-1.0, 1.0] |
+| Sortie | - | void | - |
+<br>
+
+## Contrôle des encodeurs des moteurs
+
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [encodeurs](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#encodeur) des moteurs DC de la plateforme robotique.
+
+#### int32_t ENCODER_Read(uint8_t id)
+
+Fonction pour lire le nombre du compteur de pulses de l'encodeur
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|--------|----------|------|-------------|
+| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Sortie | - | int32_t | Nombre du compteur de pulses |
+<br>
+
+#### int32_t ENCODER_ReadReset(uint8_t id)
+
+Fonction pour réinitialiser le compteur de pulses de l'encodeur
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|--------|----------|------|-------------|
+| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Sortie | - | int32_t | Nombre du compteur de pulses |
+<br>
+
+#### void ENCODER_Reset(uint8_t id)
+
+Fonction pour réinitialisé le compteur de pulses de l'encodeur après avoir lu la valeur de celui-ci
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|---------|---------|------|-------------|
+| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Sortie | - | void | - |
+<br>
+
+## Commandes audio
+
+Cette sous-section présente les fonctions qui permettent d'interagir avec le [lecteur mp3](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lecteur-mp3) de la plateforme robotique.
+
+`Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15)`
+ 
+
+#### void AUDIO_PlayTrack(uint16_t track)
+
+Fonction pour jouer une trame audio
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | track | unint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
+| Sortie | - | void | - |
+<br>
+
+#### void AUDIO_PlayBlocking(uint16_t track)
+
+Fonction pour jouer une trame audio avec blocage (le code reste à l'intérieur de cette fonction tant que la trame n'est pas finie)
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | track | unint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
+| Sortie | - | void | - |
+<br>
+
+#### void AUDIO_Next()
+
+Fonction pour faire jouer la prochaine trame audio
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+#### void AUDIO_PreviousTrack()
+
+Fonction pour faire jouer la trame audio précédente
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+#### void AUDIO_Pause()
+
+Fonction pour mettre la lecture de la trame audio en pause
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+#### void AUDIO_Resume()
+
+Fonction pour reprendre la lecture de la trame audio
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+#### void AUDIO_Stop()
+
+Fonction pour arrêter la lecture de la trame audio
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+#### bool AUDIO_IsFinish()
+
+Fonction pour lire l'état de la lecture de la trame audio
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | bool | Vrai si la trame est finie sinon Faux |
+<br>
+
+#### void AUDIO_SetVolume(float volume)
+
+Fonction pour définir le volume de la lecture audio
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | volume | float | Intensité du son [0.0, 1.0] |
+| Sortie | - | void | - |
+<br>
+
+## Commandes sonar
+
+Cette sous-section présente les fonctions qui permettent d'interagir avec le [sonar SRF04](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique.
+
+#### void SONAR_SetPins(uint8_t echoPin,  uint8_t trigPin)
+
+Fonction pour définir les ports digitaux du sonar
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | echoPin | uint8_t | Numéro du port digital qui lis le sonar |
+| Entrée | trigPin | uint8_t | Numéro du port digital qui active le sonar |
+| Sortie | - | void | - |
+<br>
+
+#### float SONAR_GetRange()
+
+Fonction pour estimer la distance avec le sonar
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | float | Distance estimé (m) |
+<br>
+
+
+## Commandes d'affichage sur LCD
+
+Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD SunStar 2004A](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a) de la plateforme robotique.
+
+#### void DISPLAY_SetCursor(uint8_t row, uint8_t column)
+
+Fonction pour définir la position du curseur sur l'écran LCD
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | row | uint8_t | Index de la rangée [0, 3] |
+| Entrée | col | uint8_t | Index de la colonne [0, 19] |
+| Sortie | - | void | - |
+<br>
+
+#### void DISPLAY_Printf(String msg)
+
+Fonction pour afficher un message sur l'écran LCD
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | msg | string | Message alphanumérique |
+| Sortie | - | void | - |
+<br>
+
+#### void DISPLAY_NewLine()
+
+Fonction pour déplacer le curseur sur une nouvelle ligne sur l'écran LCD
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+
+#### void DISPLAY_Clear()
+
+Fonction pour réinitialisé l'écran LCD
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+
+## Commandes des périphériques sur l'Arduino X
+
+Cette sous-section présente les fonctions qui permettent d'interagir avec les différents périphériques intégré dans la plateforme Robus.  Voici la liste des périphériques : 
+
+* Le [capteur de courant](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+
+* Le [capteur de tension](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+
+* L'[avertisseur sonore](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+
+* Le [détecteur de tension de batterie basse](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+
+* Les [pare-chocs](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+
+* Les [capteurs infrarouges](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a).
+<br>
+
+#### float AX_GetVoltage()
+
+Fonction pour lire la tension à l'entrée de l'Arduino X
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | float | Tension (V) |
+<br>
+
+#### float AX_GetCurrent()
+
+Fonction pour lire le courant à l'entrée de l'Arduino X
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | float | courant (A) |
+<br>
+
+#### void AX_BuzzerON()
+
+Fonction pour activer l'avertisseur sonore 
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+#### void AX_BuzzerON(uint32_t freq)
+
+Fonction pour moduler l'avertisseur sonore à une fréquence précise
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | freq | uint32_t | Fréquence de modulation (onde carré avec rapport cyclique de 50%) |
+| Sortie | - | void | - |
+<br>
+
+#### void AX_BuzzerON(uint32_t freq, uint64_t duration)
+
+Fonction pour moduler l'avertisseur sonore à une fréquence précise pendant un temps précis
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | freq | uint32_t | Fréquence de modulation (onde carré avec rapport cyclique de 50%) |
+| Entrée | duration | uint64_t | Temp total où l'avertisseur sonore est actif (ms) |
+| Sortie | - | void | - |
+<br>
+
+#### void AX_BuzzerOFF()
+
+Fonction pour arrêter l'avertisseur sonore
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>
+
+#### bool AX_IsLowBat()
+
+Fonction pour lire l'état de l'indicateur de tension de batterie basse
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | bool | Vrai si la tension de la batterie est critiquent basse, sinon Faux |
+<br>
+
+#### bool AX_IsBumper(uint8_t id)
+
+Fonction pour lire l'état d'un pare-choc
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du pare-choc (Gauche:0, Droit:1, Avant:2, Arrière:3) |
+| Sortie | - | bool | Vrai si le pare-choc est pressé, sinon Faux |
+<br>
+
+#### uint16_t AX_ReadIR(uint8_t id) 
+
+Fonction pour lire les données brutes du capteur infrarouge
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du module infrarouge [0, 3]|
+| Sortie | - | uint16_t | Donnée brute sur 16bits |
+<br>
+
+## Commandes de servomoteurs
+
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [servomoteurs](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#servomoteur) de la plateforme robotique.
+<br>
+
+#### void SERVO_Enable(uint8_t id)
+
+Fonction pour activer un servomoteur
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du servomoteur [0, 1]|
+| Sortie | - | void | - |
+<br>
+
+#### void SERVO_Disable(uint8_t id)
+
+Fonction pour désactiver un servomoteur
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du servomoteur [0, 1]|
+| Sortie | - | void | - |
+<br>
+
+#### void SERVO_SetAngle(uint8_t id, uint8_t angle)
+
+Fonction pour définir l'angle désiré d'un servomoteur
+
+`Il est à noter que ce servomoteur doit avoir été préalablement activé`
+
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du servomoteur [0, 1]|
+| Entrée | angle | uint8_t | Angle du servomoteur en degrés [0, 180]|
+| Sortie | - | void | - |
+<br>
+
+## Commandes de gestion des rappels de fonction
+
+Cette sous-section présente les fonctions qui permettent d'interagir avec des rappels de fonctions. Ceux-ci sont utilisé pour faire exécuter des fonctions un nombre de fois défini à un interval spécifié à l'aide d'une horloge logiciel.
+<br>
+
+#### void SOFT_TIMER_SetCallback(uint8_t id, void (*func)())
+
+Fonction pour attaché une fonction à un rappel de fonction.
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du rappel de fonction |
+| Entrée | (*func)() | void | Fonction qui sera attaché au rappel de fonction |
+| Sortie | - | void | - |
+<br>
+
+#### void SOFT_TIMER_SetDelay(uint8_t id, unsigned long delay)
+
+Fonction qui défini le délais entre les rappels d'une fonction.
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du rappel de fonction |
+| Entrée | delay | unsigned long | Délais entre les appels de la fonction (ms)|
+| Sortie | - | void | - |
+<br>
+
+#### void SOFT_TIMER_SetRepetition(uint8_t id, int32_t nrep)
+
+Fonction qui défini le nombre de fois que la fonction sera appelé.
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du rappel de fonction |
+| Entrée | nrep | uint32_t | Nombre de rappel de la fonction (si la valeur est de -1 la fonction sera appelé à l'infini) |
+| Sortie | - | void | - |
+<br>
+
+#### void SOFT_TIMER_Enable(uint8_t id)
+
+Fonction qui démarre un rappel de fonction.
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du rappel de fonction |
+| Sortie | - | void | - |
+<br>
+
+#### void SOFT_TIMER_Disable(uint8_t id)
+
+Fonction qui arrête un rappel de fonction.
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Index du rappel de fonction |
+| Sortie | - | void | - |
+<br>
+
+#### void SOFT_TIMER_Update()
+
+Fonction qui appel les rappels de fonctions.
+
+`Cette fonction doit être appelé dans la fonction "loop" du code Arduino`
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
+<br>

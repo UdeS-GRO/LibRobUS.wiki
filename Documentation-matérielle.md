@@ -1,0 +1,120 @@
+Cette section présente les diférents composants qu'ils vous est possible d'utiliser dans le projet. La plupart des capteurs et actionneurs présentés ci-dessous ont une fiche technique. Vous pouvez facilement la trouver en recherchant le numéro de pièce dans un moteur de recherche avec le mot « datasheet », ou encore « application note ». Assurez-vous de bien la comprendre, car on y trouve une grande quantité d’informations permettant de faire fonctionner les dispositifs, et aussi certaines spécifications importantes qui peuvent nous aider à prévoir certains problèmes. 
+
+Voici la liste des compsants : 
+
+Capteurs : 
+* [Encodeur](#encodeur)
+* [Capteur de distance GP2D12/GP2Y0A21YK0F](#capteur-de-distance-gp2d12/gp2y0a21yk0f)
+* [Sonar SRF04](#sonar-srf04)
+* [Par-choc interrupteur](#par-choc-interrupteur)
+* [Senseur pyroélectrique](#senseur-pyroélectrique)
+* [Compas électronique](#compas-électronique)
+* [Senseur de flexion](#senseur-de-flexion)
+* [Accéléromètre](#accéléromètre)
+* [Photorésistance](#photorésistance)
+* [Senseur de position de machine à boule](#senseur-de-position-de-machine-à-boule)
+
+Actionneurs : 
+* [Servomoteur](#servomoteur)
+* [Moteur DC](#moteur-dc)
+* [Piston électrique](#piston-électrique)
+* [Diode électroluminescent (DEL)](#diode-électroluminescent)
+* [Matrice de DEL](#matrice-de-del)
+* [Haut parleur](#haut-parleur)
+
+Interfaces:
+* [Lecteur mp3](#lecteur-mp3)
+* [Bluetooth](#bluetooth)
+* [Écran LCD SunStar 2004A](#lcd-sunstar-2004a)
+
+## Capteurs
+### Encodeur
+
+Les monteur ont des encodeur intégré qui sont des encodeur le quadrature (qui permette de lire le sens de la rotation). Sur la carte Arduino X il y a des chip qui sont des compteurs d'impulsion. La fonction encoder_read() va lire ces compteur. 
+
+### Capteur de distance GP2D12/GP2Y0A21YK0F
+
+Le GP2D12 est un télémètre infrarouge qui possède un porté de 10 cm à 80 cm. Une del infrarouge situé sur le GP2D12 envoi une onde infrarouge qui sera capter par le capteur lors de son retour. La distance est déterminer en fonction de la puissance du signal recut lors de retour. Le capteur du GP2D12 génère une tension en fonction de la puissance de l'onde recut, cette tension est lu par l'Ardunio pour définir une distance. 
+
+Pour utilisé le GP2D12, vous n'avez qu'à le connecter dans un port analogique de l'Arduino et utilisé la fonction ANALOG_read() de la librairie d'Arduino.
+
+### Sonar SRF04
+
+Un sonar émet une impulsion sonore qui sera capter à ce retour. La différence de temp entre l'émission et la capture détermine la distance. Le sonar fournis avec votre plateforme est le sonar SRF04 de Devantech. Ce Sonar à une porté de 3cm à 3m. Il est d'ailleurs important de noter que ce Sonar consomme beaucoup plus d'énergie que le GP2D12.
+
+Pour des informations supplémentaires, n’hésitez pas à consulter le site http://www.robot-electronics.co.uk/htm/srf04tech.htm.
+
+
+### Par-choc interrupteur
+
+Votre plateforme robotique possède quatre par-choc interrupteur ( avant, arrière, droit et gauche). Ce sont des interrupteur relié à un source 5v et qui sont directement connecter dans un port digital de l'Ardiuno. Ces interrupteurs permettent de savoir si le robot est en contact avec un obstacle. Pour les utilisés, référé-vous à la section [Commandes des périphériques sur l'Arduino X](https://github.com/JeanSlauzon/LibRobus/wiki/Librairie-libRobus#commandes-des-périphériques-sur-larduino-x).
+
+### Senseur pyroélectrique
+
+Ce type de capteur est utiliser pour determiner la chaleur. On peut facilement le brancher à une entrée analogique. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
+
+### Compas électronique
+
+Capteur qui permet de déterminer la direction du champ magnétique terrestre (nord). Peut être utiliser pour aider lors de la navigation du robot, car il permet de déterminer la direction/orientation du robot. Son interfaçage dépend du modèle. Il peut facilement être perturbé par les différents champs magnétiques présents dans notre environnement, comme les haut-parleurs, moteurs et grands objets de métal (plancher, calorifère).
+
+### Senseur de flexion
+
+Ce capteur est un élément résistait qui change sa valeur de résistivité en fonction de la déformation qu'il subit. Ce type de capteur est couramment utilisé pour faire des pare-chocs flexible. En le combinant avec une alimentation et une seconde résistance, on peut le brancher à une entrée analogique pour en lire la valeur.
+
+### Accéléromètre
+
+Ce type de capteur détermine les accélération dans plusieurs directions, mais ne détecte pas les vitesses
+constantes. Le nombre d’axes varie selon le modèle ainsi que la façon de s’y interfacer.
+
+### Photorésistance
+
+Ces résistances ont une valeur qui varie en fonction de la lumière présente. En les combinant avec une alimentation et une seconde résistance, on peut les brancher à une entrée analogique pour en lire la valeur.
+
+### Senseur de position de machine à boule
+
+Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact électrique entre ses pattes.
+
+<br>
+
+## Actionneurs
+
+### Servomoteur
+
+Ce type d'actuateur est un moteur DC qui est lui-même asservit en angle. Ce type de moteur est très précis et souvent utilisé dans des applications qui demande beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement (souvent un peu plus). Cependant, pour maintenir l’angle, ils consomment un fort courant. Vous pouvez les désactiver, et ainsi arrêter leur consommation. Cependant, à
+partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Ils n’ont donc pas besoin de pont en H pour fonctionner. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant. Il utilise des réducteur mécanique (engrenage) pour augmenter ca puissance. Pour l'utiliser, référez-vous à la section [Commandes de servomoteurs](https://github.com/JeanSlauzon/LibRobus/wiki/Librairie-libRobus#commandes-de-servomoteurs)
+
+### Moteur DC
+
+Ce type de moteur est dans votre plateforme robotique pour déplacé celle-ci. Ces moteurs sont peu couteux, fonctionne en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Il fait toutefois faire attention car le courant est proportionnel au couple. De plus, en inversant la polarité de la tension on inverse ainsi le sens de rotation du moteur. Pour plus d'information référé vous à la section sur [Pont en H](https://github.com/JeanSlauzon/LibRobus/wiki/Utilisation-de-ROBUS#pont-en-h). 
+
+### Piston électrique
+
+Cet actionneur linéaire permet de déplacer une charge en translation (de la meme manière qu'un piston pneumatique). Ce dispositif consomme beaucoup courant, il faut donc penser à amplifier la sortie digitale qu’on utilise. Son utilisation est limitée du fait qu'il ne s’étire pas automatiquement.
+
+### Diode électroluminescent (DEL)
+
+Ceci est un dispositif non-linéaire qui permet au courant de passé dans seulement une direction (comme une diode). De plus, ce dispositif émet de la lumière sur une courte bande d'onde (presque monochromatique). Il est important de s'assuré de controlé le courant qui passe dans le DEL pour ne pas la brulé. Celles-ci s'interface facilement sur une sortie digitale.
+
+### Matrice de DEL
+
+Les matrices de DEL sont des tableaux de DEL qui permettent d’afficher des motifs grossiers en allumant certaines DEL et en laissant les autres éteintes. Leur utilisation est plutôt complexe, car elle exige d’interfacer des transistors et de faire un balayage pour allumer une colonne une ligne à la fois.
+
+### Haut parleur
+
+Cet actuateur permet de généré des signaux sonores à partir de signaux électriques. Vous pouvez utiliser le petit amplificateur déjà disponible sur la carte Robus et brancher seulement un haut-parleur sur ce connecteur. Vous pouvez aussi utiliser votre propre système d’amplification. Pour plus d'information sur la lecture de trame audio, référez-vous à la section [Lecteur mp3](#lecteur-mp3).
+
+### Écran LCD
+
+L'écran LCD permet d'afficher des caractères alphanumérique. Dans le cadre de votre projet vous pouvez utilisé l'écran LCD XXX qui possède XX caractères sur XX lignes. Pour contrôlé cet écran référez-vous aux fonction de la librairies libRobus. 
+
+<br>
+
+## Interfaces
+
+### Lecteur mp3
+
+Cet interface permet de jouer des trames audio sur sa sortie. Il est controller par UART. En utilisant les fonction de la librairie libRobus vous pouvez changer les trames qui seront jouer. Le module du lecteur mp3 fournis une sortie audio non-amplifié (pourrais être utilisé directement avec des écouteurs passif). Un module d'amplification est disponible sur la carte inférieure !!! de Robus.
+
+### Bluetooth
+
+Cet interface permet d'envoyer de l'information par blutooth à tout autre appareil communicant également avec bluetooth. Cela permet de controller votre robot à distance.
