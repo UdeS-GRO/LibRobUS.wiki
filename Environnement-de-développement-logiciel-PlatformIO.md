@@ -7,7 +7,7 @@ L’environnement de programmation PlatformIO est un module des logiciels Visual
 Cette section est séparée de façon suivante: 
 
 * [Installation de PlatformIO sur cle USB](#installation-platformio-cle-usb)
-* [Installation de PlatformIO avec Visual Studio Code](#installation-platformio-visual-studio-code)
+* [Installation de PlatformIO sur votre ordinateur personnel](#installation-platformio-ordinateur-personnel)
 * [Utilisation de PlatformIO](#utilisation)
 * [Utilisation la librairie libRobus](#utilisation-la-librairie-librobus)
 <br>
@@ -16,7 +16,7 @@ Cette section est séparée de façon suivante:
 
 ## Installation PlatformIO - Cle USB
 
-## Installation PlatformIO - Visual Studio Code
+## Installation PlatformIO - Ordinateur personnel
 
 Cette sous-section présente l'installation de platformIO sous les environnements [MacOSX](#macosx) ainsi que [Windows](#windows). Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=atom. 
 
