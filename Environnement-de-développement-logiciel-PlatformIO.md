@@ -1,13 +1,13 @@
 L’environnement de programmation PlatformIO est un module des logiciels Visual Studio Code et ATOM qui intègre tous les éléments nécessaires à la programmation de l’arduino mega 2560. Visual Studio code et ATOM sont un éditeurs de texte qui permettent de travailler avec plusieurs langages de programmation sous plusieurs systèmes d’opération (Windows, Mac OSx, Linux, etc.). PlatformIO est un module qui s’intègre à ces logiciels pour créer un environnement de développement pour différentes cartes de développement tel que les cartes arduino. PlatformeIO sera votre environnement de travail. Le langage utilisé pour la programmation de l’arduino mega 2560 sera le C++, il est à noter que la programmation-objet ne sera toutefois pas abordée dans le cadre du projet.
 
->Le logiciel Visual Studio Code sera disponible sur les postes de l'université.
+>Le logiciel Visual Studio Code ne sera pas disponible sur les postes de l'université.
 
 >Si vous voulez en apprendre d'avantage sur PlatformIO , référez-vous à la documentation disponible en ligne https://docs.platformio.org/en/latest/what-is-platformio.html  
 
 Cette section est séparée de façon suivante: 
 
 * [Installation de PlatformIO avec Visual Studio Code](#installation-platformio-visual-studio-code)
-* [Installation de PlatformIO avec ATOM](#installation-platformio-atom)
+* [Installation de PlatformIO sur cle USB](#installation-platformio-cle-usb)
 * [Utilisation de PlatformIO](#utilisation)
 * [Utilisation la librairie libRobus](#utilisation-la-librairie-librobus)
 <br>
@@ -146,175 +146,8 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 <br>
 
 
-## Installation PlatformIO - ATOM
+## Installation PlatformIO - Cle USB
 
-Cette sous-section présente l'installation de platformIO sous les environnements [MacOSX](#macosx) ainsi que [Windows](#windows). Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=atom. 
-
-> Il est à noter que le logiciel est disponible sur les postes de l’université
-
-### MacOSX
-
-1. Télécharger l'application ATOM : https://atom.io 
-
-<br>
-
-![mac_01](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/mac_01.png)
-
----
-<br>
-
-2. Lancer l'application ATOM (accepter d'ouvrir l'application)
-
-<br>
-
-![mac_02](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/mac_02.png)
-
----
-<br>
-
-3. Ouvrir l'onglet "Preferences" dans la barre menu d'ATOM
-
-<br>
-
-![mac_07](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/mac_07.png)
-
----
-<br>
-
-4. Dans l'onglet "install", recherche le module "platform-ide" et installez-le.
-
-<br>
-
-![mac_09](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/mac_09.png)
-
----
-<br>
-
-5. L'installation prend un bon moment, attendez que le toutes les dépendances soient installées.
-
-> Il se peut que l'installation vous demande d'installer "CLANG" si c'est le cas, référez-vous à la section [Installation CLANG](#installation-clang)
-
-
-<br>
-
-![mac_10](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/mac_10.png)
-
----
-<br>
-
-6. Lorsque l'installation est terminée, redémarrer ATOM tel qu'indiqué.
-
-<br>
-
-![mac_11](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/mac_11.png)
-
----
-<br>
-
-Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation](#utilisation) pour commencer à utiliser le logiciel.
-
----
-<br>
-
-### Windows
-
-1. Télécharger l'application ATOM : https://atom.io 
-
-<br>
-
-![win_03](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_3.png)
-
----
-<br>
-
-2. Installer et lancer l'application ATOM 
-
-<br>
-
-![win_04](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_4.png)
-
----
-<br>
-
-3. Ouvrir l'onglet "Settings" dans le menu "File" d'ATOM
-
-<br>
-
-![mac_06](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_6.png)
-
----
-<br>
-
-4. Dans l'onglet "install", rechercher le module "platform-ide" et installer-le.
-
-<br>
-
-![mac_07](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_7.png)
-
----
-<br>
-
-5. L'installation prend un bon moment, attendez que le toutes les dépendances soient installées.
-
-> Il se peut que l'installation vous demande d'installer "CLANG" si c'est le cas, référez-vous à la section [Installation CLANG](#installation-clang)
-
-<br>
-
-![mac_10](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/mac_10.png)
-
----
-<br>
-
-6. Lorsque l'installation est terminé, redémarrer ATOM tel qu'indiqué.
-
-<br>
-
-![win_12](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_12.png)
-
----
-<br>
-
-Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation](#utilisation) pour commencé à utilisé le logiciel.
-
----
-<br>
-
-### Installation CLANG
-
-Il se peut que CLANG ne soit pas installer sur votre système. Cette section présente la démarche à suivre pour l'installer. Il est important de noter que cette installation est seulement nécessaire si l'installation de PlatformIO (dans les sections précédentes) vous demande de l'installer. Vous devriez donc avoir vu une boite de texte vous demandant d'installer CLANG. Voici la procédure pour procédé à l'installation.
-
-1. Installer CLANG sur votre systeme.
-<br>
-
-![win_8](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_8.png)
-
----
-<br>
-
-2. Cela vous ouvrira un navigateur dans lequel vous devrez choisir le bon logiciel en fonction de votre système d'exploitation (windows 64 bit ou MacOSX).
-<br>
-
-![win_9](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_9.png)
----
-<br>
-
-3. Procédé à l'installation
-<br>
-
-![win_10](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_10.png)
----
-<br>
-
-4. Un invite de commande apparaîtra, sélectionner la et appuyer sur la toucher "entrer" tel qu'indiquer.
-<br>
-
-![win_11](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/win_11.png)
----
-<br>
-
-5. Voilà, CLANG est installé sur votre système, vous pouvez continuer l'installation de platformIO. 
- 
-<br>
 
 
 ## Utilisation
