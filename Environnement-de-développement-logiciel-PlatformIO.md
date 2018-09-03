@@ -28,7 +28,7 @@ Cette sous-section présente l'installation de platformIO sous les environnement
 
 <br>
 
-![mac_01](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/mac_01.png)
+![mac_01](https://github.com/UdeS-GRO/LibRobus-docs/blob/master/Docs/Images/mac_01.png)
 
 ---
 <br>
@@ -37,7 +37,7 @@ Cette sous-section présente l'installation de platformIO sous les environnement
 
 <br>
 
-![mac_02](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/mac_02.png)
+![mac_02](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/mac_02.png)
 
 ---
 <br>
@@ -46,7 +46,7 @@ Cette sous-section présente l'installation de platformIO sous les environnement
 
 <br>
 
-![mac_07](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/mac_07.png)
+![mac_07](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/mac_07.png)
 
 ---
 <br>
@@ -55,7 +55,7 @@ Cette sous-section présente l'installation de platformIO sous les environnement
 
 <br>
 
-![mac_09](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/mac_09.png)
+![mac_09](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/mac_09.png)
 
 ---
 <br>
@@ -66,7 +66,7 @@ Cette sous-section présente l'installation de platformIO sous les environnement
 
 <br>
 
-![mac_10](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/mac_10.png)
+![mac_10](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/mac_10.png)
 
 ---
 <br>
@@ -75,7 +75,7 @@ Cette sous-section présente l'installation de platformIO sous les environnement
 
 <br>
 
-![mac_11](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/mac_11.png)
+![mac_11](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/mac_11.png)
 
 ---
 <br>
@@ -91,7 +91,7 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 <br>
 
-![win_03](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/win_3.png)
+![win_03](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/win_3.png)
 
 ---
 <br>
@@ -100,7 +100,7 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 <br>
 
-![win_04](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/win_4.png)
+![win_04](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/win_4.png)
 
 ---
 <br>
@@ -109,7 +109,7 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 <br>
 
-![mac_06](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/win_6.png)
+![mac_06](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/win_6.png)
 
 ---
 <br>
@@ -118,7 +118,7 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 <br>
 
-![mac_07](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/win_7.png)
+![mac_07](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/win_7.png)
 
 ---
 <br>
@@ -127,7 +127,7 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 <br>
 
-![mac_10](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/mac_10.png)
+![mac_10](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/mac_10.png)
 
 ---
 <br>
@@ -136,7 +136,7 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 <br>
 
-![win_12](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/win_12.png)
+![win_12](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/win_12.png)
 
 ---
 <br>
@@ -158,14 +158,14 @@ Maintenant que platformIO est fonctionnel sur votre poste informatique, cette se
 
 1. Sélectionner l'icône "Home" dans la barre d'outils.
 
-![pio_home](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/pio_home.png)
+![pio_home](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/pio_home.png)
 
 ---
 <br>
 
 2. Sélectionner "New project" ainsi que le type de votre carte (Arduino 2560), puis créer le projet.
 
-![pio_projet](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/pio_projet.png)
+![pio_projet](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/pio_projet.png)
 
 ---
 <br>
@@ -214,14 +214,14 @@ Maintenant que vous avez un projet fonctionnel, vous pouvez programmer votre Ard
 
 1. Sélectionner l'icône "Build", vous devriez voir le mot "success" en vert dans la nouvelle boite d'affichage.
 
-![pio_build](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/pio_build.png)
+![pio_build](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/pio_build.png)
 
 ---
 <br>
 
 2. Sélectionner l'icône "Upload" pour envoyer votre code sur l'Arduino.
 
-![pio_upload](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/pio_upload.png)
+![pio_upload](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/pio_upload.png)
 
 ---
 <br>
@@ -232,14 +232,14 @@ Votre programme devrais être en fonction sur votre Arduino.
 
 * Vous pouvez ouvrir un terminal à même le logiciel. Pour ce faire, sélectionner l'icône "Terminal" dans la barre à outils. 
 
-![pio_terminal](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/pio_terminal.png)
+![pio_terminal](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/pio_terminal.png)
 
 ---
 <br>
 
 * Vous pouvez également ouvrir un moniteur sériel. Celui-ci vous permet de lire la communication provenant de votre Arduino. Cet outils est couramment utilisé pour déterminer votre code. Pour ce faire, sélectionner l'icône "Serial monitor" dans la barre à outils. Il est important de bien ajuster les paramètres de connexions en fonction de votre système. Par défaut le baud rate est de 9600.
 
-![pio_monitor](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/pio_monitor.png)
+![pio_monitor](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/pio_monitor.png)
 
 ---
 <br>
@@ -252,7 +252,7 @@ Cette section présente un guide pour utiliser la librairie libRobus dans votre 
 
 1. Télécharger la librairie [libRobus](https://github.com/JeanSlauzon/LibRobus)
 
-![lib_download](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/lib_download.png)
+![lib_download](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/lib_download.png)
 
 ---
 <br>
@@ -264,7 +264,7 @@ Cette section présente un guide pour utiliser la librairie libRobus dans votre 
 
 3. Copier le repertoire LibRobus dans  le répertoire `lib` de votre projet (vous pouvez simplement faire un "drag and drop"). 
 
-![lib_setup](https://github.com/UdeS-GRO/LibRobus/blob/master/Docs/Images/lib_setup.png)
+![lib_setup](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Docs/Images/lib_setup.png)
 
 ---
 <br>
