@@ -36,7 +36,7 @@ Fonction qui initialise toute les variables utilisé dans la libraire libRobus.
 
 ## Contrôle des moteurs
 
-Cette sous-section présente la fonction qui permet de contrôler les deux [moteurs DC](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#moteur-dc) de la plateforme robotique.
+Cette sous-section présente la fonction qui permet de contrôler les deux [moteurs DC](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#moteur-dc) de la plateforme robotique.
 
 #### void MOTOR_SetSpeed(uint8_t id, float speed)
 
@@ -51,7 +51,7 @@ Fonction pour contrôler la vitesse de rotation des deux moteurs DC du robot.
 
 ## Contrôle des encodeurs des moteurs
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec les [encodeurs](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#encodeur) des moteurs DC de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [encodeurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#encodeur) des moteurs DC de la plateforme robotique.
 
 #### int32_t ENCODER_Read(uint8_t id)
 
@@ -85,7 +85,7 @@ Fonction pour réinitialisé le compteur de pulses de l'encodeur après avoir lu
 
 ## Commandes audio
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec le [lecteur mp3](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lecteur-mp3) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec le [lecteur mp3](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lecteur-mp3) de la plateforme robotique.
 
 `Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15)`
  
@@ -176,7 +176,7 @@ Fonction pour définir le volume de la lecture audio
 
 ## Commandes sonar
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec le [sonar SRF04](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec le [sonar SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique.
 
 #### void SONAR_SetPins(uint8_t echoPin,  uint8_t trigPin)
 
@@ -201,7 +201,7 @@ Fonction pour estimer la distance avec le sonar
 
 ## Commandes d'affichage sur LCD
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD SunStar 2004A](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD SunStar 2004A](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a) de la plateforme robotique.
 
 #### void DISPLAY_SetCursor(uint8_t row, uint8_t column)
 
@@ -248,17 +248,17 @@ Fonction pour réinitialisé l'écran LCD
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec les différents périphériques intégré dans la plateforme Robus.  Voici la liste des périphériques : 
 
-* Le [capteur de courant](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Le [capteur de courant](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
 
-* Le [capteur de tension](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Le [capteur de tension](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
 
-* L'[avertisseur sonore](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* L'[avertisseur sonore](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
 
-* Le [détecteur de tension de batterie basse](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Le [détecteur de tension de batterie basse](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
 
-* Les [pare-chocs](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Les [pare-chocs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
 
-* Les [capteurs infrarouges](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#lcd-sunstar-2004a).
+* Les [capteurs infrarouges](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a).
 <br>
 
 #### float AX_GetVoltage()
@@ -349,7 +349,7 @@ Fonction pour lire les données brutes du capteur infrarouge
 
 ## Commandes de servomoteurs
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec les [servomoteurs](https://github.com/JeanSlauzon/LibRobus/wiki/Documentation-matérielle#servomoteur) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#servomoteur) de la plateforme robotique.
 <br>
 
 #### void SERVO_Enable(uint8_t id)
