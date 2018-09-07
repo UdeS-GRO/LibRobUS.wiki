@@ -18,64 +18,56 @@ Cette section est séparée de façon suivante:
 
 ## Installation PlatformIO - Ordinateur personnel
 
-Cette sous-section présente l'installation de platformIO sous les environnements [MacOSX](#macosx) ainsi que [Windows](#windows). Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=atom. 
+Cette sous-section présente l'installation de platformIO sous les environnements [MacOSX](#macosx) ainsi que [Windows](#windows). Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=vscode. 
 
 > Il est à noter que le logiciel est disponible sur les postes de l’université
 
 ### MacOSX
 
-1. Télécharger l'application ATOM : https://atom.io 
+1. Télécharger l'application Visual Studio Code : https://code.visualstudio.com 
 
 <br>
 
-![mac_01](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/mac_01.png)
+![mac_01](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/vsc_download.png)
 
 ---
 <br>
 
-2. Lancer l'application ATOM (accepter d'ouvrir l'application)
+2. Lancer l'application VSCode (accepter d'ouvrir l'application)
 
 <br>
 
-![mac_02](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/mac_02.png)
+![mac_02](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/vsc_mac_trust.png)
 
 ---
 <br>
 
-3. Ouvrir l'onglet "Preferences" dans la barre menu d'ATOM
+3. Ouvrir l'onglet "Extensions" dans la barre menu de VSCode, rechercher le module "platform-ide".
 
 <br>
 
-![mac_07](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/mac_07.png)
+
+![mac_09](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/vsc_plugin_io.png)
 
 ---
 <br>
 
-4. Dans l'onglet "install", recherche le module "platform-ide" et installez-le.
+4. Sélectionner le module "platform-ide" et installez-le.
 
 <br>
 
-![mac_09](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/mac_09.png)
+
+![mac_07](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/vsc_install_io.png)
 
 ---
 <br>
 
-5. L'installation prend un bon moment, attendez que le toutes les dépendances soient installées.
 
-
-
-<br>
-
-![mac_10](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/mac_10.png)
-
----
-<br>
-
-6. Lorsque l'installation est terminée, redémarrer ATOM tel qu'indiqué.
+6. Lorsque l'installation est terminée, appuyer sur "Reload" pour redémarrer l'environnement de VSCode.
 
 <br>
 
-![mac_11](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/mac_11.png)
+![mac_11](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/vsc_reload.png)
 
 ---
 <br>
