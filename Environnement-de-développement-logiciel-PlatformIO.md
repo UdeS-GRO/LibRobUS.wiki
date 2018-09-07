@@ -20,7 +20,7 @@ Cette section est séparée de façon suivante:
 
 Cette sous-section présente l'installation de platformIO sur votre propre ordinateur. Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=vscode. 
 
-> Il est à noter que l'installation est la même peu importe le système d'exploitation utilisé. Seulement les étapes de téléchargements sont différentes.
+> Il est à noter que l'installation est la même peu importe le système d'exploitation utilisé.
 
 1. Télécharger l'application Visual Studio Code : https://code.visualstudio.com 
 
