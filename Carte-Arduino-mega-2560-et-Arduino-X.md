@@ -36,23 +36,23 @@ Cette section présente en détail la carte arduinoX. Voici le schéma de la car
 
 <br>
 
-![arduinox](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/arduinox.png)
+![arduinox](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/arduinox.png)
  
 1. Connecteurs pour entrées analogiques : Chaque connecteur Grove analogique donne accès à deux ports analogiques du Arduino en plus d’une alimentation 5V et une mise à la masse. Voici un exemple de schéma d’un des connecteurs :  
 	
-![j_19](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/connector_j19.png)
+![j_19](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j19.png)
 
 2. Connecteurs pour entrées numériques : Chaque connecteur Grove numérique donne accès à deux ports numériques du Arduino en plus d’une alimentation 5V et une mise à la masse. Il est à noter que le port digital D2 et D3 peuvent être utilisé pour des interruptions. (https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/) Voici un exemple de schéma électrique d’un des connecteurs : 
 
-![j_16](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/connector_j16.png)
+![j_16](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j16.png)
 
 3. Connecteurs pour communication I2C : Chaque connecteur Grove I2C donne accès aux deux ports numériques du Arduino réservés à la communication I2C (SCL et SDA). Une alimentation (5V ou 3V) ainsi qu’une mise à la masse est aussi disponible. Les signaux numériques provenant des connecteurs 3.3V sont remis aux niveaux logique 5V dans un tampon bidirectionnel. Pour plus d’information sur le protocole de communication I2C, cliquer ici (lien wikipedia de I2C). Voici un exemple de schéma électrique : 
 
-![j_10](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/connector_j10.png)
+![j_10](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j10.png)
 
 4. Connecteurs pour communication UART : Chaque connecteur GroveUART donne accès à deux ports numériques du Arduino réservés à la communication UART (RX1-4 et TX1-4). Une alimentation (5V ou 3V) ainsi qu’une mise à la masse est aussi disponible. Les signaux numériques provenant des connecteurs 3.3V sont remis aux niveaux logique 5V dans un tampon unidirectionnel. Pour plus d’information sur le protocole de communication UART, cliquer ici (lien wikipedia de I2C). Voici un exemple de schéma électrique : 
 
-![j_14](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/connector_j14.png)
+![j_14](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j14.png)
 
 5. Connecteur boutons (J22): Ce connecteur à 5 pins permet d’interfacer la sortie des 5 boutons poussoir plus haut. Il suffit de connecter un fil du connecteur vers une entrée (libre) numérique ou analogique du Arduino.
 
@@ -60,7 +60,7 @@ Cette section présente en détail la carte arduinoX. Voici le schéma de la car
 
 7. Boutons : il s’agit de 5 boutons poussoir pouvant être interfacer avec le Arduino par le connecteur J22. Voici le schéma électrique pour l’un des boutons poussoir : 
 
-![j_22](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/connector_j22.png)
+![j_22](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j22.png)
 
 8. Circuit de conversions numérique à analogique : Ce circuit n’est pas soudé sur votre carte.
 
@@ -70,7 +70,7 @@ Cette section présente en détail la carte arduinoX. Voici le schéma de la car
 
 11. DELs rouges : Il s’agit de 4 circuits de DELs pouvant être contrôlés par une tension numérique 5V. Voici le schéma d’un des circuits : 
 
-![j_23](https://github.com/JeanSlauzon/LibRobus/blob/master/Docs/Images/connector_j23.png)
+![j_23](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j23.png)
 
 12. Connecteurs pour contrôleur de moteur : Ces deux connecteurs permettent d’interfacer la carte Arduino aux contrôleurs de moteur à courant continu. Deux signaux de contrôle sont présents sur les 2 pins numériques, soit le signal de direction et le signal de PWM. Ces signaux permettront de contrôler un pont en H et ultimement un moteur. Une alimentation 5V et une mise à la masse sont aussi nécessaire pour aliment le contrôleur. 
 
@@ -91,7 +91,6 @@ Cette section présente en détail la carte arduinoX. Voici le schéma de la car
 20. Indicateur de sous-alimentation : DEL bleu s’allumant lorsque la plateforme est en trop basse tension pour la batterie. (« Low battery »).
 
 21. Indicateur sonore piézoélectrique : Un indicateur sonore s’activant quand il y a un (« Low battery »). Peut aussi être contrôlé par le Arduino.
-
 
 
 
