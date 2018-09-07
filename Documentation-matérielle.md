@@ -47,7 +47,7 @@ Pour des informations supplémentaires, n’hésitez pas à consulter le site ht
 
 ### Par-choc interrupteur
 
-Votre plateforme robotique possède quatre par-choc interrupteur ( avant, arrière, droit et gauche). Ce sont des interrupteur relié à un source 5v et qui sont directement connecter dans un port digital de l'Ardiuno. Ces interrupteurs permettent de savoir si le robot est en contact avec un obstacle. Pour les utilisés, référé-vous à la section [Commandes des périphériques sur l'Arduino X](https://github.com/JeanSlauzon/LibRobus/wiki/Librairie-libRobus#commandes-des-périphériques-sur-larduino-x).
+Votre plateforme robotique possède quatre par-choc interrupteur ( avant, arrière, droit et gauche). Ce sont des interrupteur relié à un source 5v et qui sont directement connecter dans un port digital de l'Ardiuno. Ces interrupteurs permettent de savoir si le robot est en contact avec un obstacle. Pour les utilisés, référé-vous à la section [Commandes des périphériques sur l'Arduino X](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-des-périphériques-sur-larduino-x).
 
 ### Senseur pyroélectrique
 
@@ -81,11 +81,11 @@ Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact éle
 ### Servomoteur
 
 Ce type d'actuateur est un moteur DC qui est lui-même asservit en angle. Ce type de moteur est très précis et souvent utilisé dans des applications qui demande beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement (souvent un peu plus). Cependant, pour maintenir l’angle, ils consomment un fort courant. Vous pouvez les désactiver, et ainsi arrêter leur consommation. Cependant, à
-partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Ils n’ont donc pas besoin de pont en H pour fonctionner. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant. Il utilise des réducteur mécanique (engrenage) pour augmenter ca puissance. Pour l'utiliser, référez-vous à la section [Commandes de servomoteurs](https://github.com/JeanSlauzon/LibRobus/wiki/Librairie-libRobus#commandes-de-servomoteurs)
+partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Ils n’ont donc pas besoin de pont en H pour fonctionner. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant. Il utilise des réducteur mécanique (engrenage) pour augmenter ca puissance. Pour l'utiliser, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs)
 
 ### Moteur DC
 
-Ce type de moteur est dans votre plateforme robotique pour déplacé celle-ci. Ces moteurs sont peu couteux, fonctionne en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Il fait toutefois faire attention car le courant est proportionnel au couple. De plus, en inversant la polarité de la tension on inverse ainsi le sens de rotation du moteur. Pour plus d'information référé vous à la section sur [Pont en H](https://github.com/JeanSlauzon/LibRobus/wiki/Utilisation-de-ROBUS#pont-en-h). 
+Ce type de moteur est dans votre plateforme robotique pour déplacé celle-ci. Ces moteurs sont peu couteux, fonctionne en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Il fait toutefois faire attention car le courant est proportionnel au couple. De plus, en inversant la polarité de la tension on inverse ainsi le sens de rotation du moteur. Pour plus d'information référé vous à la section sur [Pont en H](https://github.com/UdeS-GRO/LibRobUS/wiki/Utilisation-de-ROBUS#pont-en-h). 
 
 ### Piston électrique
 
