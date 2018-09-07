@@ -18,11 +18,9 @@ Cette section est séparée de façon suivante:
 
 ## Installation PlatformIO - Ordinateur personnel
 
-Cette sous-section présente l'installation de platformIO sous les environnements [MacOSX](#macosx) ainsi que [Windows](#windows). Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=vscode. 
+Cette sous-section présente l'installation de platformIO sur votre propre ordinateur. Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=vscode. 
 
-> Il est à noter que le logiciel est disponible sur les postes de l’université
-
-### MacOSX
+> Il est à noter que l'installation est la même peu importe le système d'exploitation utilisé. Seulement les étapes de téléchargements sont différentes.
 
 1. Télécharger l'application Visual Studio Code : https://code.visualstudio.com 
 
@@ -76,69 +74,6 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 ---
 <br>
-
-### Windows
-
-1. Télécharger l'application ATOM : https://atom.io 
-
-<br>
-
-![win_03](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/win_3.png)
-
----
-<br>
-
-2. Installer et lancer l'application ATOM 
-
-<br>
-
-![win_04](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/win_4.png)
-
----
-<br>
-
-3. Ouvrir l'onglet "Settings" dans le menu "File" d'ATOM
-
-<br>
-
-![mac_06](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/win_6.png)
-
----
-<br>
-
-4. Dans l'onglet "install", rechercher le module "platform-ide" et installer-le.
-
-<br>
-
-![mac_07](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/win_7.png)
-
----
-<br>
-
-5. L'installation prend un bon moment, attendez que le toutes les dépendances soient installées.
-
-<br>
-
-![mac_10](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/mac_10.png)
-
----
-<br>
-
-6. Lorsque l'installation est terminé, redémarrer ATOM tel qu'indiqué.
-
-<br>
-
-![win_12](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/win_12.png)
-
----
-<br>
-
-Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation](#utilisation) pour commencé à utilisé le logiciel.
-
----
-<br>
-
-
 
 ## Utilisation
 
