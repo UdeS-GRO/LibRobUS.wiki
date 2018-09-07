@@ -73,7 +73,7 @@ Tel que mentionné précédemment, les moteurs consomment des gros courants (ceu
 Un pont en H permet de fournir une grande puissance dans plusieurs configurations différentes. Cela est notament utile pour permettre au moteur de tourner dans les deux sens a pleine capacité. Le schéma suivant montre un exemple de pont en H. En fermant simultanément deux interrupteurs, le courant passe dans un sens. En fermant les autres interrupteurs, le courant passera en sens inverse, et le moteur tournera également en sens inverse. Il faut s'assurer que les interrupteurs d’un même côté ne soient pas activés en même temps, cela causerait un court-circuit.
 
 
-![Pont-h](https://github.com/UdeS-GRO/LibRobUS/blob/master/Docs/Images/pont_h.png)
+![Pont-h](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/pont_h.png)
 
 
 
