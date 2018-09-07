@@ -72,6 +72,10 @@ Cette sous-section présente l'installation de platformIO sur votre propre ordin
 
 Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation](#utilisation) pour commencer à utiliser le logiciel.
 
+<br>
+
+![mac_12](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/vsc_home_after_install.png)
+
 ---
 <br>
 
