@@ -16,6 +16,53 @@ Cette section est séparée de façon suivante:
 
 ## Installation PlatformIO - Cle USB
 
+L'installation sur la clé USB vous permettra de travailler sur les postes de l'université. Pour ce faire, vous devez avoir une clé USB d'au mois 4Gb pour y installer le logiciel. Nous vous recommandons de renommer votre clé USB "VSCode_UdeS". Voici la procédure pour l'installation : 
+
+
+<br>
+
+1. Télécharger le fichier zip sur votre ordinateur.
+
+img
+
+<br>
+
+2. Il est recommander de formatter votre clé USB ainsi que de la renommer. Le nom "VSCode_UdeS" est recommander.
+
+img
+
+<br>
+
+3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrais ressembler à ceci:
+
+VSCode_Udes (Cle USB)
+|
+|---> Projet_S1
+|---> Readme.txt
+|---> VSCode_UdeS.EXE
+|---> VSCode_Source
+|---> Setup_VSCode_UdeS.EXE
+
+img
+
+<br>
+
+4. Lancer le logiciel "Setup_VSCode_UdeS.EXE" pour préparé l'environnement de la clé USB.
+
+img
+
+<br>
+
+5. Démarrer le programme "VSCode_UdeS". Le logiciel fera la vérification de l'installation. 
+
+img
+
+<br>
+
+6. Voila vous êtes prêt à utiliser VSCode.
+
+<br>
+
 ## Installation PlatformIO - Ordinateur personnel
 
 Cette sous-section présente l'installation de platformIO sur votre propre ordinateur. Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=vscode. 
