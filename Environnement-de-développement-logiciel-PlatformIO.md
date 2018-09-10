@@ -36,11 +36,17 @@ img
 3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrais ressembler à ceci:
 
 VSCode_Udes (Cle USB)
+
 |
+
 |---> Projet_S1
+
 |---> Readme.txt
+
 |---> VSCode_UdeS.EXE
+
 |---> VSCode_Source
+
 |---> Setup_VSCode_UdeS.EXE
 
 img
