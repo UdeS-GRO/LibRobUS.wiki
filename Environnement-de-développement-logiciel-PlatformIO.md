@@ -27,7 +27,7 @@ img
 
 <br>
 
-2. Il est recommander de formatter votre clé USB ainsi que de la renommer. Le nom "VSCode_UdeS" est recommander.
+2. Il est recommander de formatter votre clé USB ainsi que de la renommer. Le nom "VSC" est obligatoire.
 
 img
 
