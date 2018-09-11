@@ -14,7 +14,7 @@ La carte comprend :
 * un connecteur ICSP (In-Circuit Serial Programming)
 * un conencteur USB (Universal Serial Bus)
 
-L'Arduino Mega 2560 fonctionne à l'interne à 5V. Il necessite une tension d'entré de 7-12V qui peut soit provenir d'un bloc d'alimentation externe branché dans le connecteur XXX ou bien du connecteur USB. 
+L'Arduino Mega 2560 fonctionne à l'interne à 5V. Il necessite une tension d'entré de 7-12V qui peut soit provenir d'un bloc d'alimentation externe ou bien du connecteur USB. 
 
 ### Utilisation
 
