@@ -213,7 +213,7 @@ Votre programme devrais être en fonction sur votre Arduino.
 
 ## Utilisation la librairie libRobus
 
-Cette section présente un guide pour utiliser la librairie libRobus dans votre projet. Assurez-vous d'avoir bien [installer PlatformIO](#installation) ainsi que de maîtriser son [utilisation](#utilisation) avant de commencer les étapes qui suivent.
+Cette section présente un guide pour utiliser la librairie libRobus dans votre projet. Assurez-vous d'avoir bien [installer PlatformIO](#installation-platformio---ordinateur-personnel) ainsi que de maîtriser son [utilisation](#utilisation) avant de commencer les étapes qui suivent.
 
 <br>
 
