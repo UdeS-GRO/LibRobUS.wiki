@@ -78,6 +78,46 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 ---
 <br>
 
+
+## Installation PlatformIO - Cle USB
+
+L'installation sur la clé USB vous permettra de travailler sur les postes de l'université. Pour ce faire, vous devez avoir une clé USB d'au mois 4Gb pour y installer le logiciel. Nous vous recommandons de renommer votre clé USB "VSCode_UdeS". Voici la procédure pour l'installation : 
+
+
+<br>
+
+1. Télécharger le fichier .7z sur votre ordinateur. [Lien VSCode_UdeS](https://github.com/UdeS-GRO/LibRobUS/releases/download/1.0/VSCode_UdeS.7z)
+
+![usb_01](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_01.jpg)
+
+
+<br>
+
+2. Il est recommander de formatter votre clé USB ainsi que de la renommer. Le nom "VSC" est obligatoire.
+
+![usb_02](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_02.jpg)
+![usb_03](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_03.jpg)
+<br>
+
+3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrais ressembler à ceci:
+
+
+
+![usb_04](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_04.png)
+
+<br>
+
+
+4. Démarrer le programme "VSCode_UdeS". Le logiciel fera la vérification de l'installation. 
+
+img
+
+<br>
+
+6. Voila vous êtes prêt à utiliser VSCode.
+
+<br>
+
 ## Utilisation
 
 Maintenant que platformIO est fonctionnel sur votre poste informatique, cette section vous présenteras comment utiliser PlatformIO pour faire la [création d'un projet](#creéation-dun-projet) et [programmer votre Arduino](#programmation-de-larduino-mega-2560). Un sommaire des [fonctionnalités de platformIO](#fonctionnalités-de-PlatformIO) est également présenté par la suite.
@@ -138,44 +178,6 @@ void loop()
 ---
 <br>
 
-## Installation PlatformIO - Cle USB
-
-L'installation sur la clé USB vous permettra de travailler sur les postes de l'université. Pour ce faire, vous devez avoir une clé USB d'au mois 4Gb pour y installer le logiciel. Nous vous recommandons de renommer votre clé USB "VSCode_UdeS". Voici la procédure pour l'installation : 
-
-
-<br>
-
-1. Télécharger le fichier .7z sur votre ordinateur. [Lien VSCode_UdeS](https://github.com/UdeS-GRO/LibRobUS/releases/download/1.0/VSCode_UdeS.7z)
-
-![usb_01](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_01.jpg)
-
-
-<br>
-
-2. Il est recommander de formatter votre clé USB ainsi que de la renommer. Le nom "VSC" est obligatoire.
-
-![usb_02](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_02.jpg)
-![usb_03](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_03.jpg)
-<br>
-
-3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrais ressembler à ceci:
-
-
-
-![usb_04](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_04.png)
-
-<br>
-
-
-4. Démarrer le programme "VSCode_UdeS". Le logiciel fera la vérification de l'installation. 
-
-img
-
-<br>
-
-6. Voila vous êtes prêt à utiliser VSCode.
-
-<br>
 
 
 ### Programmation de l'Arduino mega 2560
