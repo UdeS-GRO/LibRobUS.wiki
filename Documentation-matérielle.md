@@ -109,7 +109,7 @@ Cet actuateur permet de généré des signaux sonores à partir de signaux élec
 
 ### Lecteur mp3
 
-Cet interface permet de jouer des trames audio sur sa sortie. Il est controller par UART. En utilisant les fonction de la librairie libRobus vous pouvez changer les trames qui seront jouer. Le module du lecteur mp3 fournis une sortie audio non-amplifié (pourrais être utilisé directement avec des écouteurs passif). Un module d'amplification est disponible sur la carte inférieure !!! de Robus.
+Cet interface permet de jouer des trames audio sur sa sortie. Il est controller par UART. En utilisant les fonction de la librairie libRobus vous pouvez changer les trames qui seront jouer. Le module du lecteur mp3 fournis une sortie audio non-amplifié (pourrais être utilisé directement avec des écouteurs passif). Un module d'amplification est disponible sur la carte inférieure d'entré-sortie de Robus.
 
 ### Bluetooth
 
