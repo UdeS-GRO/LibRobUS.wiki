@@ -103,9 +103,9 @@ Les matrices de DEL sont des tableaux de DEL qui permettent d’afficher des mot
 
 Cet actuateur permet de généré des signaux sonores à partir de signaux électriques. Vous pouvez utiliser le petit amplificateur déjà disponible sur la carte Robus et brancher seulement un haut-parleur sur ce connecteur. Vous pouvez aussi utiliser votre propre système d’amplification. Pour plus d'information sur la lecture de trame audio, référez-vous à la section [Lecteur mp3](#lecteur-mp3).
 
-### Écran LCD
+### Écran LCD SunStar 2004A
 
-L'écran LCD permet d'afficher des caractères alphanumérique. Dans le cadre de votre projet vous pouvez utilisé l'écran LCD XXX qui possède XX caractères sur XX lignes. Pour contrôlé cet écran référez-vous aux fonction de la librairies libRobus. 
+L'écran LCD permet d'afficher des caractères alphanumérique. Dans le cadre de votre projet vous pouvez utilisé l'écran LCD SunStar 2004A qui possède 20 caractères sur 04 lignes. Pour contrôlé cet écran référez-vous aux fonction de la librairies libRobus. 
 
 <br>
 
