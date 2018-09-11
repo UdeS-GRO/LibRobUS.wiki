@@ -81,7 +81,7 @@ Voilà, PlatformIO est installé, vous pouvez passer à la section [Utilisation]
 
 ## Installation PlatformIO - Cle USB
 
-L'installation sur la clé USB vous permettra de travailler sur les postes de l'université. Pour ce faire, vous devez avoir une clé USB d'au mois 4Gb pour y installer le logiciel. Nous vous recommandons de renommer votre clé USB "VSCode_UdeS". Voici la procédure pour l'installation : 
+L'installation sur la clé USB vous permettra de travailler sur les postes de l'université. Pour ce faire, vous devez avoir une clé USB d'au mois 4Gb pour y installer le logiciel. Voici la procédure pour l'installation : 
 
 
 <br>
