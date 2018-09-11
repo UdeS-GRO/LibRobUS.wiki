@@ -108,13 +108,7 @@ L'installation sur la clé USB vous permettra de travailler sur les postes de l'
 <br>
 
 
-4. Démarrer le programme "VSCode_UdeS". Le logiciel fera la vérification de l'installation. 
-
-img
-
-<br>
-
-6. Voila vous êtes prêt à utiliser VSCode.
+4. Démarrer le programme "VSCode_UdeS". Le logiciel fera la vérification de l'installation. Voila vous êtes prêt à utiliser VSCode.
 
 <br>
 
