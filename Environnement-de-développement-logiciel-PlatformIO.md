@@ -6,8 +6,8 @@ L’environnement de programmation PlatformIO est un module des logiciels Visual
 
 Cette section est séparée de façon suivante: 
 
-* [Installation de PlatformIO sur votre ordinateur personnel](#installation-platformio-ordinateur-personnel)
-* [Installation de PlatformIO sur cle USB](#installation-platformio-cle-usb)
+* [Installation de PlatformIO sur votre ordinateur personnel](#installation-platformio---ordinateur-personnel)
+* [Installation de PlatformIO sur cle USB](#installation-platformio---cle-usb)
 * [Utilisation de PlatformIO](#utilisation)
 * [Utilisation la librairie libRobus](#utilisation-la-librairie-librobus)
 <br>
