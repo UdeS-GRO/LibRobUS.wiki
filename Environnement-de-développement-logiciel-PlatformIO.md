@@ -21,7 +21,7 @@ L'installation sur la clé USB vous permettra de travailler sur les postes de l'
 
 <br>
 
-1. Télécharger le fichier zip sur votre ordinateur. [Lien](https://github.com/UdeS-GRO/LibRobUS/releases/download/1.0/VSCode_UdeS.7z)
+1. Télécharger le fichier zip sur votre ordinateur. [Lien VSCode_UdeS](https://github.com/UdeS-GRO/LibRobUS/releases/download/1.0/VSCode_UdeS.7z)
 
 img
 
