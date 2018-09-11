@@ -160,19 +160,7 @@ L'installation sur la clé USB vous permettra de travailler sur les postes de l'
 
 3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrais ressembler à ceci:
 
-VSCode_Udes (Cle USB)
 
-|
-
-|---> Projet_S1
-
-|---> Readme.txt
-
-|---> VSCode_UdeS.EXE
-
-|---> VSCode_Source
-
-|---> Setup_VSCode_UdeS.EXE
 
 ![usb_04](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_04.png)
 
