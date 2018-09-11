@@ -97,6 +97,7 @@ L'installation sur la clé USB vous permettra de travailler sur les postes de l'
 
 ![usb_02](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_02.jpg)
 ![usb_03](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_03.jpg)
+
 <br>
 
 3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrais ressembler à ceci:
