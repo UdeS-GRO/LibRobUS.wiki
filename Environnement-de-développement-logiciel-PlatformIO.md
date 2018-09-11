@@ -115,7 +115,7 @@ L'installation sur la clé USB vous permettra de travailler sur les postes de l'
 
 ## Utilisation
 
-Maintenant que platformIO est fonctionnel sur votre poste informatique, cette section vous présenteras comment utiliser PlatformIO pour faire la [création d'un projet](#creéation-dun-projet) et [programmer votre Arduino](#programmation-de-larduino-mega-2560). Un sommaire des [fonctionnalités de platformIO](#fonctionnalités-de-PlatformIO) est également présenté par la suite.
+Maintenant que platformIO est fonctionnel sur votre poste informatique, cette section vous présenteras comment utiliser PlatformIO pour faire la [création d'un projet](#cr%C3%A9ation-dun-projet) et [programmer votre Arduino](#programmation-de-larduino-mega-2560). Un sommaire des [fonctionnalités de platformIO](#fonctionnalités-de-PlatformIO) est également présenté par la suite.
 
 <br>
 
