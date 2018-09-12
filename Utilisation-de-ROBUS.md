@@ -16,14 +16,7 @@ Lorsque vous avez terminé de faire l'assemblage de votre plateforme robotique, 
 
 Voici la séquence à suivre pour déployer le code de test sur votre Arduino. Pour l'utilisation de PlatformIO, vous référer à la section [utilisation platformIO](https://github.com/UdeS-GRO/LibRobUS/wiki/Environnement-de-d%C3%A9veloppement-logiciel-PlatformIO#utilisation).
 
-* Télécharger le code de test (Lien vers code de test). 
-* Avec platformIO se créer un projet vierge (le nom du projet n'est pas important).
-* Compiler une première fois le projet vide («Build»).
-* Avec votre navigateur de fichier, allez dans le répertoire de ce nouveau projet.
-* Activer la vue des fichiers cachés (Sequennce win et mac).
-* Aller dans le répertoire cache.
-* Glisser le code de test dans le répertoire (assurez-vous d'écraser celui déjà existant).
-* Retourner sur platformIO et appuyé sur le bouton «upload».
+À faire
 
 Voilà, le code de test est présentement sur votre Arduino. Vous pouvez passer à la prochaine section pour tester votre robot.
 
