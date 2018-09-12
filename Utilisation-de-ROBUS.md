@@ -1,46 +1,10 @@
 Cette section présente les informations de base nécessaire pour contrôler son robot avec la libraire LibRobus. Ceci est un guide générique qui utilise des fonctions de la librairie LibRobus qui sont présentées dans la section [Librarie libRobus](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus). Cette section est séparée dans les sous-sections suivantes : 
 
-* [Première utilisation](#première-utilisation)
 * [Déplacement](#déplacement)
 * [Asservissement](#asservissement)
 * [Moteurs](#moteurs)
 * [Pont en H](#pont-en-h)
 * [Signaux de contrôle PWM](#signaux-de-contrôle-pwm)
-
-
-## Première utilisation
-
-Lorsque vous avez terminé de faire l'assemblage de votre plateforme robotique, vous pouvez commencer à faire les premiers tests avec celle-ci. Cette section présente le déploiement ainsi que l'utilisation du code de test (LIEN VERS CODE DE TEST). Ce code permet de tester les fonctionnalités de base de votre robot tout en vous permettant de vous familiariser avec celui-ci.
-
-### Déploiement du code de test
-
-Voici la séquence à suivre pour déployer le code de test sur votre Arduino. Pour l'utilisation de PlatformIO, vous référer à la section [utilisation platformIO](https://github.com/UdeS-GRO/LibRobUS/wiki/Environnement-de-d%C3%A9veloppement-logiciel-PlatformIO#utilisation).
-
-À faire
-
-Voilà, le code de test est présentement sur votre Arduino. Vous pouvez passer à la prochaine section pour tester votre robot.
-
-
-
-
-### Utilisation du code de test
-
-Premièrement, vous devez ouvrir un moniteur série (lien vers image prise de courant) et choisir le port correspondant à votre Arduino ainsi que la bonne vitesse de transmission (9600). Cela vous permettra de voir les sorties de l'Arduino. À chaque seconde l'état de plusieurs capteurs de robus est transmis sur ce port vous permettant ainsi de valider leur fonctionnement. Les encodeurs devraient rester à 0 tant que votre robot ne se déplace pas. !!! Important si vous ne voyer aucun message dans le moniteur sériel ces probablement parce que ce n'est pas le bon logiciel qui à été télévisé sur votre Arduino. Retourner à la section précédente et réessayer.
-
->Le programme peut être redémarré à tout moment en appuyant sur le bouton "reset" de la carte Arduino X. Cela redémarre l'Arduino.
-
-Par la suite, vous allez tester les moteurs, leurs directions, leurs encodeurs ainsi que les pare-choc. 
-
-* En appuyant sur le par-choc arrière, le robot devrait se déplacer vers l'avant pendant 1/4 de seconde. L'état des encodeurs sur le port série (visualisé par le moniteur série) devrait avoir changé (puisque les moteurs ne sont pas asservis, il est normal que les valeurs d'encodeur soient différentes, voir section [asservissement](#asservissement).). 
-
-* En appuyant sur le par-choc avant, le robot devrait se déplacer vers l'arrière.
-
-* En appuyant sur le par-choc de gauche, le robot devrait tourner dans le sens antihoraire.
-
-* En appuyant sur le par-choc de droite, le robot devrait tourner dans le sens horaire.
-
-
-Avant de programmer vos propres codes, il est important de s'assurer que les tests ci-dessus fonctionnent bien.
 
 
 ## Déplacement
