@@ -1,4 +1,4 @@
-Cette section présente les informations de base nécessaire pour contrôler sont robot avec la libraire LibRobus. Ceci est un guide générique qui utilise des fonctions de la librairie LibRobus qui sont présentées dans la section [Librarie libRobus](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus). Cette section est séparée dans les sous-sections suivantes : 
+Cette section présente les informations de base nécessaire pour contrôler son robot avec la libraire LibRobus. Ceci est un guide générique qui utilise des fonctions de la librairie LibRobus qui sont présentées dans la section [Librarie libRobus](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus). Cette section est séparée dans les sous-sections suivantes : 
 
 * [Première utilisation](#première-utilisation)
 * [Déplacement](#déplacement)
@@ -14,40 +14,40 @@ Lorsque vous avez terminé de faire l'assemblage de votre plateforme robotique, 
 
 ### Déploiement du code de test
 
-Voici la séquence à suivre pour deployer le code de test sur votre Arduino. Pour l'utilisation de PlatformIO, vous référer à la section [utilisation platformIO](https://github.com/UdeS-GRO/LibRobUS/wiki/Environnement-de-d%C3%A9veloppement-logiciel-PlatformIO#utilisation).
+Voici la séquence à suivre pour déployer le code de test sur votre Arduino. Pour l'utilisation de PlatformIO, vous référer à la section [utilisation platformIO](https://github.com/UdeS-GRO/LibRobUS/wiki/Environnement-de-d%C3%A9veloppement-logiciel-PlatformIO#utilisation).
 
 * Télécharger le code de test (Lien vers code de test). 
-* Avec platformIO ce créer un projet vierge (le nom du projet n'est pas important).
-* Compiler un première fois le projet vide («Build»).
-* Avec votre navigateur de fichier, allez dans le repertoire de ce nouveau projet.
-* Activé la vue des fichier caché (Sequennce win et mac).
+* Avec platformIO se créer un projet vierge (le nom du projet n'est pas important).
+* Compiler une première fois le projet vide («Build»).
+* Avec votre navigateur de fichier, allez dans le répertoire de ce nouveau projet.
+* Activer la vue des fichiers cachés (Sequennce win et mac).
 * Aller dans le répertoire cache.
-* Glisser le code de test dans le répertoire (assurez-vous d'écrasé celui déjà existant).
+* Glisser le code de test dans le répertoire (assurez-vous d'écraser celui déjà existant).
 * Retourner sur platformIO et appuyé sur le bouton «upload».
 
-Voilà, le code de test est présentement sur votre Arduino. Vous pouvez passé à la prochaine section pour tester votre robot.
+Voilà, le code de test est présentement sur votre Arduino. Vous pouvez passer à la prochaine section pour tester votre robot.
 
 
 
 
 ### Utilisation du code de test
 
-Premièrement, vous devez ouvrir un moniteur série (lien vers image prise de courant) et choisir le port correspondant à votre Arduino ainsi que la bonne vitesse de transmission (9600). Cela vous permettra de voir les sorties de l'Arduino. À chaque seconde l'état de plusieurs capteurs de robus est transmis sur ce port vous permettant ainsi de valider leur fonctionnement. Les encodeurs devraient rester à 0 tant que votre robot ne ce déplace pas. !!! Important si vous ne voyer aucun message dans le moniteur sériel ces probablement parce que ce n'est pas le bon logiciel qui à été télévisé sur votre Arduino. Retourner à la section précédente et réessayer.
+Premièrement, vous devez ouvrir un moniteur série (lien vers image prise de courant) et choisir le port correspondant à votre Arduino ainsi que la bonne vitesse de transmission (9600). Cela vous permettra de voir les sorties de l'Arduino. À chaque seconde l'état de plusieurs capteurs de robus est transmis sur ce port vous permettant ainsi de valider leur fonctionnement. Les encodeurs devraient rester à 0 tant que votre robot ne se déplace pas. !!! Important si vous ne voyer aucun message dans le moniteur sériel ces probablement parce que ce n'est pas le bon logiciel qui à été télévisé sur votre Arduino. Retourner à la section précédente et réessayer.
 
 >Le programme peut être redémarré à tout moment en appuyant sur le bouton "reset" de la carte Arduino X. Cela redémarre l'Arduino.
 
 Par la suite, vous allez tester les moteurs, leurs directions, leurs encodeurs ainsi que les pare-choc. 
 
-* En appuyant sur le par-choc arrière, le robot devrait ce déplacer vers l'avant pendant 1/4 de seconde. L'état des encodeurs sur le port série (visualisé par le moniteur série) devraient avoir changé (puisque les moteurs ne sont pas asservis, il est normal que les valeurs d'encodeur soient différentes, voir section [asservissement](#asservissement).). 
+* En appuyant sur le par-choc arrière, le robot devrait se déplacer vers l'avant pendant 1/4 de seconde. L'état des encodeurs sur le port série (visualisé par le moniteur série) devrait avoir changé (puisque les moteurs ne sont pas asservis, il est normal que les valeurs d'encodeur soient différentes, voir section [asservissement](#asservissement).). 
 
-* En appuyant sur le par-choc avant, le robot devrait ce déplacer vers l'arrière.
+* En appuyant sur le par-choc avant, le robot devrait se déplacer vers l'arrière.
 
-* En appuyant sur le par-choc de gauche, le robot devrait tourner dans le sens anti-horaire.
+* En appuyant sur le par-choc de gauche, le robot devrait tourner dans le sens antihoraire.
 
 * En appuyant sur le par-choc de droite, le robot devrait tourner dans le sens horaire.
 
 
-Avant de programmer vos propres codes, il est important de s'assurer que les tests ci-dessus fonctionnes bien.
+Avant de programmer vos propres codes, il est important de s'assurer que les tests ci-dessus fonctionnent bien.
 
 
 ## Déplacement
@@ -58,7 +58,7 @@ Cependant, si vous désirez que votre robot se déplace en ligne droite, ou enco
 
 ## Asservissement
 
-Dans le cadre du projet, l'asservissement des moteurs est essentiel si vous désiré être en mesure de bien contrôler votre robot. Comme vous le constaterez rapidement, deux moteurs du même modèle sont tout de même différents. Cela peu avoir un impact significatif sur les déplacements du robot. En démarrant les deux moteurs à 100% de leur puissance, il est probable qu’ils ne tournent pas à la même vitesse, et que Robus ne se déplace pas en ligne droite. Pour corriger la situation, vous pouvez utiliser des encodeurs de roue. Utilisez l’instruction [ENCODER_Read()](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#contrôle-des-encodeurs-des-moteurs) dans une boucle (n’oubliez pas d’insérer une pause entre les appels) afin de connaître le nombre de pulses observés entre les appels à cette fonction. Ce nombre est proportionnel à la distance parcourue. En appelant la fonction à intervalle régulier, vous aurez donc une mesure proportionnelle à la vitesse de la roue. Vous pourrez donc corriger la puissance d’une des roues afin que les deux tournent à une vitesse semblable. 
+Dans le cadre du projet, l'asservissement des moteurs est essentiel si vous désirez être en mesure de bien contrôler votre robot. Comme vous le constaterez rapidement, deux moteurs du même modèle sont tout de même différents. Cela peu avoir un impact significatif sur les déplacements du robot. En démarrant les deux moteurs à 100% de leur puissance, il est probable qu’ils ne tournent pas à la même vitesse, et que Robus ne se déplace pas en ligne droite. Pour corriger la situation, vous pouvez utiliser des encodeurs de roue. Utilisez l’instruction [ENCODER_Read()](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#contrôle-des-encodeurs-des-moteurs) dans une boucle (n’oubliez pas d’insérer une pause entre les appels) afin de connaître le nombre de pulses observés entre les appels à cette fonction. Ce nombre est proportionnel à la distance parcourue. En appelant la fonction à intervalle régulier, vous aurez donc une mesure proportionnelle à la vitesse de la roue. Vous pourrez donc corriger la puissance d’une des roues afin que les deux tournent à une vitesse semblable. 
 
 ## Moteurs
 
@@ -68,9 +68,9 @@ Les moteurs utilisés en robotique mobile sont généralement des [moteurs DC](h
 
 ## Pont en H
 
-Tel que mentionné précédemment, les moteurs consomment des gros courants (ceux sur Robus consomme dans l’ordre de la centaine de mA). Hors, les sorties d’un microcontrôleur ne peuvent jamais fournir plus que quelques mA. De plus, rares sont les moteurs dont la tension d’alimentation est égale à la tension des sorties du microcontrôleur. Il faut donc se munir d’un dispositif qui joue le rôle d’un amplificateur et qui transforme un signal de faible puissance en un signal semblable avec la bonne tension et pouvant fournir un plus grand courant. C'est le rôle du pont en H.
+Tel que mentionné précédemment, les moteurs consomment des gros courants (ceux sur Robus consomment dans l’ordre de la centaine de mA). Or, les sorties d’un microcontrôleur ne peuvent jamais fournir plus que quelques mA. De plus, rares sont les moteurs dont la tension d’alimentation est égale à la tension des sorties du microcontrôleur. Il faut donc se munir d’un dispositif qui joue le rôle d’un amplificateur et qui transforme un signal de faible puissance en un signal semblable avec la bonne tension et pouvant fournir un plus grand courant. C'est le rôle du pont en H.
 
-Un pont en H permet de fournir une grande puissance dans plusieurs configurations différentes. Cela est notament utile pour permettre au moteur de tourner dans les deux sens a pleine capacité. Le schéma suivant montre un exemple de pont en H. En fermant simultanément deux interrupteurs, le courant passe dans un sens. En fermant les autres interrupteurs, le courant passera en sens inverse, et le moteur tournera également en sens inverse. Il faut s'assurer que les interrupteurs d’un même côté ne soient pas activés en même temps, cela causerait un court-circuit.
+Un pont en H permet de fournir une grande puissance dans plusieurs configurations différentes. Cela est notamment utile pour permettre au moteur de tourner dans les deux sens à pleine capacité. Le schéma suivant montre un exemple de pont en H. En fermant simultanément deux interrupteurs, le courant passe dans un sens. En fermant les autres interrupteurs, le courant passera en sens inverse, et le moteur tournera également en sens inverse. Il faut s'assurer que les interrupteurs d’un même côté ne soient pas activés en même temps, cela causerait un court-circuit.
 
 
 ![Pont-h](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/pont_h.png)
