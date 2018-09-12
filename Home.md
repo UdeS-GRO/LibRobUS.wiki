@@ -8,6 +8,6 @@ La documentation présente les sections suivantes :
 * [Utilisation de ROBUS](https://github.com/UdeS-GRO/LibRobus/wiki/Utilisation-de-robus)
 * [Documentation matérielle](https://github.com/UdeS-GRO/LibRobus/wiki/Documentation-matérielle)
 * [Librairie libRobus](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus)
-* [FAQ](https://github.com/UdeS-GRO/LibRobus/wiki/FAQ)
+* [FAQ](https://github.com/UdeS-GRO/LibRobUS/wiki/FAQ)
 
 
