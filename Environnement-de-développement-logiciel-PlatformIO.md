@@ -2,7 +2,7 @@ L’environnement de programmation PlatformIO est un module des logiciels Visual
 
 >Le logiciel Visual Studio Code ne sera pas disponible sur les postes de l'université. Si vous désirez travailler sur les postes de l'université, veuillez-vous référer à la section [Installation de PlatformIO sur cle USB](#installation-platformio---cle-usb)
 
->Si vous voulez en apprendre d'avantage sur PlatformIO , référez-vous à la documentation disponible en ligne https://docs.platformio.org/en/latest/what-is-platformio.html  
+>Si vous voulez en apprendre davantage sur PlatformIO , référez-vous à la documentation disponible en ligne https://docs.platformio.org/en/latest/what-is-platformio.html  
 
 Cette section est séparée de façon suivante: 
 
@@ -19,7 +19,7 @@ Cette section est séparée de façon suivante:
 
 Cette sous-section présente l'installation de platformIO sur votre propre ordinateur. Dans ce guide nous présentons les instructions qui sont disponibles à l’adresse suivante : https://platformio.org/install/ide?install=vscode. 
 
-> Il est à noter que l'installation est la même peu importe le système d'exploitation utilisé.
+> Il est à noter que l'installation est la même, peu importe le système d'exploitation utilisé.
 
 1. Télécharger l'application Visual Studio Code : https://code.visualstudio.com 
 
@@ -93,14 +93,14 @@ L'installation sur la clé USB vous permettra de travailler sur les postes de l'
 
 <br>
 
-2. Il est recommander de formatter votre clé USB ainsi que de la renommer. Le nom "VSC" est obligatoire.
+2. Il est recommandé de formater votre clé USB ainsi que de la renommer. Le nom "VSC" est obligatoire.
 
 ![usb_02](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_02.jpg)
 ![usb_03](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/usb_03.jpg)
 
 <br>
 
-3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrais ressembler à ceci:
+3. Décompresser le contenu du fichier dans la clef USB. L'arborescence devrait ressembler à ceci:
 
 
 
@@ -109,13 +109,13 @@ L'installation sur la clé USB vous permettra de travailler sur les postes de l'
 <br>
 
 
-4. Démarrer le programme "VSCode_UdeS". Le logiciel fera la vérification de l'installation. Voila vous êtes prêt à utiliser VSCode.
+4. Démarrer le programme "VSCode_UdeS". Le logiciel fera la vérification de l'installation. Voilà vous êtes prêt à utiliser VSCode.
 
 <br>
 
 ## Utilisation
 
-Maintenant que platformIO est fonctionnel sur votre poste informatique, cette section vous présenteras comment utiliser PlatformIO pour faire la [création d'un projet](#cr%C3%A9ation-dun-projet) et [programmer votre Arduino](#programmation-de-larduino-mega-2560). Un sommaire des [fonctionnalités de platformIO](#fonctionnalités-de-PlatformIO) est également présenté par la suite.
+Maintenant que platformIO est fonctionnel sur votre poste informatique, cette section vous présentera comment utiliser PlatformIO pour faire la [création d'un projet](#cr%C3%A9ation-dun-projet) et [programmer votre Arduino](#programmation-de-larduino-mega-2560). Un sommaire des [fonctionnalités de platformIO](#fonctionnalités-de-PlatformIO) est également présenté par la suite.
 
 <br>
 
@@ -193,7 +193,7 @@ Maintenant que vous avez un projet fonctionnel, vous pouvez programmer votre Ard
 ---
 <br>
 
-Votre programme devrais être en fonction sur votre Arduino.
+Votre programme devrait être en fonction sur votre Arduino.
 
 ### Fonctionnalités de PlatformIO
 
@@ -204,7 +204,7 @@ Votre programme devrais être en fonction sur votre Arduino.
 ---
 <br>
 
-* Vous pouvez également ouvrir un moniteur sériel. Celui-ci vous permet de lire la communication provenant de votre Arduino. Cet outils est couramment utilisé pour déterminer votre code. Pour ce faire, sélectionner l'icône "Serial monitor" dans la barre à outils. Il est important de bien ajuster les paramètres de connexions en fonction de votre système. Par défaut le baud rate est de 9600.
+* Vous pouvez également ouvrir un moniteur sériel. Celui-ci vous permet de lire la communication provenant de votre Arduino. Cet outil est couramment utilisé pour déverminer votre code. Pour ce faire, sélectionner l'icône "Serial monitor" dans la barre à outils. Il est important de bien ajuster les paramètres de connexions en fonction de votre système. Par défaut le baud rate est de 9600.
 
 ![pio_monitor](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/pio_monitor.png)
 
@@ -229,7 +229,7 @@ Cette section présente un guide pour utiliser la librairie libRobus dans votre 
 ---
 <br>
 
-3. Copier le repertoire LibRobus dans  le répertoire `lib` de votre projet (vous pouvez simplement faire un "drag and drop"). 
+3. Copier le répertoire LibRobus dans  le répertoire `lib` de votre projet (vous pouvez simplement faire un "drag and drop"). 
 
 ![lib_setup](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/lib_setup.png)
 
