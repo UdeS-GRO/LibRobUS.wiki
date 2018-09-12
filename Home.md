@@ -7,7 +7,7 @@ La documentation présente les sections suivantes :
 * [Environnement de développement logiciel PlatformIO](https://github.com/UdeS-GRO/LibRobus/wiki/Environnement-de-d%C3%A9veloppement-logiciel-PlatformIO)
 * [Utilisation de ROBUS](https://github.com/UdeS-GRO/LibRobus/wiki/Utilisation-de-robus)
 * [Documentation matérielle](https://github.com/UdeS-GRO/LibRobus/wiki/Documentation-matérielle)
-* [Librairie libRobus](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus)
+* [Librairie libRobUS](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus)
 * [FAQ](https://github.com/UdeS-GRO/LibRobUS/wiki/FAQ)
 
 
