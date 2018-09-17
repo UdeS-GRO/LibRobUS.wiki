@@ -6,7 +6,7 @@ Capteurs :
 * [Encodeur](#encodeur)
 * [Capteur de distance GP2D12/GP2Y0A21YK0F](#capteur-de-distance-gp2d12/gp2y0a21yk0f)
 * [Sonar SRF04](#sonar-srf04)
-* [Par-choc interrupteur](#par-choc-interrupteur)
+* [Pare-choc interrupteur](#pare-choc-interrupteur)
 * [Senseur pyroélectrique](#senseur-pyroélectrique)
 * [Compas électronique](#compas-électronique)
 * [Senseur de flexion](#senseur-de-flexion)
@@ -45,9 +45,9 @@ Un sonar émet une impulsion sonore qui sera captée à ce retour. La différenc
 Pour des informations supplémentaires, n’hésitez pas à consulter le site http://www.robot-electronics.co.uk/htm/srf04tech.htm.
 
 
-### Par-choc interrupteur
+### Pare-choc interrupteur
 
-Votre plateforme robotique possède quatre par-choc interrupteur ( avant, arrière, droit et gauche). Ce sont des interrupteurs reliés à une source 5v et qui sont directement connectés dans un port digital de l'Ardiuno. Ces interrupteurs permettent de savoir si le robot est en contact avec un obstacle. Pour les utiliser, référez-vous à la section [Commandes des périphériques sur l'Arduino X](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-des-périphériques-sur-larduino-x).
+Votre plateforme robotique possède quatre pare-choc interrupteur (avant, arrière, droit et gauche). Ce sont des interrupteurs reliés à une source 5v et qui sont directement connectés dans un port digital de l'Arduino. Ces interrupteurs permettent de savoir si le robot est en contact avec un obstacle. Pour les utiliser, référez-vous à la section [Commandes des périphériques sur l'Arduino X](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-des-périphériques-sur-larduino-x).
 
 ### Senseur pyroélectrique
 
