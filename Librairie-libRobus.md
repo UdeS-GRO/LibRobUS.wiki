@@ -467,7 +467,7 @@ Fonction pour écrire un message au module Bluetooth
 | Entrée | msg | String | un message a envoyer au module bluetooth|
 | Sortie | - | void | - |
 
-#### void BlUETOOTH_setCallback(void (*f)())
+#### void BLUETOOTH_setCallback(void (*f)())
 Fonction pour attacher une fonction de rappel à la reception de messages Bluetooth
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
@@ -475,12 +475,19 @@ Fonction pour attacher une fonction de rappel à la reception de messages Blueto
 | Entrée | f | Fonction | fonction sans paramètre retournant un void|
 | Sortie | - | void | - |
 
-#### void BlUETOOTH_readCallback()
+#### void BLUETOOTH_readCallback()
 Fonction pour lire un message déjà reçu par le module bluetooth. 
 `Le message sera écrit sur la variable globale BlUETOOTH_MSG`
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
 | Sortie | - | void | - |
+
+#### String BLUETOOTH_read()
+Fonction pour lire un message déjà reçu par le module bluetooth.
+`Le message sera sera renvoyé par la fonction`
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | String | message du module bluetooth|
 
 <br>
