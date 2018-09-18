@@ -10,6 +10,8 @@ Cette section présente les fonctions disponible dans la librarie LibRobus.
 * [Commandes des périphériques sur l'Arduino X](#commandes-des-périphériques-sur-larduino-x)
 * [Commandes de servomoteurs](#commandes-de-servomoteurs)
 * [Commandes de gestion des rappels de fonction](#commandes-de-gestion-des-rappels-de-fonction)
+* [Commandes pour module BlueTooth](#commandes-pour-module-bluetooth)
+
 <br>
 
 ## Utilisation de libRobus
@@ -85,9 +87,9 @@ Fonction pour réinitialisé le compteur de pulses de l'encodeur après avoir lu
 
 ## Commandes audio
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec le [lecteur mp3](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lecteur-mp3) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec le [lecteur mp3](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lecteur-mp3) de la plateforme robotique. Le code est fait pour s'interfacer au module [MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p-2597.html).
 
-`Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15)`
+`Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15).`
  
 
 #### void AUDIO_PlayTrack(uint16_t track)
