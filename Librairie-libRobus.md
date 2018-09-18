@@ -10,7 +10,7 @@ Cette section présente les fonctions disponible dans la librarie LibRobus.
 * [Commandes des périphériques sur l'Arduino X](#commandes-des-périphériques-sur-larduino-x)
 * [Commandes de servomoteurs](#commandes-de-servomoteurs)
 * [Commandes de gestion des rappels de fonction](#commandes-de-gestion-des-rappels-de-fonction)
-* [Commandes pour module BlueTooth](#commandes-pour-module-bluetooth)
+* [Commandes pour module Bluetooth](#commandes-pour-module-bluetooth)
 
 <br>
 
@@ -455,4 +455,15 @@ Fonction qui appel les rappels de fonctions.
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
 | Sortie | - | void | - |
+
+## Commandes pour module Bluetooth
+Le code est fait pour fonctionner avec le module [Serial Bluetooth SUNFOUNDER](https://www.robotshop.com/ca/en/dual-mode-wireless-40-bluetooth-elet114-transceiver.html)
+### void BLUETOOTH_print(String msg)
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | msg | String | un message a envoyer au module bluetooth|
+| Sortie | - | void | - |
+
+
 <br>
