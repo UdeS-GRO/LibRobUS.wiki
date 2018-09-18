@@ -7,7 +7,7 @@ R: Si l’alimentation fait défaut (surcharge, ou encore piles à plat), votre 
  
 ### Q: Mon ROBUS ne s’allume plus, que se passe-t-il ?
 
-R: Il se peut que les batteries soient déchargées. Rechargez le bloc batterie avec le chargeur qui vous a été fourni. Vous pouvez brancher ROBUS à un adaptateur 12V – 1A pour le faire fonctionner quand les piles ne sont pas branchées.
+R: Il se peut que les batteries soient déchargées. Un bouton sur la batterie permet de visualiser le niveau de charge. Si la charges est basse (une barre ou moins), rechargez le bloc batterie avec le chargeur qui vous a été fourni. Vous pouvez brancher ROBUS à un adaptateur 12V – 1A pour le faire fonctionner quand les piles ne sont pas branchées.
 
 ---
 <br>
