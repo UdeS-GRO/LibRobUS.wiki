@@ -458,12 +458,29 @@ Fonction qui appel les rappels de fonctions.
 
 ## Commandes pour module Bluetooth
 Le code est fait pour fonctionner avec le module [Serial Bluetooth SUNFOUNDER](https://www.robotshop.com/ca/en/dual-mode-wireless-40-bluetooth-elet114-transceiver.html)
-### void BLUETOOTH_print(String msg)
+Pour être compatible avec le code, connecter le module au port Serial2.
 
+#### void BLUETOOTH_println(String msg)
+Fonction pour écrire un message au module Bluetooth
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
 | Entrée | msg | String | un message a envoyer au module bluetooth|
 | Sortie | - | void | - |
 
+#### void BlUETOOTH_setCallback(void (*f)())
+Fonction pour attacher une fonction de rappel à la reception de messages Bluetooth
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Entrée | f | Fonction | fonction sans paramètre retournant un void|
+| Sortie | - | void | - |
+
+#### void BlUETOOTH_readCallback()
+Fonction pour lire un message déjà reçu par le module bluetooth. 
+`Le message sera écrit sur la variable globale BlUETOOTH_MSG`
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | void | - |
 
 <br>
