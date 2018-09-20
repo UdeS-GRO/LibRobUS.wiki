@@ -20,7 +20,7 @@ Pour utiliser la librairie libRobus il faut l'importer dans votre code. Pour ce 
 
 ` #include <librobus.h> `
 
-Note importante: Pour envoyer du texte au moniteur série (par exemple pour déverminer), utiliser la fonction Serial.println(<Votre variable>). Vous pouvez aussi utiliser la fonction Serial.print(...) pour accumuler (concatener) plusieurs messages sur une ligne. Cette ligne sera envoyée lorsqu'il y aura une lettre «nouvelle ligne» (\n) ou un message envoyer avec Serial.println(...).
+Note importante: Pour envoyer du texte au moniteur série (par exemple pour déverminer), utiliser la fonction Serial.println(...). Vous pouvez aussi utiliser la fonction Serial.print(...) pour accumuler (concatener) plusieurs messages sur une ligne. Cette ligne sera envoyée lorsqu'il y aura une lettre «nouvelle ligne» (\n) ou un message envoyer avec Serial.println(...).
 
 
 ## Initialisation libRobus
