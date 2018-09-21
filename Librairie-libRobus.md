@@ -35,6 +35,7 @@ Fonction qui initialise toute la majorité des variables utilisées dans la libr
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
 | Sortie | - | void | - |
+<br>
 
 #### void AudioInit()
 
@@ -42,14 +43,14 @@ Fonction qui initialise les variables pour utiliser les fonctions audio
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
 | Sortie | - | void | - |
-
+<br>
 #### void DisplayInit()
 
 Fonction qui initialise les variables pour un afficheur LCD
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
 | Sortie | - | void | - |
-
+<br>
 #### void BluetoothInit()
 
 Fonction qui initialise les variables pour la communication bluetooth
