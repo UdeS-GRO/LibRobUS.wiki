@@ -26,15 +26,37 @@ Pour plus d'informations sur les fonctions de base d'Arduino, consulter le lien 
 
 ## Initialisation libRobus
 
-Cette sous-section présente la fonction qui permet d'initialiser la libraire libRobus.
+Cette sous-section présente les fonctions qui permet d'initialiser certaines sections de la librairie libRobus.
 
 #### void BoardInit()
 
-Fonction qui initialise toute les variables utilisé dans la libraire libRobus.
+Fonction qui initialise toute la majorité des variables utilisées dans la librairie libRobus.
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
 | Sortie | - | void | - |
+
+#### void AudioInit()
+
+Fonction qui initialise les variables pour utiliser les fonctions audio
+| Entrées  / Sorties | Nom du paramètre | Type | Description |
+|--------|----------|------|-------------|
+| Sortie | - | void | - |
+
+#### void DisplayInit()
+
+Fonction qui initialise les variables pour un afficheur LCD
+| Entrées  / Sorties | Nom du paramètre | Type | Description |
+|--------|----------|------|-------------|
+| Sortie | - | void | - |
+
+#### void BluetoothInit()
+
+Fonction qui initialise les variables pour la communication bluetooth
+| Entrées  / Sorties | Nom du paramètre | Type | Description |
+|--------|----------|------|-------------|
+| Sortie | - | void | - |
+
 <br>
 
 
