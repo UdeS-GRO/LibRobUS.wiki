@@ -30,7 +30,7 @@ Interfaces:
 ## Capteurs
 ### Encodeur
 
-Les monteurs ont des encodeurs intégrés qui sont des encodeurs en quadrature (qui permette de lire le sens de la rotation). Sur la carte Arduino X il y a des chip qui sont des compteurs d'impulsion. La fonction encoder_read() va lire ces compteurs. 
+Les monteurs ont des encodeurs intégrés qui sont des encodeurs en quadrature (qui permette de lire le sens de la rotation). Sur la carte Arduino X il y a des circuits intégrés qui sont des compteurs d'impulsions. La fonction encoder_read() va lire ces compteurs.
 
 ### Capteur de distance GP2D12/GP2Y0A21YK0F
 
