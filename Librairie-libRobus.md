@@ -48,7 +48,7 @@ Fonction pour contrôler la vitesse de rotation des deux moteurs DC du robot.
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
-| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
 | Entrée | speed | float | Direction et amplitude de la commande de PWM entre [-1.0, 1.0] |
 | Sortie | - | void | - |
 <br>
@@ -63,7 +63,7 @@ Fonction pour lire le nombre du compteur de pulses de l'encodeur
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
-| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
 | Sortie | - | int32_t | Nombre du compteur de pulses |
 <br>
 
@@ -73,7 +73,7 @@ Fonction pour réinitialiser le compteur de pulses de l'encodeur
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
-| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
 | Sortie | - | int32_t | Nombre du compteur de pulses |
 <br>
 
@@ -83,7 +83,7 @@ Fonction pour réinitialisé le compteur de pulses de l'encodeur après avoir lu
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |---------|---------|------|-------------|
-| Entrée | id | unint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
 | Sortie | - | void | - |
 <br>
 
@@ -100,7 +100,7 @@ Fonction pour jouer une trame audio
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
-| Entrée | track | unint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
+| Entrée | track | uint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
 | Sortie | - | void | - |
 <br>
 
@@ -110,7 +110,7 @@ Fonction pour jouer une trame audio avec blocage (le code reste à l'intérieur 
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
-| Entrée | track | unint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
+| Entrée | track | uint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
 | Sortie | - | void | - |
 <br>
 
@@ -182,23 +182,13 @@ Fonction pour définir le volume de la lecture audio
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec le [sonar SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique.
 
-#### void SONAR_SetPins(uint8_t echoPin,  uint8_t trigPin)
-
-Fonction pour définir les ports digitaux du sonar
-
-| Entrées / Sorties | Nom du paramètre | Type | Description |
-|-----------|------------------|------|-------------|
-| Entrée | echoPin | uint8_t | Numéro du port digital qui lis le sonar |
-| Entrée | trigPin | uint8_t | Numéro du port digital qui active le sonar |
-| Sortie | - | void | - |
-<br>
-
-#### float SONAR_GetRange()
+#### float SONAR_GetRange(uint8_t id)
 
 Fonction pour estimer la distance avec le sonar
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
+| Entrée | id | uint8_t | Identification du Sonar [0,1]|
 | Sortie | - | float | Distance estimé (m) |
 <br>
 
