@@ -82,7 +82,7 @@ Cette section présente en détail la carte arduinoX. Voici le schéma de la car
 
 16. Interrupteur d’alimentation principal : Permets de mettre sous tension l’ensemble du robot.
 
-17. Connecteur d’alimentation principale : Permets de connecter la batterie 12V.
+17. Connecteur d’alimentation principale : Permet de connecter la batterie 12V. Note: La diode D2 (un Transient Voltage Suppressor) empêche l'alimentation de dépasser 12V. Si vous branchez une batterie supérieure à 12V, D2 la "siphonnera" pour la descendre à 12V, ce qui drainera la batterie inutilement.
 
 18. Bouton de réinitialisation : Permets de réinitialiser la carte Arduino.
 
