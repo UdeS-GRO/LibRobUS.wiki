@@ -299,7 +299,7 @@ Fonction pour lire le courant à l'entrée de l'Arduino X
 
 #### void AX_BuzzerON()
 
-Fonction pour activer l'avertisseur sonore. NOTE: fonction non-bloquante. Si vous exécutez en succession plusieurs commandes AX_BuzzerON, seule la dernière sera entendue. Vous devez vous assurer d'avoir un délai de longueur suffisante entre chaque commande pour les entendre les unes à la suite des autres.
+Fonction pour activer l'avertisseur sonore
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
@@ -318,7 +318,7 @@ Fonction pour moduler l'avertisseur sonore à une fréquence précise
 
 #### void AX_BuzzerON(uint32_t freq, uint64_t duration)
 
-Fonction pour moduler l'avertisseur sonore à une fréquence précise pendant un temps précis
+Fonction pour moduler l'avertisseur sonore à une fréquence précise pendant un temps précis. NOTE: fonction non-bloquante. Si vous exécutez en succession plusieurs commandes AX_BuzzerON, seule la dernière sera entendue. Vous devez vous assurer d'avoir un délai de longueur suffisante entre chaque commande pour les entendre les unes à la suite des autres.
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
