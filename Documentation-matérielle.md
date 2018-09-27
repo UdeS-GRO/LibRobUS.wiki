@@ -30,17 +30,17 @@ Interfaces:
 ## Capteurs
 ### Encodeur
 
-Les monteurs ont des encodeurs intégrés qui sont des encodeurs en quadrature (qui permette de lire le sens de la rotation). Sur la carte Arduino X il y a des circuits intégrés qui sont des compteurs d'impulsions. La fonction encoder_read() va lire ces compteurs.
+Les moteurs comportent des encodeurs en quadrature intégrés qui permettent de lire le sens de la rotation. Sur la carte Arduino X il y a des circuits intégrés qui sont des compteurs d'impulsions. La fonction ENCODER_Read() va lire ces compteurs.
 
 ### Capteur de distance GP2D12/GP2Y0A21YK0F
 
-Le GP2D12 est un télémètre infrarouge qui possède une portée de 10 cm à 80 cm. Une del infrarouge situé sur le GP2D12 envoi une onde infrarouge qui sera captée par le capteur lors de son retour. La distance est déterminée en fonction de la puissance du signal reçu lors de retour. Le capteur du GP2D12 génère une tension en fonction de la puissance de l'onde reçue, cette tension est lue par l'Ardunio pour définir une distance. 
+Le GP2 est un télémètre infrarouge qui possède une portée de 10 cm à 80 cm. Une del infrarouge situé sur le GP2 envoie une onde infrarouge qui sera captée par une rangée de capteurs lors de son retour. La distance est déterminée en fonction de l'angle d'incidence. Le capteur du GP2 génère une tension en fonction de l'angle d'incidence de l'onde qui revient. Cette tension est lue par l'Arduino pour définir une distance. 
 
-Pour utiliser le GP2D12, vous n'avez qu'à le connecter dans un port analogique de l'Arduino et utiliser la fonction ANALOG_read() de la librairie d'Arduino.
+Pour utiliser un GP2, vous n'avez qu'à le connecter dans l'un des ports analogiques du Arduino et utiliser la fonction ANALOG_read().
 
 ### Sonar SRF04
 
-Un sonar émet une impulsion sonore qui sera captée à ce retour. La différence de temps entre l'émission et la capture détermine la distance. Le sonar fourni avec votre plateforme est le sonar SRF04 de Devantech. Ce Sonar à une porté de 3cm à 3m. Il est d'ailleurs important de noter que ce Sonar consomme beaucoup plus d'énergie que le GP2D12.
+Un sonar émet une impulsion sonore qui sera captée après avoir rebondi sur un objet. Le temps écoulé entre l'émission et la capture détermine la distance. Le sonar fourni avec votre plateforme est le sonar SRF04 de Devantech. Ce Sonar à une porté de 3cm à 3m. Il est d'ailleurs important de noter que ce Sonar consomme beaucoup plus d'énergie que le GP2.
 
 Pour des informations supplémentaires, n’hésitez pas à consulter le site http://www.robot-electronics.co.uk/htm/srf04tech.htm.
 
@@ -51,7 +51,7 @@ Votre plateforme robotique possède quatre pare-choc interrupteur (avant, arriè
 
 ### Senseur pyroélectrique
 
-Ce type de capteur est utilisé pour détecter des sources de chaleur en mouvement. Différent modèles requierent différentes interfaces. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
+Ce type de capteur est utilisé pour détecter des sources de chaleur en mouvement. Différent modèles requièrent différentes interfaces. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
 
 ### Compas électronique
 
@@ -80,12 +80,12 @@ Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact éle
 
 ### Servomoteur
 
-Ce type d'actionneur est un moteur DC qui est lui-même asservi en angle. Ce type de moteur est très précis et souvent utilisé dans des applications qui demandent beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement (souvent un peu plus). Cependant, pour maintenir l’angle, ils consomment un fort courant. Vous pouvez les désactiver, et ainsi arrêter leur consommation. Cependant, à
-partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Ils n’ont donc pas besoin de pont en H pour fonctionner. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant. Il utilise des réducteurs mécaniques (engrenage) pour augmenter ça puissance. Pour l'utiliser, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs)
+Ce type d'actionneur est un moteur DC qui est lui-même asservi en angle. Ce type de moteur est très précis et souvent utilisé dans des applications qui demandent beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement (souvent un peu plus). Cependant, pour maintenir l’angle, ils consomment un fort courant. Vous pouvez les désactiver et ainsi arrêter leur consommation. Cependant, à
+partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Ils n’ont donc pas besoin de pont en H pour fonctionner. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant. Il utilise des réducteurs mécaniques (engrenage) pour augmenter sa puissance. Pour l'utiliser, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs)
 
 ### Moteur DC
 
-Ce type de moteur est dans votre plateforme robotique pour déplacer celle-ci. Ces moteurs sont peu coûteux, fonctionnent en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Il fait toutefois faire attention car le courant est proportionnel au couple. De plus, en inversant la polarité de la tension, on inverse le sens de rotation du moteur. Pour plus d'information référée vous à la section sur [Pont en H](https://github.com/UdeS-GRO/LibRobUS/wiki/Utilisation-de-ROBUS#pont-en-h). 
+Votre plateforme robotique utilise ce type de moteur pour se déplacer. Ces moteurs sont peu coûteux, fonctionnent en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Notez que le couple est proportionnel au courant. En inversant la polarité de la tension, on inverse le sens de rotation du moteur. Pour plus d'information référée vous à la section sur [Pont en H](https://github.com/UdeS-GRO/LibRobUS/wiki/Utilisation-de-ROBUS#pont-en-h). 
 
 ### Piston électrique
 
@@ -93,15 +93,15 @@ Cet actionneur linéaire permet de déplacer une charge en translation, de la m�
 
 ### Diode électroluminescent (DEL)
 
-Ceci est un dispositif non-linéaire qui permet au courant de passé dans seulement une direction (comme une diode). De plus, ce dispositif émet de la lumière sur une courte bande d'ondes (presque monochromatique). Il est important de s'assurer de contrôler le courant qui passe dans la DEL pour ne pas la bruler. Celles-ci s'interfacent facilement sur une sortie digitale.
+Dispositif non-linéaire qui permet au courant de passer dans une direction seulement (comme une diode). De plus, ce dispositif émet de la lumière sur une courte bande d'ondes (presque monochromatique). Il est important de s'assurer de contrôler le courant qui passe dans la DEL pour ne pas la brûler. Celles-ci s'interfacent facilement sur une sortie digitale.
 
 ### Matrice de DEL
 
-Les matrices de DEL sont des tableaux de DEL qui permettent d’afficher des motifs grossiers en allumant certaines DEL et en laissant les autres éteintes. Leur utilisation est plutôt complexe, car elle exige d’interfacer des transistors et de faire un balayage pour allumer une colonne une ligne à la fois.
+Les matrices de DEL sont des tableaux de DEL qui permettent d’afficher des motifs grossiers en allumant certaines DEL et en laissant les autres éteintes. Leur utilisation est plutôt complexe car elle exige d’interfacer des transistors et de faire un balayage pour allumer une colonne une ligne à la fois.
 
 ### Haut parleur
 
-Cet actuateur permet de générer des signaux sonores à partir de signaux électriques. Vous pouvez utiliser le petit amplificateur déjà disponible sur la carte Robus et brancher seulement un haut-parleur sur ce connecteur. Vous pouvez aussi utiliser votre propre système d’amplification. Pour plus d'information sur la lecture de trame audio, référez-vous à la section [Lecteur mp3](#lecteur-mp3).
+Cet actionneur permet de générer des signaux sonores à partir de signaux électriques. Vous pouvez utiliser le petit amplificateur déjà disponible sur la carte RobUS et brancher seulement un haut-parleur sur ce connecteur. Vous pouvez aussi utiliser votre propre système d’amplification. Pour plus d'information sur la lecture de trame audio, référez-vous à la section [Lecteur mp3](#lecteur-mp3).
 
 <br>
 
@@ -109,12 +109,12 @@ Cet actuateur permet de générer des signaux sonores à partir de signaux élec
 
 ### Lecteur mp3
 
-Cette interface permet de jouer des trames audio sur sa sortie. Il est contrôlé par UART. En utilisant les fonctions de la librairie libRobus vous pouvez changer les trames qui seront jouées. Le module du lecteur mp3 fournit une sortie audio non-amplifié (pourrais être utilisé directement avec des écouteurs passif). Un module d'amplification est disponible sur la carte inférieure d'entrée-sortie de Robus.
+Cette interface permet de jouer des trames audio sur sa sortie. Il est contrôlé par UART. En utilisant les fonctions de la librairie LibRobus vous pouvez changer les trames qui seront jouées. Le module lecteur mp3 fournit une sortie audio non-amplifiée (pourrait être utilisé directement avec des écouteurs passif). Un module d'amplification est disponible sur la carte inférieure d'entrée-sortie de Robus.
 
 ### Bluetooth
 
-Cette interface permet d'envoyer de l'information par Bluetooth à tout autre appareil communicant également avec Bluetooth. Cela permet de contrôler votre robot à distance.
+Cette interface permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance.
 
 ### Écran LCD SunStar 2004A
 
-L'écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser l'écran LCD SunStar 2004A qui possède 20 caractères sur 04 lignes. Pour contrôler cet écran référez-vous aux fonctions de la librairie libRobus. 
+L'écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser l'écran LCD SunStar 2004A qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via un UART. Référez-vous aux fonctions de la librairie libRobus pour contrôler cet écran. 
