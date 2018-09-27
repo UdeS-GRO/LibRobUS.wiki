@@ -208,12 +208,12 @@ Cette sous-section présente les fonctions qui permettent d'interagir avec le [s
 
 #### float SONAR_GetRange(uint8_t id)
 
-Fonction pour estimer la distance avec le sonar
+Fonction pour estimer la distance avec un sonar. NOTE: les pulses de sonars peuvent rebondir sur plusieurs surfaces avant de se dégrader. Un sonar peut détecter les pulses d'un autre sonar, ce qui entraîne des mesures erronées. Si vous effectuez des lectures de sonars les uns à la suite des autres, assurez-vous d'avoir un délai d'au moins 100ms entre chaque prise de mesure.
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
 | Entrée | id | uint8_t | Identification du Sonar (0=Sonar1) (1=Sonar2) |
-| Sortie | - | float | Distance estimé (cm) |
+| Sortie | - | float | Distance estimée (cm) |
 <br>
 
 
