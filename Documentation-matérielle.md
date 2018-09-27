@@ -51,15 +51,15 @@ Votre plateforme robotique possède quatre pare-choc interrupteur (avant, arriè
 
 ### Senseur pyroélectrique
 
-Ce type de capteur est utilisé pour déterminer la chaleur. On peut facilement le brancher à une entrée analogique. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
+Ce type de capteur est utilisé pour détecter des sources de chaleur en mouvement. Différent modèles requierent différentes interfaces. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
 
 ### Compas électronique
 
-Capteur qui permet de déterminer la direction du champ magnétique terrestre (nord). Peut-être utilisé pour aider lors de la navigation du robot, car il permet de déterminer la direction/orientation du robot. Son interfaçage dépend du modèle. Il peut facilement être perturbé par les différents champs magnétiques présents dans notre environnement, comme les haut-parleurs, moteurs et grands objets de métal (plancher, calorifère).
+Capteur qui permet de déterminer la direction du champ magnétique terrestre (nord). Peut être utilisé pour aider lors de la navigation du robot car il permet de déterminer la direction/orientation du robot. Son interfaçage dépend du modèle. Il peut facilement être perturbé par les différents champs magnétiques présents dans notre environnement, comme les haut-parleurs, moteurs et grands objets de métal (plancher, calorifère).
 
 ### Senseur de flexion
 
-Ce capteur est un élément résistait qui change sa valeur de résistivité en fonction de la déformation qu'il subit. Ce type de capteur est couramment utilisé pour faire des pare-chocs flexibles. En le combinant avec une alimentation et une seconde résistance, on peut le brancher à une entrée analogique pour en lire la valeur.
+Ce capteur est un élément résistif qui change sa valeur de résistivité en fonction de la déformation qu'il subit. Ce type de capteur est couramment utilisé pour faire des pare-chocs flexibles. En le combinant avec une alimentation et une seconde résistance montée en série, on peut le brancher à une entrée analogique pour en lire la valeur.
 
 ### Accéléromètre
 
@@ -80,16 +80,16 @@ Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact éle
 
 ### Servomoteur
 
-Ce type d'actuateur est un moteur DC qui est lui-même asservi en angle. Ce type de moteur est très précis et souvent utilisé dans des applications qui demandent beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement (souvent un peu plus). Cependant, pour maintenir l’angle, ils consomment un fort courant. Vous pouvez les désactiver, et ainsi arrêter leur consommation. Cependant, à
+Ce type d'actionneur est un moteur DC qui est lui-même asservi en angle. Ce type de moteur est très précis et souvent utilisé dans des applications qui demandent beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement (souvent un peu plus). Cependant, pour maintenir l’angle, ils consomment un fort courant. Vous pouvez les désactiver, et ainsi arrêter leur consommation. Cependant, à
 partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Ils n’ont donc pas besoin de pont en H pour fonctionner. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant. Il utilise des réducteurs mécaniques (engrenage) pour augmenter ça puissance. Pour l'utiliser, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs)
 
 ### Moteur DC
 
-Ce type de moteur est dans votre plateforme robotique pour déplacer celle-ci. Ces moteurs sont peu couteux, fonctionnent en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Il fait toutefois faire attention, car le courant est proportionnel au couple. De plus, en inversant la polarité de la tension on inverse ainsi le sens de rotation du moteur. Pour plus d'information référée vous à la section sur [Pont en H](https://github.com/UdeS-GRO/LibRobUS/wiki/Utilisation-de-ROBUS#pont-en-h). 
+Ce type de moteur est dans votre plateforme robotique pour déplacer celle-ci. Ces moteurs sont peu coûteux, fonctionnent en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Il fait toutefois faire attention car le courant est proportionnel au couple. De plus, en inversant la polarité de la tension, on inverse le sens de rotation du moteur. Pour plus d'information référée vous à la section sur [Pont en H](https://github.com/UdeS-GRO/LibRobUS/wiki/Utilisation-de-ROBUS#pont-en-h). 
 
 ### Piston électrique
 
-Cet actionneur linéaire permet de déplacer une charge en translation (de la même manière qu'un piston pneumatique). Ce dispositif consomme beaucoup courant, il faut donc penser à amplifier la sortie digitale qu’on utilise. Son utilisation est limitée du fait qu'il ne s’étire pas automatiquement.
+Cet actionneur linéaire permet de déplacer une charge en translation, de la même manière qu'un piston pneumatique. Ce dispositif consomme beaucoup courant, il faut donc penser à amplifier la sortie digitale qu’on utilise. Son utilisation est limitée du fait qu'il ne s’étire pas automatiquement.
 
 ### Diode électroluminescent (DEL)
 
