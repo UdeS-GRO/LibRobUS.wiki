@@ -478,6 +478,7 @@ Pour être compatible avec le code, connecter le module au port Serial2.
 
 #### void BLUETOOTH_println(String msg)
 Fonction pour écrire un message au module Bluetooth
+
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
 | Entrée | msg | String | un message a envoyer au module bluetooth|
@@ -502,6 +503,7 @@ Fonction pour lire un message déjà reçu par le module bluetooth.
 #### String BLUETOOTH_read()
 Fonction pour lire un message déjà reçu par le module bluetooth.
 `Le message sera sera renvoyé par la fonction`
+
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
 | Sortie | - | String | message du module bluetooth|
