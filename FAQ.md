@@ -1,13 +1,13 @@
 ### Q: Mon ROBUS a un comportement imprévisible et surprenant, est-ce normal ?
 
-R: Si l’alimentation fait défaut (surcharge, ou encore piles à plat), votre Robus risque d’avoir assez de courant pour exécuter certaines actions, mais des manques temporaires (par exemple, lorsqu’un servomoteur est activé) peuvent causer des pertes de données, ce qui pourrait résulter en un comportement aléatoire. L’alimentation cause plus de la moitié des problèmes avec Robus.
+R: Si l’alimentation fait défaut (surcharge, piles à plat, court-circuit), votre Robus risque d’avoir assez de courant pour exécuter certaines actions, mais des manques temporaires (par exemple, lorsqu’un servomoteur est activé) peuvent causer des pertes de données, ce qui pourrait résulter en un comportement aléatoire. L’alimentation cause plus de la moitié des problèmes avec Robus.
 
 ---
 <br>
  
 ### Q: Mon ROBUS ne s’allume plus, que se passe-t-il ?
 
-R: Il se peut que les batteries soient déchargées. Un bouton sur la batterie permet de visualiser le niveau de charge. Si la charges est basse (une barre ou moins), rechargez le bloc batterie avec le chargeur qui vous a été fourni.
+R: Il se peut que les batteries soient déchargées. Un bouton sur la batterie permet de visualiser le niveau de charge. Si la charge est basse (une barre ou moins), rechargez la batterie avec le chargeur qui vous a été fourni.
 
 ---
 <br>
