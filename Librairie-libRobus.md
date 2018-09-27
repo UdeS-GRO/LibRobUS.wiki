@@ -212,8 +212,8 @@ Fonction pour estimer la distance avec le sonar
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
-| Entrée | id | uint8_t | Identification du Sonar [0,1]|
-| Sortie | - | float | Distance estimé (m) |
+| Entrée | id | uint8_t | Identification du Sonar (0=Sonar1) (1=Sonar2) |
+| Sortie | - | float | Distance estimé (cm) |
 <br>
 
 
