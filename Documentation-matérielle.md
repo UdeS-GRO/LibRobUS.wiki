@@ -4,7 +4,7 @@ Voici la liste des composants :
 
 Capteurs : 
 * [Encodeur](#encodeur)
-* [Capteur de distance GP2D12/GP2Y0A21YK0F](#capteur-de-distance-gp2d12/gp2y0a21yk0f)
+* [Capteur de distance GP2D12/GP2Y0A21YK0F](#capteur-de-distance-gp2d12-et-gp2y0a21yk0f)
 * [Sonar SRF04](#sonar-srf04)
 * [Pare-choc interrupteur](#pare-choc-interrupteur)
 * [Senseur pyroélectrique](#senseur-pyroélectrique)
@@ -18,21 +18,21 @@ Actionneurs :
 * [Servomoteur](#servomoteur)
 * [Moteur DC](#moteur-dc)
 * [Piston électrique](#piston-électrique)
-* [Diode électroluminescent (DEL)](#diode-électroluminescent)
+* [Diode électroluminescente (DEL)](#diode-électroluminescente)
 * [Matrice de DEL](#matrice-de-del)
 * [Haut parleur](#haut-parleur)
 
 Interfaces:
 * [Lecteur mp3](#lecteur-mp3)
 * [Bluetooth](#bluetooth)
-* [Écran LCD SunStar 2004A](#lcd-sunstar-2004a)
+* [Écran LCD SunStar 2004A](#Écran-lcd-sunstar-2004a)
 
 ## Capteurs
 ### Encodeur
 
 Les moteurs comportent des encodeurs en quadrature intégrés qui permettent de lire le sens de la rotation. Sur la carte Arduino X il y a des circuits intégrés qui sont des compteurs d'impulsions. La fonction ENCODER_Read() va lire ces compteurs.
 
-### Capteur de distance GP2D12/GP2Y0A21YK0F
+### Capteur de distance GP2D12 et GP2Y0A21YK0F
 
 Le GP2 est un télémètre infrarouge qui possède une portée de 10 cm à 80 cm. Une del infrarouge situé sur le GP2 envoie une onde infrarouge qui sera captée par une rangée de capteurs lors de son retour. La distance est déterminée en fonction de l'angle d'incidence. Le capteur du GP2 génère une tension en fonction de l'angle d'incidence de l'onde qui revient. Cette tension est lue par l'Arduino pour définir une distance. 
 
@@ -91,9 +91,9 @@ Votre plateforme robotique utilise ce type de moteur pour se déplacer. Ces mote
 
 Cet actionneur linéaire permet de déplacer une charge en translation, de la même manière qu'un piston pneumatique. Ce dispositif consomme beaucoup courant, il faut donc penser à amplifier la sortie digitale qu’on utilise. Son utilisation est limitée du fait qu'il ne s’étire pas automatiquement.
 
-### Diode électroluminescent (DEL)
+### Diode électroluminescente
 
-Dispositif non-linéaire qui permet au courant de passer dans une direction seulement (comme une diode). De plus, ce dispositif émet de la lumière sur une courte bande d'ondes (presque monochromatique). Il est important de s'assurer de contrôler le courant qui passe dans la DEL pour ne pas la brûler. Celles-ci s'interfacent facilement sur une sortie digitale.
+La DEL (diode électroluminescente) est un semi-conducteur qui permet au courant de passer dans une direction seulement (comme une diode). De plus, ce dispositif émet de la lumière sur une courte bande d'ondes (presque monochromatique). Il est important de s'assurer de contrôler le courant qui passe dans la DEL pour ne pas la brûler. Celles-ci s'interfacent facilement sur une sortie digitale.
 
 ### Matrice de DEL
 
