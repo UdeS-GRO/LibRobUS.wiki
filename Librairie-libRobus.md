@@ -72,7 +72,7 @@ Fonction pour contrôler la vitesse de rotation des deux moteurs DC du robot.
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
-| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (0, Moteur2, gauche) (1, Moteur1, droite)  |
 | Entrée | speed | float | Direction et amplitude de la commande de PWM entre [-1.0, 1.0] |
 | Sortie | - | void | - |
 <br>
@@ -87,7 +87,7 @@ Fonction pour lire le nombre du compteur de pulses de l'encodeur
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
-| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (0, Encodeur2, gauche) (1, Encodeur1, droite) |
 | Sortie | - | int32_t | Nombre du compteur de pulses |
 <br>
 
@@ -97,7 +97,7 @@ Fonction pour réinitialiser le compteur de pulses de l'encodeur
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
-| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (0, Encodeur2, gauche) (1, Encodeur1, droite) |
 | Sortie | - | int32_t | Nombre du compteur de pulses |
 <br>
 
@@ -107,7 +107,7 @@ Fonction pour réinitialiser le compteur de pulses de l'encodeur après avoir lu
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |---------|---------|------|-------------|
-| Entrée | id | uint8_t | Identification du moteur (Gauche(0) ou Droit(1))|
+| Entrée | id | uint8_t | Identification du moteur (0, Encodeur2, gauche) (1, Encodeur1, droite) |
 | Sortie | - | void | - |
 <br>
 
