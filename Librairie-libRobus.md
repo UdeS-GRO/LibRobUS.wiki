@@ -37,7 +37,7 @@ Fonction qui initialise toute la majorité des variables utilisées dans la libr
 <br>
 
 #### void AudioInit()
-Fonction qui initialise les variables pour utiliser les fonctions audio
+Fonction qui initialise les variables pour utiliser les fonctions audio du module MP3
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
@@ -53,7 +53,7 @@ Fonction qui initialise les variables pour un afficheur LCD
 <br>
 
 #### void BluetoothInit()
-Fonction qui initialise les variables pour la communication bluetooth
+Fonction qui initialise les variables pour l'utilisation du module bluetooth
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
@@ -103,7 +103,7 @@ Fonction pour réinitialiser le compteur de pulses de l'encodeur
 
 #### void ENCODER_Reset(uint8_t id)
 
-Fonction pour réinitialisé le compteur de pulses de l'encodeur après avoir lu la valeur de celui-ci
+Fonction pour réinitialiser le compteur de pulses de l'encodeur après avoir lu la valeur de celui-ci
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |---------|---------|------|-------------|
@@ -118,13 +118,13 @@ Cette sous-section présente les fonctions qui permettent d'interagir avec le [l
 `Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15).`
  
 
-#### void AUDIO_PlayTrack(uint16_t track)
+#### void AUDIO_Play(uint16_t track)
 
 Fonction pour jouer une trame audio
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
-| Entrée | track | uint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
+| Entrée | track | uint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 0))|
 | Sortie | - | void | - |
 <br>
 
@@ -134,7 +134,7 @@ Fonction pour jouer une trame audio avec blocage (le code reste à l'intérieur 
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
-| Entrée | track | uint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 1))|
+| Entrée | track | uint16_t | Index de la trame (l'ordre est défini en fonction de la dernière modification (commence à 0))|
 | Sortie | - | void | - |
 <br>
 
@@ -147,7 +147,7 @@ Fonction pour faire jouer la prochaine trame audio
 | Sortie | - | void | - |
 <br>
 
-#### void AUDIO_PreviousTrack()
+#### void AUDIO_Previous()
 
 Fonction pour faire jouer la trame audio précédente
 
@@ -308,7 +308,7 @@ Fonction pour activer l'avertisseur sonore
 
 #### void AX_BuzzerON(uint32_t freq)
 
-Fonction pour moduler l'avertisseur sonore à une fréquence précise
+Fonction pour moduler l'avertisseur sonore à une fréquence précise. NOTE: fonction non-bloquante. Si vous exécutez en succession plusieurs commandes AX_BuzzerON, seule la dernière sera entendue. Vous devez vous assurer d'avoir un délai de longueur suffisante entre chaque commande pour les entendre les unes à la suite des autres.
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
