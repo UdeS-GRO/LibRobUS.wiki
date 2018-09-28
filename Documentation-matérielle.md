@@ -117,4 +117,4 @@ Cette interface permet d'échanger de l'information par Bluetooth avec tout autr
 
 ### Écran LCD SunStar 2004A
 
-L'écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser l'écran LCD SunStar 2004A qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via un UART. Référez-vous aux fonctions de la librairie libRobus pour contrôler cet écran. 
+L'écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser l'écran LCD SunStar 2004A qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux fonctions de la librairie libRobus pour contrôler cet écran. 
