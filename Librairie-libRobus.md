@@ -262,7 +262,7 @@ Fonction pour réinitialisé l'écran LCD
 <br>
 
 
-## Commandes des périphériques sur l'Arduino X
+## Commandes des périphériques sur l'Arduino X et la carte d'interface
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec les différents périphériques intégré dans la plateforme Robus.  Voici la liste des périphériques : 
 
@@ -345,7 +345,7 @@ Fonction pour lire l'état de l'indicateur de tension de batterie basse
 | Sortie | - | bool | Vrai si la tension de la batterie est critiquent basse, sinon Faux |
 <br>
 
-#### bool AX_IsBumper(uint8_t id)
+#### bool ROBUS_IsBumper(uint8_t id)
 
 Fonction pour lire l'état d'un pare-choc
 
@@ -355,7 +355,7 @@ Fonction pour lire l'état d'un pare-choc
 | Sortie | - | bool | Vrai si le pare-choc est pressé, sinon Faux |
 <br>
 
-#### uint16_t AX_ReadIR(uint8_t id) 
+#### uint16_t ROBUS_ReadIR(uint8_t id) 
 
 Fonction pour lire les données brutes du capteur infrarouge
 
