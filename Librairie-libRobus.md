@@ -306,26 +306,6 @@ Fonction pour activer l'avertisseur sonore
 | Sortie | - | void | - |
 <br>
 
-#### void AX_BuzzerON(uint32_t freq)
-
-Fonction pour moduler l'avertisseur sonore à une fréquence précise. NOTE: fonction non-bloquante. Si vous exécutez en succession plusieurs commandes AX_BuzzerON, seule la dernière sera entendue. Vous devez vous assurer d'avoir un délai de longueur suffisante entre chaque commande pour les entendre les unes à la suite des autres.
-
-| Entrées / Sorties | Nom du paramètre | Type | Description |
-|-----------|------------------|------|-------------|
-| Entrée | freq | uint32_t | Fréquence de modulation (onde carré avec rapport cyclique de 50%) |
-| Sortie | - | void | - |
-<br>
-
-#### void AX_BuzzerON(uint32_t freq, uint64_t duration)
-
-Fonction pour moduler l'avertisseur sonore à une fréquence précise pendant un temps précis. NOTE: fonction non-bloquante. Si vous exécutez en succession plusieurs commandes AX_BuzzerON, seule la dernière sera entendue. Vous devez vous assurer d'avoir un délai de longueur suffisante entre chaque commande pour les entendre les unes à la suite des autres.
-
-| Entrées / Sorties | Nom du paramètre | Type | Description |
-|-----------|------------------|------|-------------|
-| Entrée | freq | uint32_t | Fréquence de modulation (onde carré avec rapport cyclique de 50%) |
-| Entrée | duration | uint64_t | Temp total où l'avertisseur sonore est actif (ms) |
-| Sortie | - | void | - |
-<br>
 
 #### void AX_BuzzerOFF()
 
