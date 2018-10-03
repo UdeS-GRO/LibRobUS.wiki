@@ -508,3 +508,13 @@ Fonction pour lire un message déjà reçu par le module bluetooth.
 | Sortie | - | String | message du module bluetooth|
 
 <br>
+
+#### uint32_t var = REMOTE_read();
+Fonction pour lire une commande venant d'une télécommande.
+Note: renvoie 0 si aucune commande lue.
+
+| Entrées / Sorties | Nom du paramètre | Type | Description |
+|-----------|------------------|------|-------------|
+| Sortie | - | uint32_t | numero de commande|
+
+<br>
