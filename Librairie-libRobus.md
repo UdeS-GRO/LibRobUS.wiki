@@ -509,7 +509,7 @@ Fonction pour lire un message déjà reçu par le module bluetooth.
 
 <br>
 
-#### uint32_t var = REMOTE_read();
+#### uint32_t REMOTE_read();
 Fonction pour lire une commande venant d'une télécommande.
 Note: renvoie 0 si aucune commande lue.
 
