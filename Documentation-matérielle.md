@@ -8,6 +8,7 @@ Capteurs :
 * [Sonar SRF04](#sonar-srf04)
 * [Pare-choc interrupteur](#pare-choc-interrupteur)
 * [Senseur de couleur](#senseur-de-couleur)
+* [Suiveur de ligne](#suiveur-de-ligne)
 * [Senseur pyroélectrique](#senseur-pyroélectrique)
 * [Compas électronique](#compas-électronique)
 * [Senseur de flexion](#senseur-de-flexion)
@@ -53,6 +54,10 @@ Votre plateforme robotique possède quatre pare-choc interrupteur (avant, arriè
 ### Senseur de couleur
 
 Permet de déterminer la couleur d'une surface placée devant ce capteur. Il est à noter que le point focal du senseur n'est que de quelques millimètres et que la luminosité changeante affecte la couleur. Il faut donc bien contrôler l'éclairage de la surface mesurée.
+
+### Suiveur de ligne
+
+Le suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détectent les contrastes sur le plancher. Grâce à ce capteur il est possible de suivre une ligne noire sur un plancher clair.
 
 ### Senseur pyroélectrique
 
