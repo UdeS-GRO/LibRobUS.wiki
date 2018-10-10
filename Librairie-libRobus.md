@@ -219,7 +219,7 @@ Fonction pour estimer la distance avec un sonar. NOTE: les pulses de sonars peuv
 
 ## Commandes d'affichage sur LCD
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD SunStar 2004A](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD I2C de Sunfounder](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#Écran-lcd-sunfounder) de la plateforme robotique.
 
 #### void DISPLAY_SetCursor(uint8_t row, uint8_t column)
 
