@@ -119,12 +119,12 @@ Cet actionneur permet de générer des signaux sonores à partir de signaux éle
 
 ### Lecteur mp3
 
-Cette interface permet de jouer des trames audio sur sa sortie. Il est contrôlé par UART. En utilisant les fonctions de la librairie LibRobus ([fonctions mp3](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-audio)) vous pouvez changer les trames qui seront jouées. Le module lecteur mp3 fournit une sortie audio non-amplifiée (pourrait être utilisé directement avec des écouteurs passif). Un module d'amplification est disponible sur la carte inférieure d'entrée-sortie de Robus.
+Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p-2597.html) permet de jouer des trames audio sur sa sortie. Il est contrôlé par UART. En utilisant les [fonctions audio](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-audio) de la librairie LibRobus, vous pouvez changer les trames qui seront jouées. Ce module mp3 fournit une sortie audio non-amplifiée qui peut être utilisée directement avec des écouteurs passifs. Un module d'amplification est disponible sur la carte inférieure d'entrée-sortie de Robus.
 
 ### Bluetooth
 
-Cette interface permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance.
+[L'interface série Bluetooth de Sunfounder](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html) permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance. Référez-vous aux [fonctions bluetooth](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-pour-module-bluetooth) de la librairie libRobus pour le contrôler.
 
 ### Écran LCD Sunfounder
 
-Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD pour Arduino de Sunfounder](https://www.robotshop.com/ca/fr/blindage-afficheur-lcd-2004-33v-avec-retroeclairage.html) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux fonctions [LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. 
+Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD pour Arduino de Sunfounder](https://www.robotshop.com/ca/fr/blindage-afficheur-lcd-2004-33v-avec-retroeclairage.html) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux [fonctions LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. 
