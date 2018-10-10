@@ -27,7 +27,7 @@ Actionneurs :
 Interfaces:
 * [Lecteur mp3](#lecteur-mp3)
 * [Bluetooth](#bluetooth)
-* [Écran LCD SunStar 2004A](#Écran-lcd-sunstar-2004a)
+* [Écran LCD 20x4 lignes I2C](#Écran-lcd-sunfounder)
 
 ## Capteurs
 ### Encodeur
@@ -125,6 +125,6 @@ Cette interface permet de jouer des trames audio sur sa sortie. Il est contrôl�
 
 Cette interface permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance.
 
-### Écran LCD SunStar 2004A
+### Écran LCD Sunfounder
 
-L'écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser l'écran LCD SunStar 2004A qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux fonctions de la librairie libRobus pour contrôler cet écran. 
+Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD pour Arduino de Sunfounder](https://www.robotshop.com/ca/fr/blindage-afficheur-lcd-2004-33v-avec-retroeclairage.html) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux fonctions [LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. 
