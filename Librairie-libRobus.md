@@ -7,7 +7,7 @@ Cette section présente les fonctions disponible dans la librarie LibRobus.
 * [Commandes audio](#commandes-audio)
 * [Commandes sonar](#commandes-sonar)
 * [Commandes d'affichage sur LCD](#commandes-daffichage-sur-lcd)
-* [Commandes des périphériques sur l'Arduino X](#commandes-des-périphériques-sur-larduino-x)
+* [Commandes des périphériques sur l'Arduino X](#commandes-des-périphériques-sur-larduino-x-et-la-carte-dinterface)
 * [Commandes de servomoteurs](#commandes-de-servomoteurs)
 * [Commandes de gestion des rappels de fonction](#commandes-de-gestion-des-rappels-de-fonction)
 * [Commandes pour module Bluetooth](#commandes-pour-module-bluetooth)
@@ -268,22 +268,22 @@ Fonction pour réinitialiser (effacer) l'écran LCD
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec les différents périphériques intégré dans la plateforme Robus.  Voici la liste des périphériques : 
 
-* Le [capteur de courant](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Le [capteur de tension](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#float-ax_getvoltage);
 
-* Le [capteur de tension](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Le [capteur de courant](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#float-ax_getcurrent);
 
-* L'[avertisseur sonore](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* L'[avertisseur sonore](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#void-ax_buzzeron);
 
-* Le [détecteur de tension de batterie basse](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Le [détecteur de tension de batterie basse](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#bool-ax_islowbat);
 
-* Les [pare-chocs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a);
+* Les [pare-chocs](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#bool-robus_isbumperuint8_t-id);
 
-* Les [capteurs infrarouges](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lcd-sunstar-2004a).
+* Les [capteurs infrarouges](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#uint16_t-robus_readiruint8_t-id).
 <br>
 
 #### float AX_GetVoltage()
 
-Fonction pour lire la tension à l'entrée de l'Arduino X
+Fonction pour lire la tension à l'entrée de l'Arduino-X
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
@@ -292,7 +292,7 @@ Fonction pour lire la tension à l'entrée de l'Arduino X
 
 #### float AX_GetCurrent()
 
-Fonction pour lire le courant à l'entrée de l'Arduino X
+Fonction pour lire le courant à l'entrée de l'Arduino-X
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
@@ -358,7 +358,7 @@ Fonction pour lire l'état d'un pare-choc
 
 #### uint16_t ROBUS_ReadIR(uint8_t id) 
 
-Fonction pour lire les données brutes du capteur infrarouge
+Fonction pour lire les données brutes d'un capteur infrarouge
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
