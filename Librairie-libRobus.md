@@ -268,17 +268,17 @@ Fonction pour réinitialiser (effacer) l'écran LCD
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec les différents périphériques intégré dans la plateforme Robus.  Voici la liste des périphériques : 
 
-* Le [capteur de tension](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#float-ax_getvoltage);
+* Le [capteur de tension](#float-ax_getvoltage);
 
-* Le [capteur de courant](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#float-ax_getcurrent);
+* Le [capteur de courant](#float-ax_getcurrent);
 
-* L'[avertisseur sonore](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#void-ax_buzzeron);
+* L'[avertisseur sonore](#void-ax_buzzeron);
 
-* Le [détecteur de tension de batterie basse](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#bool-ax_islowbat);
+* Le [détecteur de tension de batterie basse](#bool-ax_islowbat);
 
-* Les [pare-chocs](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#bool-robus_isbumperuint8_t-id);
+* Les [pare-chocs](#bool-robus_isbumperuint8_t-id);
 
-* Les [capteurs infrarouges](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#uint16_t-robus_readiruint8_t-id).
+* Les [capteurs infrarouges](#uint16_t-robus_readiruint8_t-id).
 <br>
 
 #### float AX_GetVoltage()
