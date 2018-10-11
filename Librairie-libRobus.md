@@ -20,7 +20,9 @@ Pour utiliser la librairie libRobus il faut l'importer dans votre code. Pour ce 
 
 ` #include <librobus.h> `
 
-Note importante: Pour envoyer du texte au moniteur série (par exemple pour déverminer), utiliser la fonction Serial.println(...). Vous pouvez aussi utiliser la fonction Serial.print(...) ou Serial.printf(...) pour accumuler (concatener) plusieurs messages sur une ligne. Cette ligne sera envoyée lorsqu'il y aura une lettre «nouvelle ligne» (\n) ou un message envoyer avec Serial.println(...).
+Note importante: Pour envoyer du texte au moniteur série (par exemple pour déverminer), utiliser la fonction Serial.println(...) ou Serial.print(...). Malheureusement, il n'existe pas de base de fonction printf(...) qui permettrait de concatener diverses données en une chaîne de caractère.
+
+Dans une chaîne de texte, le code spécial ` \r ` ramène le curseur au début de la ligne en cours, ce qui permet de faire des rafraîchissements de ligne. Le code ` \n ` change de ligne et ramène le curseur au début de la ligne.
 
 Pour plus d'informations sur les fonctions de base d'Arduino, consulter le lien [suivant](https://www.arduino.cc/reference/en/#page-title).
 
@@ -204,7 +206,7 @@ Fonction pour définir le volume de la lecture audio
 
 ## Commandes sonar
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec les [sonars SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique. Vous devez d'abord connecter correctement votre(vos) sonar(s) dans les connecteurs SRF04-1 et SRF04-2 (J4 et J5) de la carte en demi-lune de RobUS avant de pouvoir utiliser ces fonctions.
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [sonars SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique. Vous devez d'abord connecter correctement votre(vos) sonar(s) dans les connecteurs SRF04-1 et SRF04-2 (J4 et J5) de la carte en demi-lune de RobUS avant de pouvoir utiliser ces fonctions. Consultez le pinout du SRF04 et le pinout des connecteurs J4 et J5 pour savoir comment assembler votre fil.
 
 #### float SONAR_GetRange(uint8_t id)
 
@@ -367,6 +369,8 @@ Fonction pour lire les données brutes du capteur infrarouge
 ## Commandes de servomoteurs
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec les [servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#servomoteur) de la plateforme robotique. Avant d'utiliser ces fonctions, vous devez brancher votre(vos) servomoteur(s) dans les connecteurs Servo1 et Servo2 (J6 et J7) de la carte en demi-lune de Robus et ajuster la tension VServo qui les alimente. La tension maximale d'alimentation d'un servomoteur est de 7.2 Volts. Le potentiomètre  "Ajust. VServo" (R3) sert à ajuster la tension VServo.
+
+Le servomoteur comporte 3 fils: le noir (GND), le rouge (VServo/alimentation positive) et le jaune ou blanc (signal de contrôle). Les 3 broches des connecteurs Servo1 et Servo2 sont identifiées. Assurez-vous de connecter votre servomoteur dans le bon sens.
 <br>
 
 #### void SERVO_Enable(uint8_t id)
