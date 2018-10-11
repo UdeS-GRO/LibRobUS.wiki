@@ -55,6 +55,12 @@ Votre plateforme robotique possède quatre pare-choc interrupteur (avant, arriè
 
 Permet de déterminer la couleur d'une surface placée devant ce capteur. Il est à noter que le point focal du senseur n'est que de quelques millimètres et que la luminosité changeante affecte la couleur. Il faut donc bien contrôler l'éclairage de la surface mesurée.
 
+#### ISL29125
+
+![ISL291251](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-1.jpg)
+![ISL291252](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-2.jpg)<br>
+Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumiere-rgb-isl29125.html) de Sparkfun se connecte sur le port I2C 3.3Volts (J8/J9) du Arduino-X. La librairie Github pour l'utiliser se trouve [ICI](https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library). Notez que ce senseur ne comporte pas de DEL pour éclairer la surface que l'on mesure. Vous devrez implémenter votre éclairage vous-même.
+
 ### Suiveur de ligne
 
 Le suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détectent les contrastes sur le plancher. Grâce à ce capteur il est possible de suivre une ligne noire sur un plancher clair.
