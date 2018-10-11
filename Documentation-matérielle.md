@@ -69,7 +69,14 @@ Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumier
 
 ### Suiveur de ligne
 
-Le suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détectent les contrastes sur le plancher. Grâce à ce capteur il est possible de suivre une ligne noire sur un plancher clair.
+Un suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détectent les contrastes sur le plancher. Grâce à ce capteur il est possible de suivre une ligne noire sur un plancher clair.
+
+#### Suiveur de ligne QTR-8A de Pololu
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/QTR-8A_back.jpg" width="400"><br>
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/QTR-8A_front.jpg" width="400">
+
+Le suiveur de ligne [QTR-8A](https://www.robotshop.com/ca/fr/mosaique-capteurs-infrarouges-qtr-8a-pololu.html) de Pololu comporte une rangée de 8 opto-réflecteurs infrarouges qui retournent des niveaux analogiques. On peut brancher ces signaux sur des entrées analogiques ou digitales du Arduino pour détecter une ligne.
 
 ### Senseur pyroélectrique
 
