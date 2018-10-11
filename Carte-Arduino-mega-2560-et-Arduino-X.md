@@ -46,11 +46,11 @@ Cette section présente en détail la carte arduinoX. Voici le schéma de la car
 
 ![j_16](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j16.png)
 
-3. Connecteurs pour communication I2C : Chaque connecteur Grove I2C donne accès aux deux ports numériques du Arduino réservés à la communication I2C (SCL et SDA). Une alimentation (5V ou 3V) ainsi qu’une mise à la masse sont aussi disponibles. Les signaux numériques provenant des connecteurs 3.3V sont remis aux niveaux logiques 5V dans un tampon bidirectionnel. Pour plus d’information sur le protocole de communication I2C, cliquer ici (lien Wikipédia de I2C). Voici un exemple de schéma électrique : 
+3. Connecteurs pour communication I2C : Quatre connecteurs Grove I2C donne accès aux ports numériques du Arduino réservés à la communication I2C (SCL et SDA). Une alimentation (5V ou 3.3V) ainsi qu’une mise à la masse sont aussi disponibles. Les signaux numériques provenant des connecteurs 3.3V sont remis aux niveaux logiques 5V dans un tampon bidirectionnel. Pour plus d’information sur le protocole de communication I2C, [cliquer ici](https://en.wikipedia.org/wiki/I%C2%B2C). Voici un exemple de schéma électrique : 
 
 ![j_10](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j10.png)
 
-4. Connecteurs pour communication UART : Chaque connecteur GroveUART donne accès à deux ports numériques du Arduino réservés à la communication UART (RX1-4 et TX1-4). Une alimentation (5V ou 3V) ainsi qu’une mise à la masse sont aussi disponibles. Les signaux numériques provenant des connecteurs 3.3V sont remis aux niveaux logiques 5V dans un tampon unidirectionnel. Pour plus d’information sur le protocole de communication UART, cliquer ici (lien Wikipédia de I2C). Voici un exemple de schéma électrique : 
+4. Connecteurs pour communication UART : Chacun des trois connecteurs Grove UART donne accès à deux ports numériques du Arduino réservés à la communication UART (RX1-4 et TX1-4). Une alimentation (5V ou 3.3V) ainsi qu’une mise à la masse sont aussi disponibles. Les signaux numériques provenant des connecteurs 3.3V sont remis aux niveaux logiques 5V dans un tampon unidirectionnel. Pour plus d’information sur le protocole de communication UART, [cliquer ici](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter). Voici un exemple de schéma électrique : 
 
 ![j_14](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j14.png)
 
