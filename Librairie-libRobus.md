@@ -343,7 +343,7 @@ Fonction pour lire l'état de l'indicateur de tension de batterie basse
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
-| Sortie | - | bool | Vrai si la tension de la batterie est critiquent basse, sinon Faux |
+| Sortie | - | bool | Vrai si la tension de la batterie est trop basse, sinon Faux |
 <br>
 
 #### bool ROBUS_IsBumper(uint8_t id)
