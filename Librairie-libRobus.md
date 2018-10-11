@@ -39,7 +39,7 @@ Fonction qui initialise toute la majorité des variables utilisées dans la libr
 <br>
 
 #### void AudioInit()
-Fonction qui initialise les variables pour utiliser les fonctions audio du module MP3
+Fonction qui initialise les variables pour utiliser les fonctions audio d'un module MP3
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
@@ -47,7 +47,7 @@ Fonction qui initialise les variables pour utiliser les fonctions audio du modul
 <br>
 
 #### void DisplayInit()
-Fonction qui initialise les variables pour un afficheur LCD
+Fonction qui initialise les variables pour un afficheur LCD I2C et place le curseur à la position 0,0 (en haut à gauche de l'écran).
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
@@ -256,7 +256,7 @@ Fonction pour déplacer le curseur sur une nouvelle ligne sur l'écran LCD
 
 #### void DISPLAY_Clear()
 
-Fonction pour réinitialisé l'écran LCD
+Fonction pour réinitialiser (effacer) l'écran LCD
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
