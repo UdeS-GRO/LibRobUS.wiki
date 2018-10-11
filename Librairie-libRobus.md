@@ -7,7 +7,7 @@ Cette section présente les fonctions disponible dans la librarie LibRobus.
 * [Commandes audio](#commandes-audio)
 * [Commandes sonar](#commandes-sonar)
 * [Commandes d'affichage sur LCD](#commandes-daffichage-sur-lcd)
-* [Commandes des périphériques sur l'Arduino X](#commandes-des-périphériques-sur-larduino-x-et-la-carte-dinterface)
+* [Commandes des périphériques sur l'Arduino-X et la carte d'interface](#commandes-des-périphériques-sur-larduino-x-et-la-carte-dinterface)
 * [Commandes de servomoteurs](#commandes-de-servomoteurs)
 * [Commandes de gestion des rappels de fonction](#commandes-de-gestion-des-rappels-de-fonction)
 * [Commandes pour module Bluetooth](#commandes-pour-module-bluetooth)
