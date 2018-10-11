@@ -204,7 +204,7 @@ Fonction pour définir le volume de la lecture audio
 
 ## Commandes sonar
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec le [sonar SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [sonars SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique. Vous devez d'abord connecter correctement votre(vos) sonar(s) dans les connecteurs SRF04-1 et SRF04-2 (J4 et J5) de la carte en demi-lune de RobUS avant de pouvoir utiliser ces fonctions.
 
 #### float SONAR_GetRange(uint8_t id)
 
@@ -366,7 +366,7 @@ Fonction pour lire les données brutes du capteur infrarouge
 
 ## Commandes de servomoteurs
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec les [servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#servomoteur) de la plateforme robotique.
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#servomoteur) de la plateforme robotique. Avant d'utiliser ces fonctions, vous devez brancher votre(vos) servomoteur(s) dans les connecteurs Servo1 et Servo2 (J6 et J7) de la carte en demi-lune de Robus et ajuster la tension VServo qui les alimente. La tension maximale d'alimentation d'un servomoteur est de 7.2 Volts. Le potentiomètre  "Ajust. VServo" (R3) sert à ajuster la tension VServo.
 <br>
 
 #### void SERVO_Enable(uint8_t id)
