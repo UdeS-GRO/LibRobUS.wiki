@@ -36,7 +36,7 @@ Les moteurs de Robus comportent des encodeurs en quadrature intégrés qui perme
 
 ### Capteur de distance GP2D12 et GP2Y0A21YK0F
 
-![GP2](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/GP2.jpg)
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/GP2.jpg" width="200">
 
 Le [GP2D12](https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/GP2D12.pdf) / [GP2Y0A21YK0F](https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/GP2Y0A21YK0F.pdf) est un télémètre infrarouge qui possède une portée de 10 cm à 80 cm. Une del infrarouge situé sur le GP2 envoie une onde infrarouge qui sera captée par une rangée de capteurs lors de son retour. La distance est déterminée en fonction de l'angle d'incidence. Le capteur du GP2 génère une tension en fonction de l'angle d'incidence de l'onde qui revient. Cette tension est lue par l'Arduino pour définir une distance. 
 
@@ -44,7 +44,8 @@ Pour utiliser un GP2, vous n'avez qu'à le connecter dans l'un des ports IR0 à 
 
 ### Sonar SRF04
 
-![SRF04](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/SRF04.jpg)<br>
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/SRF04.jpg" width="200">
+
 Un sonar émet une impulsion sonore qui sera captée après avoir rebondi sur un objet. Le temps écoulé entre l'émission et la capture détermine la distance. Le sonar disponible pour votre plateforme est le sonar [SRF04](https://www.robotshop.com/ca/fr/module-sonar-srf04-devantech.html) de Devantech. Ce Sonar a une porté de 3cm à 3m et les fonctions pour l'utiliser sont disponible dans [LibRobUS](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-sonar). Il est d'ailleurs important de noter que ce Sonar consomme un peu plus d'énergie que le GP2.
 
 Pour des informations supplémentaires, n’hésitez pas à consulter le site http://www.robot-electronics.co.uk/htm/srf04tech.htm.
@@ -61,8 +62,9 @@ Permet de déterminer la couleur d'une surface placée devant ce capteur. Il est
 
 #### ISL29125
 
-![ISL291251](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-1.jpg)
-![ISL291252](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-2.jpg)<br>
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-1.jpg" width="200">
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-2.jpg" width="200">
+
 Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumiere-rgb-isl29125.html) de Sparkfun se connecte sur le port I2C 3.3Volts (J8/J9) du Arduino-X. La librairie Github pour l'utiliser se trouve [ICI](https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library). Notez que ce senseur ne comporte pas de DEL pour éclairer la surface que l'on mesure. Vous devrez implémenter votre éclairage vous-même.
 
 ### Suiveur de ligne
