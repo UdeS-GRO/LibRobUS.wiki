@@ -477,7 +477,7 @@ Fonction qui appel les rappels de fonctions.
 
 ## Commandes pour module Bluetooth
 Le code est fait pour fonctionner avec le [module série Bluetooth de SUNFOUNDER](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html).
-Pour être compatible avec le code, connecter le module au port Serial2.
+Pour être compatible avec le code, vous devez connecter le module au port UART2 (J14) du Arduino-X.
 
 #### void BLUETOOTH_println(String msg)
 Fonction pour écrire un message au module Bluetooth
@@ -488,7 +488,7 @@ Fonction pour écrire un message au module Bluetooth
 | Sortie | - | void | - |
 
 #### void BLUETOOTH_setCallback(void (*f)())
-Fonction pour attacher une fonction de rappel à la reception de messages Bluetooth
+Fonction pour attacher une fonction de rappel à la réception de messages Bluetooth
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
