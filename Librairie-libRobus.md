@@ -476,7 +476,7 @@ Fonction qui appel les rappels de fonctions.
 | Sortie | - | void | - |
 
 ## Commandes pour module Bluetooth
-Le code est fait pour fonctionner avec le [module série Bluetooth de SUNFOUNDER](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html)
+Le code est fait pour fonctionner avec le [module série Bluetooth de SUNFOUNDER](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html).
 Pour être compatible avec le code, connecter le module au port Serial2.
 
 #### void BLUETOOTH_println(String msg)
