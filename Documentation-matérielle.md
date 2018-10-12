@@ -33,7 +33,7 @@ Interfaces:
 ## Capteurs
 ### Encodeur
 
-Les moteurs de Robus comportent des encodeurs en quadrature intégrés qui permettent de lire le sens de la rotation et la distance parcourue par les roues. Sur la carte Arduino-X il y a des circuits intégrés qui sont des compteurs d'impulsions. La fonction ENCODER_Read() permet de lire ces compteurs.
+Les moteurs de Robus comportent des encodeurs en quadrature intégrés qui permettent de connaître le sens de la rotation et la distance parcourue par les roues. La carte Arduino-X est équipée de circuits intégrés qui sont des compteurs d'impulsions. Les [fonctions d'encodeurs](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#contr%C3%B4le-des-encodeurs-des-moteurs) de LibRobUS permettent de lire ces compteurs.
 
 ### Capteur de distance GP2D12 et GP2Y0A21YK0F
 
