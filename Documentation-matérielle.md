@@ -67,6 +67,26 @@ Permet de déterminer la couleur d'une surface placée devant ce capteur. Il est
 
 Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumiere-rgb-isl29125.html) de Sparkfun se connecte sur le port I2C 3.3Volts (J8/J9) du Arduino-X. La librairie Github pour l'utiliser se trouve [ICI](https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library). Notez que ce senseur ne comporte pas de DEL pour éclairer la surface que l'on mesure. Vous devrez implémenter votre éclairage vous-même.
 
+#### ADJD-S371
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ADJD-S371-1.png" width="200">
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ADJD-S371-2.png" width="200">
+
+**Le PCB du ADJD-S371 peut être rouge ou vert**. Il se connecte le port I2C 3.3Volts (J8/J9) du Arduino-X. La broche de la DEL doit être branchée dans une des sortie numériques du Arduino.
+
+#### ADJD-S311
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ADJD-S311-1.jpg" width="200">
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ADJD-S311-2.jpg" width="200">
+
+Le ADJD-S311 de Sparkfun se connecte dans le port I2C 3.3Volts (J8/J9) du Arduino-X. La broche de la DEL doit être branchée dans une des sortie numériques du Arduino.
+
+#### Grove - Senseur de couleur I2C V2
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Grove-I2C-Color-Sensor.png" width="200">
+
+Le [Grove - Senseur de couleur I2C V2](https://www.robotshop.com/ca/fr/capteur-couleur-i2c-v2-grove.html) de [Seeedstudio](http://wiki.seeedstudio.com/Grove-I2C_Color_Sensor/) se connecte dans l'un des quatre ports I2C (J8 à J11) du Arduino-X. La DEL intégrée s'allume et s’éteint via un petit interrupteur monté sur le PCB. La librairie Github pour l'utiliser se trouve [ICI](https://github.com/Seeed-Studio/Grove_I2C_Color_Sensor_TCS3472).
+
 ### Suiveur de ligne
 
 Un suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détectent les contrastes sur le plancher. Grâce à ce capteur il est possible de suivre une ligne noire sur un plancher clair.
@@ -109,8 +129,11 @@ Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact éle
 
 ### Servomoteur
 
-Ce type d'actionneur est un moteur DC qui est lui-même asservi en angle. Ce type de moteur est très précis et souvent utilisé dans des applications qui demandent beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement (souvent un peu plus). Cependant, pour maintenir l’angle, ils consomment un fort courant. Vous pouvez les désactiver et ainsi arrêter leur consommation. Cependant, à
-partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Ils n’ont donc pas besoin de pont en H pour fonctionner. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant. Il utilise des réducteurs mécaniques (engrenage) pour augmenter sa puissance. Pour l'utiliser, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs)
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/servomoteur.jpg" width="200"><br>
+
+Ce type d'actionneur est un moteur DC asservi en angle (position). Ce type de moteur est très précis et souvent utilisé dans des applications qui demandent beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement mais notez que le standard des télécommandes de voitures et d'avions téléguidés est de 90°. La consommation d'un servomoteur augmente fortement lorsqu'il force pour maintenir une position. Vous pouvez les désactiver et ainsi arrêter leur consommation. Cependant, à partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Le servomoteur a un pont en H intégré pour fonctionner. Il utilise des réducteurs mécaniques (engrenage) pour augmenter sa puissance. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant.
+
+Pour utiliser un servomoteur, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs)
 
 ### Moteur DC
 
@@ -138,12 +161,18 @@ Cet actionneur permet de générer des signaux sonores à partir de signaux éle
 
 ### Lecteur mp3
 
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/GroveMP3v2.jpg" width="200"><br>
+
 Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p-2597.html) permet de jouer des trames audio sur sa sortie. Il est contrôlé par UART. En utilisant les [fonctions audio](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-audio) de la librairie LibRobus, vous pouvez changer les trames qui seront jouées. Ce module mp3 fournit une sortie audio non-amplifiée qui peut être utilisée directement avec des écouteurs passifs. Un module d'amplification est disponible sur la carte inférieure d'entrée-sortie de Robus.
 
 ### Bluetooth
 
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/SerialBluetoothmodule.jpg" width="200"><br>
+
 [L'interface série Bluetooth de Sunfounder](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html) permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance. Référez-vous aux [fonctions bluetooth](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-pour-module-bluetooth) de la librairie libRobus pour le contrôler.
 
 ### Écran LCD Sunfounder
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/LCDI2C.png" width="200"><br>
 
 Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD pour Arduino de Sunfounder](https://www.robotshop.com/ca/fr/blindage-afficheur-lcd-2004-33v-avec-retroeclairage.html) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux [fonctions LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. 
