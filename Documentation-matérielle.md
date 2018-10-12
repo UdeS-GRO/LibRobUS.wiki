@@ -98,6 +98,10 @@ Un suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détecten
 
 Le suiveur de ligne [QTR-8A](https://www.robotshop.com/ca/fr/mosaique-capteurs-infrarouges-qtr-8a-pololu.html) de Pololu comporte une rangée de 8 opto-réflecteurs infrarouges qui retournent des niveaux analogiques. On peut brancher ces signaux sur des entrées analogiques ou digitales du Arduino pour détecter une ligne.
 
+Les QTR-8A du département **ne doivent pas être modifiés**. Si vous connectez les pins VCC et GND correctement sur le +5V, les diodes infrarouges s'allumeront d'elles-même et les réflecteurs retourneront des mesures.
+
+[Manuel de l'usager](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/QTR-8x.pdf) du QTR-8A.
+
 ### Senseur pyroélectrique
 
 Ce type de capteur est utilisé pour détecter des sources de chaleur en mouvement. Différent modèles requièrent différentes interfaces. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
