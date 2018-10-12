@@ -65,7 +65,9 @@ Permet de déterminer la couleur d'une surface placée devant ce capteur. Il est
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-1.jpg" width="200">
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ISL29125-2.jpg" width="200">
 
-Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumiere-rgb-isl29125.html) de Sparkfun se connecte sur le port I2C 3.3Volts (J8/J9) du Arduino-X. La librairie Github pour l'utiliser se trouve [ICI](https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library). Notez que ce senseur ne comporte pas de DEL pour éclairer la surface que l'on mesure. Vous devrez implémenter votre éclairage vous-même.
+Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumiere-rgb-isl29125.html) de Sparkfun se connecte sur le port I2C 3.3Volts (J8/J9) du Arduino-X. Notez que ce senseur ne comporte pas de DEL pour éclairer la surface que l'on mesure. Vous devrez implémenter votre éclairage vous-même.
+
+La librairie Github pour l'utiliser se trouve [ICI](https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library). 
 
 #### ADJD-S371
 
@@ -74,6 +76,10 @@ Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumier
 
 **Le PCB du ADJD-S371 peut être rouge ou vert**. Il se connecte le port I2C 3.3Volts (J8/J9) du Arduino-X. La broche de la DEL doit être branchée dans une des sortie numériques du Arduino.
 
+[Schéma électrique du capteur ADJD-S371](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S371_sfe_schema.pdf).<br>
+[Fiche technique du capteur ADJD-S371](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S371_datasheet.pdf).<br>
+[Note d'application du capteur ADJD-S371](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_S371_app_note.pdf).
+
 #### ADJD-S311
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ADJD-S311-1.jpg" width="200">
@@ -81,11 +87,17 @@ Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumier
 
 Le ADJD-S311 de Sparkfun se connecte dans le port I2C 3.3Volts (J8/J9) du Arduino-X. La broche de la DEL doit être branchée dans une des sortie numériques du Arduino.
 
+[Schéma électrique du capteur ADJD-S311](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_sfe_schema.pdf)<br>
+[Fiche technique du capteur ADJD-S311](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_datasheet.pdf)<br>
+[Note d'application du capteur ADJD-S311](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_S371_app_note.pdf).
+
 #### Grove - Senseur de couleur I2C V2
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Grove-I2C-Color-Sensor.png" width="200">
 
-Le [Grove - Senseur de couleur I2C V2](https://www.robotshop.com/ca/fr/capteur-couleur-i2c-v2-grove.html) de [Seeedstudio](http://wiki.seeedstudio.com/Grove-I2C_Color_Sensor/) se connecte dans l'un des quatre ports I2C (J8 à J11) du Arduino-X. La DEL intégrée s'allume et s’éteint via un petit interrupteur monté sur le PCB. La librairie Github pour l'utiliser se trouve [ICI](https://github.com/Seeed-Studio/Grove_I2C_Color_Sensor_TCS3472).
+Le [Grove - Senseur de couleur I2C V2](https://www.robotshop.com/ca/fr/capteur-couleur-i2c-v2-grove.html) de [Seeedstudio](http://wiki.seeedstudio.com/Grove-I2C_Color_Sensor/) se connecte dans l'un des quatre ports I2C (J8 à J11) du Arduino-X. La DEL intégrée s'allume et s’éteint via un petit interrupteur monté sur le PCB.
+
+La librairie Github pour l'utiliser se trouve [ICI](https://github.com/Seeed-Studio/Grove_I2C_Color_Sensor_TCS3472).
 
 ### Suiveur de ligne
 
@@ -137,7 +149,7 @@ Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact éle
 
 Ce type d'actionneur est un moteur DC asservi en angle (position). Ce type de moteur est très précis et souvent utilisé dans des applications qui demandent beaucoup de précision et de répétabilité. La plupart des servomoteurs ont environ 180° de mouvement mais notez que le standard des télécommandes de voitures et d'avions téléguidés est de 90°. La consommation d'un servomoteur augmente fortement lorsqu'il force pour maintenir une position. Vous pouvez les désactiver et ainsi arrêter leur consommation. Cependant, à partir du moment où ils sont désactivés, ils ne conserveront plus l’angle de commande et se comporteront comme s’ils n’étaient pas branchés. Contrairement aux moteurs DC, les servomoteurs ont une alimentation séparée du signal de contrôle. Le servomoteur a un pont en H intégré pour fonctionner. Il utilise des réducteurs mécaniques (engrenage) pour augmenter sa puissance. Assurez-vous cependant que l’alimentation soit capable de fournir suffisamment de courant.
 
-Pour utiliser un servomoteur, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs)
+Pour utiliser un servomoteur, référez-vous à la section [Commandes de servomoteurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-de-servomoteurs).
 
 ### Moteur DC
 
