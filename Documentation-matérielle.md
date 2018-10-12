@@ -67,6 +67,8 @@ Permet de déterminer la couleur d'une surface placée devant ce capteur. Il est
 
 Le [ISL29125](https://www.robotshop.com/ca/fr/platine-deploiement-capteur-lumiere-rgb-isl29125.html) de Sparkfun se connecte sur le port I2C 3.3Volts (J8/J9) du Arduino-X. Notez que ce senseur ne comporte pas de DEL pour éclairer la surface que l'on mesure. Vous devrez implémenter votre éclairage vous-même.
 
+[Schéma électrique du capteur ISL29125](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/ISL29125_Breakout-v10.pdf).<br>
+[Fiche technique du ISL29125](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/ISL29125_datasheet.pdf).<br>
 La librairie Github pour l'utiliser se trouve [ICI](https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library). 
 
 #### ADJD-S371
