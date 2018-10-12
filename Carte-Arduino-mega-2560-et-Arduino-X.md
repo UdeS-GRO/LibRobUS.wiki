@@ -22,7 +22,11 @@ Dans le cadre du projet de session de S1, vous utiliserez l'Arduino Mega 2560 co
 
 ## Carte Arduino X
 
-La carte Arduino X a été développée par l'université de Sherbrooke pour interfacer facilement la carte Arduino Mega 2560 avec vos projets. 
+![photoArduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Arduino-Xphysical.jpg)
+
+La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf) a été développée par l'université de Sherbrooke pour interfacer facilement la carte Arduino Mega 2560 avec vos projets.
+
+[LES PLANS SE TROUVENT ICI](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf).
 
 ### Connecteur de type Grove
 
@@ -32,7 +36,7 @@ Les connecteurs Grove (Seeedstudio) sont des connecteurs universels à 4 pins pe
 
 ### Spécifications techniques
 
-Cette section présente en détail la carte arduinoX. Voici le schéma de la carte avec la documentation associée.
+Cette section présente en détail la carte arduino-X. Voici le schéma de la carte avec la documentation associée.
 
 <br>
 
