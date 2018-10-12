@@ -15,6 +15,7 @@ Capteurs :
 * [Accéléromètre](#accéléromètre)
 * [Photorésistance](#photorésistance)
 * [Senseur de position de machine à boule](#senseur-de-position-de-machine-à-boule)
+* [Lecteur RFID](#lecteur-rfid)
 
 Actionneurs : 
 * [Servomoteur](#servomoteur)
@@ -140,6 +141,12 @@ Ces résistances ont une valeur qui varie en fonction de la lumière présente. 
 ### Senseur de position de machine à boule
 
 Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact électrique entre ses pattes.
+
+### Lecteur RFID
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ID-20LA.png" width="200"><br>
+
+Un lecteur RFID, comme par exemple le [ID-12](https://www.robotshop.com/ca/fr/module-lecteur-rfid-id-12.html), le [ID-20A](https://www.robotshop.com/ca/fr/lecteur-rfid-id-20la-125khz.html) et le [Lecteur RFID Parallax](https://www.robotshop.com/ca/fr/lecteur-rfid-parallax-seriel.html), peut lire une balise RFID. La balise s'énergise lorsqu'elle entre dans le champs magnétique du lecteur et émet l'information qu'elle contient. Les balises sont très petites, ce qui permet de les dissimuler dans n'importe quel objet.
 
 <br>
 
