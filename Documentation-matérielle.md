@@ -39,7 +39,7 @@ Les moteurs de Robus comportent des encodeurs en quadrature intégrés qui perme
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/GP2.jpg" width="200">
 
-Le [GP2D12](https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/GP2D12.pdf) / [GP2Y0A21YK0F](https://media.digikey.com/pdf/Data%20Sheets/Sharp%20PDFs/GP2Y0A21YK0F.pdf) est un télémètre infrarouge qui possède une portée de 10 cm à 80 cm. Une del infrarouge situé sur le GP2 envoie une onde infrarouge qui sera captée par une rangée de capteurs lors de son retour. La distance est déterminée en fonction de l'angle d'incidence. Le capteur du GP2 génère une tension en fonction de l'angle d'incidence de l'onde qui revient. Cette tension est lue par l'Arduino pour définir une distance. 
+Le [GP2D12](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/GP2D12.pdf) / [GP2Y0A21YK0F](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/GP2Y0A21YK0F.pdf) est un télémètre infrarouge qui possède une portée de 10 cm à 80 cm. Une del infrarouge situé sur le GP2 envoie une onde infrarouge qui sera captée par une rangée de capteurs lors de son retour. La distance est déterminée en fonction de l'angle d'incidence. Le capteur du GP2 génère une tension en fonction de l'angle d'incidence de l'onde qui revient. Cette tension est lue par l'Arduino pour définir une distance. 
 
 Pour utiliser un GP2, vous n'avez qu'à le connecter dans l'un des ports IR0 à IR3 (J9 à J12) de la carte en demi-lune de RobUS et d'utiliser les fonctions [ROBUS_ReadIR()](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#uint16_t-robus_readiruint8_t-id) ou ANALOG_read().
 
