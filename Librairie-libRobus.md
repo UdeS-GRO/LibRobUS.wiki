@@ -11,6 +11,7 @@ Cette section présente les fonctions disponible dans la librarie LibRobus.
 * [Commandes de servomoteurs](#commandes-de-servomoteurs)
 * [Commandes de gestion des rappels de fonction](#commandes-de-gestion-des-rappels-de-fonction)
 * [Commandes pour module Bluetooth](#commandes-pour-module-bluetooth)
+* [Commande pour télécommande de télévision](#commandes-pour-télécommande-de-télévision)
 
 <br>
 
@@ -512,6 +513,10 @@ Fonction pour lire un message déjà reçu par le module bluetooth.
 | Sortie | - | String | message du module bluetooth|
 
 <br>
+
+## Commandes pour télécommande de télévision
+
+La carte Arduino-X comporte un récepteur infrarouge (U10) compatible avec les télécommandes de télévisions, de lecteur de disque et du câble. Ce capteur n'est cependant pas connecté au ArduinoMega par défaut. Vous devez brancher la broche "IR" de J23 sur DIGITAL 37 du Arduino.
 
 #### uint32_t REMOTE_read();
 Fonction pour lire une commande venant d'une télécommande.
