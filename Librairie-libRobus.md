@@ -21,11 +21,13 @@ Pour utiliser la librairie libRobus il faut l'importer dans votre code. Pour ce 
 
 ` #include <librobus.h> `
 
-Note importante: Pour envoyer du texte au moniteur série (par exemple pour déverminer), utiliser la fonction Serial.println(...) ou Serial.print(...). Malheureusement, il n'existe pas de base de fonction printf(...) qui permettrait de concatener diverses données en une chaîne de caractère.
+**Note importante:** Pour envoyer du texte au moniteur série (par exemple pour déverminer), utiliser la fonction Serial.println(...) ou Serial.print(...). Malheureusement, il n'existe pas de base de fonction printf(...) qui permettrait de concatener diverses données en une chaîne de caractère.
 
 Dans une chaîne de texte, le code spécial ` \r ` ramène le curseur au début de la ligne en cours, ce qui permet de faire des rafraîchissements de ligne. Le code ` \n ` change de ligne et ramène le curseur au début de la ligne.
 
 Pour plus d'informations sur les fonctions de base d'Arduino, consulter le lien [suivant](https://www.arduino.cc/reference/en/#page-title).
+
+<br>
 
 ## Initialisation libRobus
 
@@ -37,6 +39,24 @@ Fonction qui initialise toute la majorité des variables utilisées dans la libr
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
 | Sortie | - | void | - |
+
+BoardInit() effectue les opérations suivantes:
+
+* Initialise Serial0 (le terminal USB) à 9600 Bauds;
+* initialise le Arduino-X:
+  * initialise le piézo;
+  * initialise le détecteur de batterie faible;
+  * initialise le senseur de courant et de tension;
+  * initialise le contrôle des moteurs;
+  * initialise les compteurs des encodeurs en quadrature des roues;
+* initialise la carte d'interface en demi-lune de RobUS:
+  * initialise les pare-chocs;
+  * initialise le contrôle des servomoteurs;
+  * initialise le contrôle des sonars et
+* initialise Digital 37 pour le récepteur de télécommande infrarouge.
+
+**Note:** BoarInit() n'utilise pas la librairie Wire.h, la librairie I2C standard de Arduino. Si vous en avez de besoin pour un senseur/actionneur que vous désirez ajouter à votre projet, vous devrez l'ajouter vous-même et appeler Wire.Begin() dans setup().
+
 <br>
 
 #### void AudioInit()
@@ -207,7 +227,7 @@ Fonction pour définir le volume de la lecture audio
 
 ## Commandes sonar
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec les [sonars SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique. Vous devez d'abord connecter correctement votre(vos) sonar(s) dans les connecteurs SRF04-1 et SRF04-2 (J4 et J5) de la carte en demi-lune de RobUS avant de pouvoir utiliser ces fonctions. Consultez le pinout du SRF04 et le pinout des connecteurs J4 et J5 pour savoir comment assembler votre fil.
+Cette sous-section présente les fonctions qui permettent d'interagir avec les [sonars SRF04](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#sonar-srf04) de la plateforme robotique. ` Vous devez d'abord connecter correctement votre(vos) sonar(s) dans les connecteurs SRF04-1 et SRF04-2 (J4 et J5) de la carte en demi-lune de RobUS avant de pouvoir utiliser ces fonctions. ` Consultez le pinout du SRF04 et le pinout des connecteurs J4 et J5 pour savoir comment assembler votre fil.
 
 #### float SONAR_GetRange(uint8_t id)
 
@@ -222,7 +242,7 @@ Fonction pour estimer la distance avec un sonar. NOTE: les pulses de sonars peuv
 
 ## Commandes d'affichage sur LCD
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD I2C de Sunfounder](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#Écran-lcd-sunfounder) de la plateforme robotique. L'afficheur doit d'abord être connecté sur le bus I2C 5 Volts (J10 ou J11) pour pouvoir fonctionner. Le potentiomètre présent derrière le LCD sert à ajuster le contraste de l'écran.
+Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD I2C de Sunfounder](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#Écran-lcd-sunfounder) de la plateforme robotique. ` Pour pouvoir fonctionner, l'afficheur doit d'abord être connecté sur le bus I2C 5 Volts (J10 ou J11). ` Le potentiomètre présent derrière le LCD sert à ajuster le contraste de l'écran.
 
 #### void DISPLAY_SetCursor(uint8_t row, uint8_t column)
 
@@ -476,9 +496,11 @@ Fonction qui appel les rappels de fonctions.
 |-----------|------------------|------|-------------|
 | Sortie | - | void | - |
 
+<br>
+
 ## Commandes pour module Bluetooth
 Le code est fait pour fonctionner avec le [module série Bluetooth de SUNFOUNDER](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html).
-Pour être compatible avec le code, vous devez connecter le module au port UART2 (J14) du Arduino-X.
+` Pour être compatible avec le code, vous devez connecter le module au port UART2 (J14) du Arduino-X. `
 
 #### void BLUETOOTH_println(String msg)
 Fonction pour écrire un message au module Bluetooth
@@ -516,7 +538,7 @@ Fonction pour lire un message déjà reçu par le module bluetooth.
 
 ## Commandes pour télécommande de télévision
 
-La carte Arduino-X comporte un récepteur infrarouge (U10) compatible avec les télécommandes de télévisions, de lecteur de disque et du câble. Ce capteur n'est cependant pas connecté au ArduinoMega par défaut. Vous devez brancher la broche "IR" de J23 sur DIGITAL 37 du Arduino.
+La carte Arduino-X comporte un récepteur infrarouge (U10) compatible avec les télécommandes de télévisions, de lecteur de disque et du câble. Ce capteur n'est cependant pas connecté au ArduinoMega par défaut. ` Pour utiliser le récepteur infrarouge, vous devez brancher la broche "IR" de J23 sur DIGITAL 37 du Arduino. `
 
 #### uint32_t REMOTE_read();
 Fonction pour lire une commande venant d'une télécommande.
