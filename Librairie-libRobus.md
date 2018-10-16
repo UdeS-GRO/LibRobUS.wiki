@@ -502,6 +502,8 @@ Fonction qui appel les rappels de fonctions.
 Le code est fait pour fonctionner avec le [module série Bluetooth de SUNFOUNDER](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html).
 ` Pour être compatible avec le code, vous devez connecter le module au port UART2 (J14) du Arduino-X. `
 
+Le module, une fois alimenté correctement, apparaîtra dans la liste des appareils Bluetooth détecté par votre téléphone intelligent sous le nom ` ELET_BLE_XXXXXX `  Ensuite, une façon simple de vérifier la communication est de lui envoyer la commande ` AT+MAC? `. Le module retourne alors une chaîne de texte ASCII contenant son adresse.
+
 #### void BLUETOOTH_println(String msg)
 Fonction pour écrire un message au module Bluetooth
 
