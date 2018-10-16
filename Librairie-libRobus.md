@@ -138,7 +138,7 @@ Fonction pour réinitialiser le compteur de pulses de l'encodeur après avoir lu
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec le [lecteur mp3](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lecteur-mp3) de la plateforme robotique. Le code est fait pour s'interfacer au module [MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p-2597.html).
 
-`Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15).`
+`Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15)`, puis [l'initialiser](#void-audioinit).
  
 
 #### void AUDIO_Play(uint16_t track)
@@ -242,7 +242,7 @@ Fonction pour estimer la distance avec un sonar. NOTE: les pulses de sonars peuv
 
 ## Commandes d'affichage sur LCD
 
-Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD I2C de Sunfounder](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#Écran-lcd-sunfounder) de la plateforme robotique. ` Pour pouvoir fonctionner, l'afficheur doit d'abord être connecté sur le bus I2C 5 Volts (J10 ou J11). ` Le potentiomètre présent derrière le LCD sert à ajuster le contraste de l'écran.
+Cette sous-section présente les fonctions qui permettent d'interagir avec l'[écran LCD I2C de Sunfounder](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#Écran-lcd-sunfounder) de la plateforme robotique. ` Pour pouvoir fonctionner, l'afficheur doit d'abord être connecté sur le bus I2C 5 Volts (J10 ou J11) `, puis [l'initialiser](#void-displayinit). Le potentiomètre présent derrière le LCD sert à ajuster le contraste de l'écran.
 
 #### void DISPLAY_SetCursor(uint8_t row, uint8_t column)
 
@@ -500,7 +500,7 @@ Fonction qui appel les rappels de fonctions.
 
 ## Commandes pour module Bluetooth
 Le code est fait pour fonctionner avec le [module série Bluetooth de SUNFOUNDER](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html).
-` Pour être compatible avec le code, vous devez connecter le module au port UART2 (J14) du Arduino-X. `
+` Pour être compatible avec le code, vous devez connecter le module au port UART2 (J14) du Arduino-X `, puis [l'initialiser](#void-bluetoothinit).
 
 Le module, une fois alimenté correctement, apparaîtra dans la liste des appareils Bluetooth détecté par votre téléphone intelligent sous le nom ` ELET_BLE_XXXXXX `  Ensuite, une façon simple de vérifier la communication est de lui envoyer la commande ` AT+MAC? `. Le module retourne alors une chaîne de texte ASCII contenant son adresse.
 
@@ -530,7 +530,7 @@ Fonction pour lire un message déjà reçu par le module bluetooth.
 
 #### String BLUETOOTH_read()
 Fonction pour lire un message déjà reçu par le module bluetooth.
-`Le message sera sera renvoyé par la fonction`
+`Le message sera renvoyé par la fonction`
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
