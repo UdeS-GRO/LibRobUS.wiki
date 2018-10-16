@@ -16,6 +16,7 @@ Capteurs :
 * [Photorésistance](#photorésistance)
 * [Senseur de position de machine à boule](#senseur-de-position-de-machine-à-boule)
 * [Lecteur RFID](#lecteur-rfid)
+* [IMU](#imu)
 
 Actionneurs : 
 * [Servomoteur](#servomoteur)
@@ -147,6 +148,12 @@ Ce senseur contient une boule qui, lorsqu’agitée, peut créer un contact éle
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/ID-20LA.png" width="200"><br>
 
 Un lecteur RFID, comme par exemple le [ID-12](https://www.robotshop.com/ca/fr/module-lecteur-rfid-id-12.html), le [ID-20A](https://www.robotshop.com/ca/fr/lecteur-rfid-id-20la-125khz.html) et le [Lecteur RFID Parallax](https://www.robotshop.com/ca/fr/lecteur-rfid-parallax-seriel.html), peut lire une balise RFID. La balise s'énergise lorsqu'elle entre dans le champs magnétique du lecteur et émet l'information qu'elle contient. Les balises sont très petites, ce qui permet de les dissimuler dans n'importe quel objet.
+
+### IMU
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/IMU_9DOF.png" width="200"><br>
+
+Une [IMU (Inertial Measurement Unit)](https://www.robotshop.com/ca/fr/imu-2000-sec-16g-grove.html) permet de se situer dans l'espace. Ce senseur est un amalgame de plusieurs senseurs, d'où son nom. Il est composé au minimum d'accéléromètres sur les 3 axes ainsi que de gyroscopes sur 3 axes. Les modèles plus complets comportent entre autre des compas magnétiques sur les 3 axes.
 
 <br>
 
