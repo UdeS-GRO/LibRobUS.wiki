@@ -80,10 +80,10 @@ La librairie Github pour l'utiliser se trouve [ICI](https://github.com/sparkfun/
 
 **Le PCB du ADJD-S371 peut être rouge ou vert**. Il se connecte dans le port I2C 3.3Volts (J8/J9) du Arduino-X. La broche de la DEL doit être branchée dans une des sortie numériques du Arduino.
 
-[Librairie pour Arduino](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/code/ADJDS311.zip). Un exemple d'utilisation de la librairie se trouve à la fin du .h.<br>
 [Schéma électrique du capteur ADJD-S371](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S371_sfe_schema.pdf).<br>
 [Fiche technique du capteur ADJD-S371](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S371_datasheet.pdf).<br>
-[Note d'application du capteur ADJD-S371](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_S371_app_note.pdf).
+[Note d'application du capteur ADJD-S371](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_S371_app_note.pdf).<br>
+[Librairie pour Arduino](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/code/ADJDS311.zip). Un exemple d'utilisation de la librairie se trouve à la fin du .h.
 
 #### ADJD-S311
 
@@ -94,7 +94,8 @@ Le ADJD-S311 de Sparkfun se connecte dans le port I2C 3.3Volts (J8/J9) du Arduin
 
 [Schéma électrique du capteur ADJD-S311](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_sfe_schema.pdf)<br>
 [Fiche technique du capteur ADJD-S311](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_datasheet.pdf)<br>
-[Note d'application du capteur ADJD-S311](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_S371_app_note.pdf).
+[Note d'application du capteur ADJD-S311](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/S311_S371_app_note.pdf).<br>
+[Librairie pour Arduino](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/code/ADJDS311.zip). Un exemple d'utilisation de la librairie se trouve à la fin du .h.
 
 #### Grove - Senseur de couleur I2C V2
 
