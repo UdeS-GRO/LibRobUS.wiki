@@ -138,7 +138,7 @@ Fonction pour réinitialiser le compteur de pulses de l'encodeur après avoir lu
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec le [lecteur mp3](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#lecteur-mp3) de la plateforme robotique. Le code est fait pour s'interfacer au module [MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p-2597.html).
 
-`Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur Grove J15)`, puis [l'initialiser](#void-audioinit).
+`Pour utiliser le lecteur mp3, il faut connecter le module au port série 3 (Connecteur UART3/J15)`, puis [l'initialiser](#void-audioinit).
  
 
 #### void AUDIO_Play(uint16_t track)
