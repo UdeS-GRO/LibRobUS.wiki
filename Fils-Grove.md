@@ -1,3 +1,31 @@
-Le standard Grove, de Seeedstudio, est de base un connecteur propriétaire à quatre broches. Les deux premières sont des entrées/sorties, le 3e est un +3.3V ou +5V et le 4e est la masse.
+Le standard Grove, de Seeedstudio, est de base un connecteur propriétaire à quatre broches.
 
-Vous pouvez donc alimenter et communiquer votre senseur avec un seul fil.
+Les deux premières sont des entrées/sorties (fil jaune et fil blanc).<br>
+La 3e est un +3.3V ou +5V (fil rouge).<br>
+La 4e broche est la masse (fil noir).
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/01-Connecteurs_Grove.jpg" width="300">
+<br>
+
+Vous pouvez donc alimenter et communiquer avec votre senseur à l'aide d'un seul fil.
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/02-FilGrove.jpg" width="300">
+<br>
+
+Les fils sont aussi de nature propriétaire. Il faut donc les acheter pré-assemblé chez les revendeurs, comme par exemple Seeedstudio, Robotshop ou même Digi-Key.
+
+## Fabriquer un fil Grove pour un senseur qui n'est pas Grove
+
+Vous allez devoir fabriquer votre propre fil si vous désirez connecter votre senseur non-Grove sur un connecteur Grove. Commencez avec un fil Grove coupé en deux. Vous aurez un connecteur Grove à un bout et 4 fils à l'autre bout.
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/03-Demi-filGrove.jpg" width="300">
+<br>
+
+Coupez-vous 4 fils multi-brins de la longueur que vous désirez et de la même couleur que les fils Grove.
+
+Dénudez le bout des fils du connecteur Grove et un des bout de vos fils. À l'aide d'un fer à souder, étamez le bouts des fils.
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/04-Filsetames.jpg">
+<br>
+
+Placez les deux bouts face à face, collez-les et chauffez le tout à l'aide d'un fer à souder.
