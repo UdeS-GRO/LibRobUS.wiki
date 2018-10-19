@@ -33,13 +33,13 @@ La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/A
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/01-Connecteurs_Grove.jpg" width="300"><br>
 Les connecteurs Grove (Seeedstudio) sont des connecteurs universels à 4 pins permettant une standardisation lors de l’interfaçage de périphériques dans des prototypes.
 
-Vous aurez besoin d'un fil Grove, acheté ou fabriqué, pour pouvoir vous connecter dessus.
+Vous aurez besoin d'un [fil Grove, acheté ou fabriqué](https://github.com/UdeS-GRO/LibRobUS/wiki/Fils-Grove), pour pouvoir vous connecter dessus.
 
 <br>
 
 ### Spécifications techniques
 
-Cette section présente en détail la carte arduino-X. Voici le schéma de la carte avec la documentation associée.
+Cette section présente en détail la carte Arduino-X. Voici le schéma de la carte avec la documentation associée.
 
 <br>
 
@@ -63,7 +63,7 @@ Cette section présente en détail la carte arduino-X. Voici le schéma de la ca
 
 5. Connecteur boutons (J22): Ce connecteur à 5 pins permet d’interfacer la sortie des 5 boutons-poussoirs plus hauts. Il suffit de connecter un fil du connecteur vers une entrée (libre) numérique ou analogique du Arduino.
 
-6. Connecteur carte I/O (J1) : Ce connecteur permet l’échange de signaux entre la carte I/O et la carte ArduinoX/Arduino.
+6. Connecteur carte I/O (J1) : Ce connecteur permet l’échange de signaux entre la carte I/O et la carte Arduino-X/Arduino.
 
 7. Boutons : il s’agit de 5 boutons-poussoirs pouvant être interfacés avec le Arduino par le connecteur J22. Voici le schéma électrique pour l’un des boutons-poussoirs : 
 
@@ -71,7 +71,7 @@ Cette section présente en détail la carte arduino-X. Voici le schéma de la ca
 
 8. Circuit de conversions numérique à analogique : Ce circuit n’est pas soudé sur votre carte.
 
-9. Démodulateur infrarouge (IR) : Ce dispositif permet de démoduler des signaux infrarouges provenant de télécommandes. Sa sortie est disponible sur le connecteur J23. Pour lire le signal démodulé, il faut connecter cette sortie à une entrée numérique du Arduino. Il faut aussi une librairie permettant de décoder les différents protocoles de communication des télécommandes (https://github.com/z3t0/Arduino-IRremote).
+9. Démodulateur infrarouge (IR) : Ce dispositif permet de démoduler des signaux infrarouges provenant de télécommandes. Sa sortie est disponible sur le connecteur J23. Pour lire le signal démodulé, il faut connecter cette sortie à l'entrée Digital 37 du Arduino puis utiliser la fonction [REMOTE_read()](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#uint32_t-remote_read) dans LibRobUS.
 
 10. Connecteur IR et DELs (J23) : Ce connecteur permet d’interfacer la sortie du Démodulateur infrarouge ainsi que des DELs.
 
@@ -81,13 +81,13 @@ Cette section présente en détail la carte arduino-X. Voici le schéma de la ca
 
 12. Connecteurs pour contrôleur de moteur : Ces deux connecteurs permettent d’interfacer la carte Arduino aux contrôleurs de moteur à courant continu. Deux signaux de contrôle sont présents sur les 2 pins numériques, soit le signal de direction et le signal de PWM. Ces signaux permettront de contrôler un pont en H et ultimement un moteur. Une alimentation 5V et une mise à la masse sont aussi nécessaires pour aliment le contrôleur. 
 
-13. Connecteurs pour encodeur de moteur : Ces deux connecteurs permettent d’interfacer un encodeur en quadrature d’un moteur avec un compteur de pulse sur l’ArduinoX.
+13. Connecteurs pour encodeur de moteur : Ces deux connecteurs permettent d’interfacer un encodeur en quadrature d’un moteur avec un compteur de pulse sur l’Arduino-X.
 
-14. DELs indicatrices de tension : Deux DELs permettant de valider que la tension de 12V ainsi que celle de 5V sont disponibles sur la carte arduinoX.
+14. DELs indicatrices de tension : Deux DELs permettant de valider que la tension de 12V ainsi que celle de 5V sont disponibles sur la carte Arduino-X.
 
 15. Connecteur pour alimentation des moteurs : Connecteur permettant d’alimenter les contrôleurs de moteur à 12V.
 
-16. Interrupteur d’alimentation principal : Permets de mettre sous tension l’ensemble du robot.
+16. Interrupteur d’alimentation principal : Permet de mettre sous tension l’ensemble du robot.
 
 17. Connecteur d’alimentation principale : Permet de connecter la batterie 12V. Note: La diode D2 (un Transient Voltage Suppressor) empêche l'alimentation de dépasser 12V. Si vous branchez une batterie supérieure à 12V, D2 la "siphonnera" pour la descendre à 12V, ce qui drainera la batterie inutilement.
 
