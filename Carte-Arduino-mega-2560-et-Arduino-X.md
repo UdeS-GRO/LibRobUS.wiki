@@ -30,7 +30,10 @@ La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/A
 
 ### Connecteur de type Grove
 
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/01-Connecteurs_Grove.jpg" width="300"><br>
 Les connecteurs Grove (Seeedstudio) sont des connecteurs universels à 4 pins permettant une standardisation lors de l’interfaçage de périphériques dans des prototypes.
+
+Vous aurez besoin d'un fil Grove, acheté ou fabriqué, pour pouvoir vous connecter dessus.
 
 <br>
 
