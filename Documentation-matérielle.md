@@ -1,6 +1,12 @@
 Cette section présente les différents composants qu'il vous est possible d'utiliser dans le projet. La plupart des capteurs et actionneurs présentés ci-dessous ont une fiche technique. Vous pouvez facilement la trouver en recherchant le numéro de pièce dans un moteur de recherche avec le mot « datasheet », ou encore « application note ». Assurez-vous de bien la comprendre, car on y trouve une grande quantité d’informations permettant de faire fonctionner les dispositifs, et aussi certaines spécifications importantes qui peuvent nous aider à prévoir certains problèmes. 
 
-Voici la liste des composants : 
+## Les connecteurs Grove
+
+La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobus/wiki/Carte-Arduino-mega-2560-et-Arduino-X) est équipée de nombreux connecteurs Grove. Connecter un senseur qui comporte un connecteur Grove est donc très facile. Cependant il est quand même possible de connecter un senseur/actionneur qui ne comporte pas de connecteur Grove s'il n'a besoin que d'une alimentation +5V max et de deux lignes pour communiquer, qu'elles soient numériques ou analogiques. C'est le cas de pratiquement tout ce qui communique part port I2C, port sériel (UART), qui retourne 1 ou 2 bits ou 1 ou 2 tensions analogiques.
+
+Vous n'avez qu'à vous fabriquer un [fil d'interface dédié](https://github.com/UdeS-GRO/LibRobUS/wiki/Fils-Grove) à votre senseur/actionneur.
+
+## Senseurs, actionneurs et interfaces populaires
 
 Capteurs : 
 * [Encodeur](#encodeur)
