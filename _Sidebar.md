@@ -4,4 +4,5 @@
 4. [Utilisation de ROBUS](https://github.com/UdeS-GRO/LibRobus/wiki/Utilisation-de-robus)
 5. [Documentation matérielle](https://github.com/UdeS-GRO/LibRobus/wiki/Documentation-matérielle)
 6. [Librairie libRobus](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus)
-7. [FAQ](https://github.com/UdeS-GRO/LibRobus/wiki/FAQ)
+7. [Fils Grove](https://github.com/UdeS-GRO/LibRobUS/wiki/Fils-Grove)
+8. [FAQ](https://github.com/UdeS-GRO/LibRobus/wiki/FAQ)
