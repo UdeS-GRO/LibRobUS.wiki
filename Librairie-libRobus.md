@@ -12,6 +12,7 @@ Cette section présente les fonctions disponible dans la librarie LibRobus.
 * [Commandes de gestion des rappels de fonction](#commandes-de-gestion-des-rappels-de-fonction)
 * [Commandes pour module Bluetooth](#commandes-pour-module-bluetooth)
 * [Commande pour télécommande de télévision](#commandes-pour-télécommande-de-télévision)
+* [3e encodeur en quadrature](#3e-encodeur-en-quadrature)
 
 <br>
 
@@ -548,6 +549,39 @@ Note: renvoie 0 si aucune commande lue.
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |-----------|------------------|------|-------------|
-| Sortie | - | uint32_t | numero de commande|
+| Sortie | - | uint32_t | numéro de commande|
 
 <br>
+
+## 3e encodeur en quadrature
+
+Le connecteur Grove J16 (D2-D3) peut être configuré en un encodeur en quadrature bas débit grâce à la classe ` VexQuadEncoder `. Une fois les vecteurs d'interruptions initialisés, .getCount() lira le compte actuel tandis que .reset() initialisera le compteur à zéro.
+
+L'initialisation et l'utilisation du 3e compteur ressemble à ceci:
+
+```
+// librairies
+#include <LibRobus.h>
+
+// déclaration de la classe du 3e encodeur
+VexQuadEncoder vex;
+
+void setup()
+{
+  // initialisation de RobUS et du port sériel à 9600 Bauds
+  BoardInit();
+  // initialise J16/D2-D3 pour l'encodeur en quadrature Vex
+  vex.init(2,3);
+  attachInterrupt(vex.getPinInt(), []{vex.isr();}, FALLING);
+  // exemple de remise à zéro du compteur
+  vex.reset();
+}
+
+void loop()
+{
+  Serial.print("\r");
+  Serial.print(vex.getCount()); // .getCount() retourne un int32_t
+  Serial.print("   ");
+  delay(500);
+}
+```
