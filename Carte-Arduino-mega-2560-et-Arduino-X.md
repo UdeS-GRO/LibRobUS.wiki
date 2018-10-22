@@ -49,7 +49,7 @@ Cette section présente en détail la carte Arduino-X. Voici le schéma de la ca
 	
 ![j_19](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j19.png)
 
-2. Connecteurs pour entrées numériques : Chaque connecteur Grove numérique donne accès à deux ports numériques du Arduino en plus d’une alimentation 5V et une mise à la masse. Il est à noter que le port digital D2 et D3 peuvent être utilisés pour des interruptions. (https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/) Voici un exemple de schéma électrique d’un des connecteurs : 
+2. Connecteurs pour entrées numériques : Chaque connecteur Grove numérique donne accès à deux ports numériques du Arduino en plus d’une alimentation 5V et une mise à la masse. Il est à noter que les ports digitals D2 et D3 (J16) peuvent être utilisés pour des interruptions (https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/). D2 et D3 peuvent aussi être configurés en un encodeur en quadrature bas débit à l'aide de l'objet [VexQuadEncoder](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#3e-encodeur-en-quadrature). Voici un exemple de schéma électrique d’un des connecteurs : 
 
 ![j_16](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/connector_j16.png)
 
