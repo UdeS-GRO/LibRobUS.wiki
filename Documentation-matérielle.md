@@ -23,6 +23,7 @@ Capteurs :
 * [Senseur de position de machine à boule](#senseur-de-position-de-machine-à-boule)
 * [Lecteur RFID](#lecteur-rfid)
 * [IMU](#imu)
+* [Encodeur Vex](#encodeur-vex)
 
 Actionneurs : 
 * [Servomoteur](#servomoteur)
@@ -162,6 +163,10 @@ Un lecteur RFID, comme par exemple le [ID-12](https://www.robotshop.com/ca/fr/mo
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/IMU_9DOF.png" width="200"><br>
 
 Une [IMU (Inertial Measurement Unit)](https://www.robotshop.com/ca/fr/imu-2000-sec-16g-grove.html) permet de se situer dans l'espace. Ce senseur est un amalgame de plusieurs senseurs, d'où son nom. Il est composé au minimum d'accéléromètres sur les 3 axes ainsi que de gyroscopes sur 3 axes. Les modèles plus complets comportent entre autre des compas magnétiques sur les 3 axes.
+
+### Encodeur Vex
+
+[L'encodeur en quadrature de Vex](https://www.robotshop.com/ca/fr/encodeur-optique-axe-moteur-vex.html) permet de connaître la position angulaire d'un arbre de la même manière que les encodeurs de roues de Robus. Ce senseur offre cependant une résolution beaucoup moindre que les encodeurs de roues de RobUS. Pour le connecter sur le Arduino-X, vous devrez d'abord modifier ses connecteurs en un seul connecteur Grove. Ensuite vous pourrez utiliser la classe [VexQuadEncoder](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#3e-encodeur-en-quadrature) de LibRobUS.
 
 <br>
 
