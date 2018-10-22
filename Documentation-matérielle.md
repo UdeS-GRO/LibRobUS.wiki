@@ -31,7 +31,7 @@ Actionneurs :
 * [Piston électrique](#piston-électrique)
 * [Diode électroluminescente (DEL)](#diode-électroluminescente)
 * [Matrice de DEL](#matrice-de-del)
-* [Haut parleur](#haut-parleur)
+* [Haut-parleur](#haut-parleur)
 
 Interfaces:
 * [Lecteur mp3](#lecteur-mp3)
@@ -184,7 +184,7 @@ Pour utiliser un servomoteur, référez-vous à la section [Commandes de servomo
 
 ### Moteur DC
 
-Votre plateforme robotique utilise ce type de moteur pour se déplacer. Ces moteurs sont peu coûteux, fonctionnent en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Notez que le couple est proportionnel au courant. En inversant la polarité de la tension, on inverse le sens de rotation du moteur. Pour plus d'information référée vous à la section sur [Pont en H](https://github.com/UdeS-GRO/LibRobUS/wiki/Utilisation-de-ROBUS#pont-en-h). 
+Votre plateforme robotique utilise ce type de moteur pour se déplacer. Ces moteurs sont peu coûteux, fonctionnent en envoyant un courant continu qui provoque une rotation du rotor pour créer un mouvement ainsi qu'un couple. Notez que le couple est proportionnel au courant. En inversant la polarité de la tension, on inverse le sens de rotation du moteur. Pour plus d'informations, référez-vous à la section du [Pont en H](https://github.com/UdeS-GRO/LibRobUS/wiki/Utilisation-de-ROBUS#pont-en-h). 
 
 ### Piston électrique
 
@@ -198,7 +198,7 @@ La DEL (diode électroluminescente) est un semi-conducteur qui permet au courant
 
 Les matrices de DEL sont des tableaux de DEL qui permettent d’afficher des motifs grossiers en allumant certaines DEL et en laissant les autres éteintes. Leur utilisation est plutôt complexe car elle exige d’interfacer des transistors et de faire un balayage pour allumer une colonne une ligne à la fois.
 
-### Haut parleur
+### Haut-parleur
 
 Cet actionneur permet de générer des signaux sonores à partir de signaux électriques. Vous pouvez utiliser le petit amplificateur déjà disponible sur la carte RobUS et brancher seulement un haut-parleur sur ce connecteur. Vous pouvez aussi utiliser votre propre système d’amplification. Pour plus d'information sur la lecture de trame audio, référez-vous à la section [Lecteur mp3](#lecteur-mp3).
 
