@@ -77,7 +77,7 @@ Fonction qui initialise les variables pour un afficheur LCD I2C
 <br>
 
 #### void BluetoothInit()
-Fonction qui initialise les variables pour l'utilisation du module bluetooth
+Fonction qui initialise les variables pour l'utilisation d'un module bluetooth
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
