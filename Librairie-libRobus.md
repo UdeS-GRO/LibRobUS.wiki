@@ -69,7 +69,7 @@ Fonction qui initialise les variables pour utiliser les fonctions audio d'un mod
 <br>
 
 #### void DisplayInit()
-Fonction qui initialise les variables pour un afficheur LCD I2C et place le curseur à la position 0,0 (en haut à gauche de l'écran).
+Fonction qui initialise les variables pour un afficheur LCD I2C
 
 | Entrées  / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
