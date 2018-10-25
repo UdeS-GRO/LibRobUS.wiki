@@ -7,7 +7,9 @@ R: Si l’alimentation fait défaut (surcharge, piles à plat, court-circuit), v
  
 ### Q: Mon ROBUS ne s’allume plus, que se passe-t-il ?
 
-R: Il se peut que les batteries soient déchargées. Un bouton sur la batterie permet de visualiser le niveau de charge. Si la charge est basse (une barre ou moins), rechargez la batterie avec le chargeur qui vous a été fourni.
+R: Il se peut que les batteries soient déchargées. Un bouton sur la batterie permet de visualiser le niveau de charge. Si la charge est basse (une barre ou moins), rechargez la batterie avec le chargeur qui vous a été fourni.<br>
+<br>
+Une autre erreur courante est de brancher la batterie dans le connecteur rond du ArduinoMega à la place du connecteur de l'Arduino-X...
 
 ---
 <br>
@@ -18,3 +20,11 @@ R: Il est possible que votre ROBUS consomme trop de courant. Essayez de limiter 
 
 ---
 <br>
+
+### Q: L'entrée-sortie du Arduino que je tente d'utiliser ne fonctionne pas. Que se passe-t-il?
+
+Est-ce que l'entrée-sortie que vous avez choisi est disponible? Le Arduino-X s'approprie de nombreuses entrées-sorties du ArduinoMega. Consultez le [plan du Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf) pour savoir si vous pouvez utiliser cette ligne ou non.
+
+---
+<br>
+
