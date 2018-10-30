@@ -28,6 +28,12 @@ La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/A
 
 [LES PLANS SE TROUVENT ICI](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf).
 
+### Retirer le ArduinoMega du Arduino-X
+
+Pour retirer le ArduinoMega du Arduino-X, suivez la procédure dans le manuel d'assemblage de Robus.
+
+Jetez aussi un oeil à la [VIDÉO POUR RETIRER LE ARDUINOMEGA DU ARDUINO-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/video_enlever_arduinoX.mp4).
+
 ### Connecteur de type Grove
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/01-Connecteurs_Grove.jpg" width="300"><br>
