@@ -1,10 +1,18 @@
 Cette section décrit les caractéristiques de bases de la carte Arduino ainsi que de la carte Arduino X.
 
+* [Carte ArduinoMega 2560](#carte-arduino-mega-2560)
+* [Spécifications techniques du ArduinoMega](#spécifications-techniques-du-arduinomega)
+* [Utilisation](#utilisation)
+* [Carte Arduino-X](#carte-arduino-x)
+* [Retirer le ArduinoMega du Arduino-X](#retirer-le-arduinomega-du-arduino-x)
+* [Connecteur de type Grove](#connecteur-de-type-grove)
+* [Spécifications techniques du Arduino-X](#spécifications-techniques-du-arduino-x)
+
 ## Carte Arduino Mega 2560
 
 La carte Arduino Mega 2560 est une plateforme de développement "Open Source" pour le microcontrôleur ATmega2560. Cette carte est utilisée pour faire du prototypage de projets. Celle-ci est couramment utilisée pour rapidement faire des preuves de concept ou bien des projets nécessitant une interface de contrôle. 
 
-### Spécifications techniques
+### Spécifications techniques du ArduinoMega
 
 La carte comprend : 
 * 54 entrées/sorties numériques (dont 15 peuvent être utilisées comme des sorties PWM)
@@ -18,13 +26,13 @@ L'Arduino Mega 2560 fonctionne à l'interne à 5V. Il nécessite une tension d'e
 
 ### Utilisation
 
-Dans le cadre du projet de session de S1, vous utiliserez l'Arduino Mega 2560 comme carte de contrôle pour votre robot. 
+Dans le cadre du projet de session de S1, vous utiliserez l'ArduinoMega 2560 comme carte de contrôle pour votre robot.  Il sera enfiché dans la carte d'interface Arduino-X.
 
-## Carte Arduino X
+## Carte Arduino-X
 
 ![photoArduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Arduino-Xphysical.jpg)
 
-La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf) a été développée par l'université de Sherbrooke pour interfacer facilement la carte Arduino Mega 2560 avec vos projets.
+La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf) fut développée à l'université de Sherbrooke pour interfacer facilement un ArduinoMega 2560 avec vos projets. Le Arduino-X est une carte d'interface équipée de divers senseurs, périphériques et ports de communications.
 
 [LES PLANS SE TROUVENT ICI](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf).
 
@@ -43,7 +51,7 @@ Vous aurez besoin d'un [fil Grove, acheté ou fabriqué](https://github.com/UdeS
 
 <br>
 
-### Spécifications techniques
+### Spécifications techniques du Arduino-X
 
 Cette section présente en détail la carte Arduino-X. Voici le schéma de la carte avec la documentation associée.
 
