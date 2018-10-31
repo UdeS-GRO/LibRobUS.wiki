@@ -216,7 +216,7 @@ Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/SerialBluetoothmodule.jpg" width="200"><br>
 
-[L'interface série Bluetooth de Sunfounder](https://www.robotshop.com/ca/fr/module-emetteur-recepteur-bluetooth-40-elet114.html) permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance. Référez-vous aux [fonctions bluetooth](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-pour-module-bluetooth) de la librairie libRobus pour le contrôler.
+[L'interface série Bluetooth de Sunfounder](https://www.sunfounder.com/bluetooth-red.html) permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance. Référez-vous aux [fonctions bluetooth](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-pour-module-bluetooth) de la librairie libRobus pour le contrôler.
 
 ### Écran LCD Sunfounder
 
