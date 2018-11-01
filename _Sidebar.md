@@ -1,6 +1,6 @@
 1. [LibRobus wiki](https://github.com/UdeS-GRO/LibRobus/wiki)
-2. [Carte Arduino et Arduino X](https://github.com/UdeS-GRO/LibRobus/wiki/Carte-Arduino-mega-2560-et-Arduino-X)
-3. [Environnement de développement logiciel PlatformIO](https://github.com/UdeS-GRO/LibRobus/wiki/Environnement-de-d%C3%A9veloppement-logiciel-PlatformIO)
+2. [Carte Arduino et Arduino-X](https://github.com/UdeS-GRO/LibRobus/wiki/Carte-Arduino-mega-2560-et-Arduino-X)
+3. [Environnement de développement logiciel PlatformIO](https://github.com/UdeS-GRO/LibRobus/wiki/Environnement-de-développement-logiciel-PlatformIO)
 4. [Utilisation de ROBUS](https://github.com/UdeS-GRO/LibRobus/wiki/Utilisation-de-robus)
 5. [Documentation matérielle](https://github.com/UdeS-GRO/LibRobus/wiki/Documentation-matérielle)
 6. [Librairie libRobus](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus)
