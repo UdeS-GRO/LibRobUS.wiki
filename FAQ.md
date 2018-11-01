@@ -16,7 +16,9 @@ Une autre erreur courante est de brancher la batterie dans le connecteur rond du
 
 ### Q: Les batteries se vident très rapidement lorsque je mets mon ROBUS en marche. Qu’est-ce qui explique cette situation?
 
-R: Il est possible que votre ROBUS consomme trop de courant. Essayez de limiter le courant consommé en optimisant vos circuits électriques et limitant le nombre de moteurs utilisés. N’oubliez pas : V=RI ! Les dispositifs semi-conducteurs comme les DELs et les transistors ne limitent pas le courant : utilisez-les en série avec des résistances ! Si vous avez branché une batterie de plus de 12V, la grosse diode D2 sur le Arduino-X "force" la batterie à ne pas dépasser 12V. D2 siphonnera l'énergie de la batterie jusqu'à ce qu'elle ne dépasse plus 12V.
+R: Il est possible que votre ROBUS consomme trop de courant. Essayez de limiter le courant consommé en optimisant vos circuits électriques et limitant le nombre de moteurs utilisés. N’oubliez pas : V=RI ! Les dispositifs semi-conducteurs comme les DELs et les transistors ne limitent pas le courant : utilisez-les en série avec des résistances !<br>
+<br>
+Si vous avez branché une batterie de plus de 12V, la grosse diode D2 sur le Arduino-X "force" la batterie à ne pas dépasser 12V. D2 siphonnera l'énergie de la batterie jusqu'à ce qu'elle ne dépasse plus 12V.
 
 ---
 <br>
