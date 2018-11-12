@@ -5,6 +5,7 @@ Cette section présente les informations de base nécessaire pour contrôler son
 * [Moteurs](#moteurs)
 * [Pont en H](#pont-en-h)
 * [Signaux de contrôle PWM](#signaux-de-contrôle-pwm)
+* [Pulses de servomoteurs](#pulses-de-servomoteur)
 
 
 ## Déplacement
@@ -42,3 +43,16 @@ Tel que mentionné dans la section Pont en H, les moteurs utilisés sont des mot
 ![Pwm](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/pwm.png)
 
 Ces signaux de contrôle, envoyés aux ponts en H, permettent de mettre en marche les moteurs et de les arrêter relativement rapidement. Ainsi, on contrôle la puissance moyenne du moteur et donc sa vitesse. Une seconde sortie numérique permet de décider de la direction du pont en H.
+
+
+
+### Pulses de servomoteur
+
+Les servomoteurs d'avions et de voitures téléguidées sont des moteurs asservis en position et découplés.  Ils comportent leur propre contrôle en boucle fermée et leur propre réducteur mécanique. Ils n'ont besoin que d'une alimentation et d'un signal de contrôle. Ils se positionnent selon la longueur d'un pulse répétitif envoyé dans le fil jaune ou blanc.
+
+La période de chaque pulse est de 20 millisecondes et la longueur du pulse est de 1 à 2 millisecondes. La très grande différence de durée entre le pulse et la période permettait de multiplexer jusqu'à 8 signaux différents sur un seul canal RF. Un pulse répétitif de 1 milliseconde positionne le moteur à 90° et un pulse répétitif de 2 millisecondes positionne le moteur à 0°.
+
+![Pulseservomoteur](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Pulse_servomoteur.png)
+
+Vous pouvez aller au-delà de cette plage mais c'est à vos risques et périls. Les servomoteurs sont manufacturés pour respecter la norme 0°-90°.
+
