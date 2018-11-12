@@ -46,7 +46,7 @@ Ces signaux de contrôle, envoyés aux ponts en H, permettent de mettre en march
 
 
 
-### Pulses de servomoteur
+## Pulses de servomoteur
 
 Les servomoteurs d'avions et de voitures téléguidées sont des moteurs asservis en position et découplés.  Ils comportent leur propre contrôle en boucle fermée et leur propre réducteur mécanique. Ils n'ont besoin que d'une alimentation et d'un signal de contrôle. Ils se positionnent selon la longueur d'un pulse répétitif envoyé dans le fil jaune ou blanc.
 
