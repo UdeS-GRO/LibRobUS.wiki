@@ -222,6 +222,9 @@ Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p
 
 [L'interface série Bluetooth de Sunfounder](https://www.sunfounder.com/bluetooth-red.html) permet d'échanger de l'information par Bluetooth avec tout autre appareil communiquant également avec Bluetooth. Vous pouvez par exemple contrôler votre robot à distance. Référez-vous aux [fonctions bluetooth](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-pour-module-bluetooth) de la librairie libRobus pour le contrôler.
 
+[Wiki du module Bluetooth ELET114A](http://wiki.sunfounder.cc/index.php?title=ELET114A_Bluetooth_Module)<br>
+[Fiche technique ELET114A](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/ELET114A_Datasheet_v1.0.pdf)
+
 ### Écran LCD Sunfounder
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/LCDI2C.png" width="200"><br>
