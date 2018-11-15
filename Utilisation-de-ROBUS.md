@@ -63,3 +63,5 @@ La période de chaque pulse est de 20 millisecondes et la longueur du pulse est 
 
 Vous pouvez aller au-delà de cette plage mais c'est à vos risques et périls. Les servomoteurs sont manufacturés pour respecter la norme 0°-90°.
 
+RobUS comporte deux connecteurs à servomoteurs sur sa plaque d'interface en demi-lune. Une fois les servomoteurs connectés dessus et la tension Vservo ajustée (7.2 Volts), vous pouvez les contrôler à l'aide des [fonctions de servomoteurs](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus#commandes-de-servomoteurs).
+
