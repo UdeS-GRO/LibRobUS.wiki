@@ -1,5 +1,6 @@
-Cette section présente les informations de base nécessaire pour contrôler son robot avec la libraire LibRobus. Ceci est un guide générique qui utilise des fonctions de la librairie LibRobus qui sont présentées dans la section [Librarie libRobus](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus). Cette section est séparée dans les sous-sections suivantes : 
+Cette section présente quelques notions d'électroniques et mécaniques pour contrôler RobUS avec la libraire LibRobus. Ceci est un guide générique qui utilise des fonctions de la librairie LibRobus qui sont présentées dans la section [Librarie libRobus](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus). Cette section est séparée dans les sous-sections suivantes : 
 
+* [Base de RobUS](base-ronde)
 * [Déplacement](#déplacement)
 * [Asservissement](#asservissement)
 * [Moteurs](#moteurs)
@@ -7,6 +8,12 @@ Cette section présente les informations de base nécessaire pour contrôler son
 * [Signaux de contrôle PWM](#signaux-de-contrôle-pwm)
 * [Pulses de servomoteurs](#pulses-de-servomoteur)
 
+
+## Base ronde
+
+La base ronde transparente de RobUS comporte des trous sur toute sa périphérique. Ces trous permettent de fixer des espaceurs, braquettes et senseurs tout autour du robot sans avoir à percer de trous dans la plaque. Les trous sont dimensionnés pour des vis 6-32, comme celles utilisées majoritairement dans l'assemblage de RobUS.
+
+[Plans de la base de RobUS](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Plaque_ronde_2017.pdf)
 
 ## Déplacement
 
