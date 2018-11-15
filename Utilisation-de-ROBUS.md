@@ -1,6 +1,6 @@
 Cette section présente quelques notions d'électroniques et mécaniques pour contrôler RobUS avec la libraire LibRobus. Ceci est un guide générique qui utilise des fonctions de la librairie LibRobus qui sont présentées dans la section [Librarie libRobus](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus). Cette section est séparée dans les sous-sections suivantes : 
 
-* [Base de RobUS](base-ronde)
+* [Base de RobUS](#base-ronde)
 * [Déplacement](#déplacement)
 * [Asservissement](#asservissement)
 * [Moteurs](#moteurs)
