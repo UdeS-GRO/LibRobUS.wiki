@@ -5,6 +5,7 @@ Cette section présente les fonctions disponible dans la librarie LibRobus.
 * [Contrôle des moteurs](#contrôle-des-moteurs)
 * [Contrôle des encodeurs des moteurs](#contrôle-des-encodeurs-des-moteurs)
 * [Commandes audio](#commandes-audio)
+* [Normalisation audio](#normalisation-audio)
 * [Commandes sonar](#commandes-sonar)
 * [Commandes d'affichage sur LCD](#commandes-daffichage-sur-lcd)
 * [Commandes des périphériques sur l'Arduino-X et la carte d'interface](#commandes-des-périphériques-sur-larduino-x-et-la-carte-dinterface)
@@ -225,6 +226,16 @@ Fonction pour définir le volume de la lecture audio
 | Entrée | volume | float | Intensité du son [0.0, 1.0] |
 | Sortie | - | void | - |
 <br>
+
+### Normalisation audio
+
+[Ce script Matlab](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/code/formater_son_wav_mp4.zip) permet de normaliser vos fichiers sonores. Deux fichiers seront générés, l'un en WAV et l'autre en MP4. Vous devrez éditer le script en fonction de vos besoins.
+
+Les fichiers sonores à convertir doivent se trouver dans le même répertoire que le fichier Matlab.
+
+Pour plus de documentation sur les fonctions MATLAB, voir ce [LIEN](https://www.mathworks.com/help/matlab/ref/audioread.html)
+
+ATTENTION: vous devez décompresser le fichier .zip dans le même dossier où se trouve vos fichiers sonores.
 
 ## Commandes sonar
 
