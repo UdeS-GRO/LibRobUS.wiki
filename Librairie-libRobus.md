@@ -229,11 +229,11 @@ Fonction pour définir le volume de la lecture audio
 
 ### Normalisation audio
 
-[Ce script Matlab](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/code/formater_son_wav_mp4.zip) permet de normaliser vos fichiers sonores. Deux fichiers seront générés, l'un en WAV et l'autre en MP4. Vous devrez éditer le script en fonction de vos besoins.
+[Ce script Matlab](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/code/formater_son_wav_mp4.zip) permet de normaliser vos fichiers sonores. La normalisation permet d'ajuster les niveaux sonores de tous vos fichiers pour qu'ils soient similaires. Deux fichiers seront générés, l'un en WAV et l'autre en MP4. Vous devrez éditer le script en fonction de vos besoins.
 
 Les fichiers sonores à convertir doivent se trouver dans le même répertoire que le fichier Matlab.
 
-Pour plus de documentation sur les fonctions MATLAB, voir ce [LIEN](https://www.mathworks.com/help/matlab/ref/audioread.html)
+Pour plus de documentation sur les fonctions MATLAB, voir ce [LIEN](https://www.mathworks.com/help/matlab/ref/audioread.html).
 
 ATTENTION: vous devez décompresser le fichier .zip dans le même dossier où se trouve vos fichiers sonores.
 
