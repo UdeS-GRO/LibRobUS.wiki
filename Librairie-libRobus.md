@@ -106,6 +106,10 @@ Fonction pour contrôler la vitesse de rotation des deux moteurs DC du robot.
 
 Cette sous-section présente les fonctions qui permettent d'interagir avec les [encodeurs](https://github.com/UdeS-GRO/LibRobUS/wiki/Documentation-matérielle#encodeur) des moteurs DC de la plateforme robotique.
 
+Les moteurs actuels de Robus comportent un encodeur de 64 pulses par tour, suivi d'un réducteur de 50:1. On obtient donc 64 x 50 = **3200 pulses par tours**.
+
+Les roues de Robus font exactement **3.0 pouces de diamètres**.
+
 #### int32_t ENCODER_Read(uint8_t id)
 
 Fonction pour lire le nombre du compteur de pulses de l'encodeur
