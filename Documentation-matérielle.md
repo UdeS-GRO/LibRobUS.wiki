@@ -127,6 +127,16 @@ Les QTR-8A du département **ne doivent pas être modifiés**. Si vous connectez
 
 [Manuel de l'usager](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/QTR-8x.pdf) du QTR-8A.
 
+#### Suiveur de ligne Zumo de Pololu
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Reflectancesensor_zumo.jpg" width="400">
+
+Pour le pinout, vous devez vous référer à la fois au plan du capteur et à l'image ci-dessus. Le connecteur se trouve au bas de l'image (2x12 pins) et les broches utilisées sont encerclées en blanc. Les deux pins encadrées sont la masse. Le connecteur à l'extrême gauche du circuit détermine sur quelle pin (A4 ou #2) la fonction LED ON est connectée. Ce senseur nécessite 2 voltages différents pour fonctionner. Pour le 5V, utilisez le +5V disponible sur la carte en demi-lune de Robus. Pour le 7.45V, utilisez AVcc sur la carte en demi-lune de Robus et ajustez-le à 7.45V.
+
+**Très Important**: En regardant bien le plan, vous remarquerez qu'il y a des condensateurs (C1 à C6) là où il devrait y avoir des résistances de pull-up sur les photo-transistors. Pour que le senseurs fonctionne, vous devez ajouter vous-même (**sur BREADBOARD, ne pas souder sur le senseur!**) des résistances entre les sorties du senseur (A0, A2, A3, 4, 5 et 11) et le +5Vdc. Vous pouvez mettre des 100k Ohms. Vous pouvez aussi mettre d'autres valeurs, ce qui vous permettra de varier la sensibilité des détecteurs de ligne.
+
+[Schéma électrique](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Pololu_Reflectance_Array.pdf) du Suiveur de ligne Zumo.
+
 ### Senseur pyroélectrique
 
 Ce type de capteur est utilisé pour détecter des sources de chaleur en mouvement. Différent modèles requièrent différentes interfaces. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
