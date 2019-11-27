@@ -133,9 +133,19 @@ Les QTR-8A du département **ne doivent pas être modifiés**. Si vous connectez
 
 Pour le pinout, vous devez vous référer à la fois au plan du capteur et à l'image ci-dessus. Le connecteur se trouve au bas de l'image (2x12 pins) et les broches utilisées sont encerclées en blanc. Les deux pins encadrées sont la masse. Le connecteur à l'extrême gauche du circuit détermine sur quelle pin (A4 ou #2) la fonction LED ON est connectée. Ce senseur nécessite 2 voltages différents pour fonctionner. Pour le 5V, utilisez le +5V disponible sur la carte en demi-lune de Robus. Pour le 7.45V, utilisez AVcc sur la carte en demi-lune de Robus et ajustez-le à 7.45V.
 
-**Très Important**: En regardant bien le plan, vous remarquerez qu'il y a des condensateurs (C1 à C6) là où il devrait y avoir des résistances de pull-up sur les photo-transistors. Pour que le senseurs fonctionne, vous devez ajouter vous-même (**sur BREADBOARD, ne pas souder sur le senseur!**) des résistances entre les sorties du senseur (A0, A2, A3, 4, 5 et 11) et le +5Vdc. Vous pouvez mettre des 100k Ohms. Vous pouvez aussi mettre d'autres valeurs, ce qui vous permettra de varier la sensibilité des détecteurs de ligne.
-
 [Schéma électrique](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Pololu_Reflectance_Array.pdf) du Suiveur de ligne Zumo.
+
+**Très Important**: En regardant bien le plan, vous remarquerez qu'il y a des condensateurs (C1 à C6) là où il devrait y avoir des résistances de pull-up sur les photo-transistors. Pour que le senseur fonctionne, vous devez ajouter vous-même (**sur BREADBOARD, ne pas souder sur le senseur!**) des résistances entre les sorties du senseur (A0, A2, A3, 4, 5 et 11) et le +5Vdc. Vous pouvez mettre des 100k Ohms. Vous pouvez aussi mettre d'autres valeurs, ce qui vous permettra de varier la sensibilité des détecteurs de ligne.
+
+Vous pouvez voir ci-dessous trois façons d'interfacer votre capteur Zumo à votre Arduino:
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Reflectancesensor_Zumo_hookup.png" width="700">
+
+Le premier montage connecte un des opto-transistors du Zumo à une entrée numérique de votre Arduino. Vous ajustez la sensibilité en variant la valeur de la résistance de pullup.
+
+Le deuxième montage connecte un des opto-transistors du Zumo à une entrée analogique de votre Arduino. Vous pouvez ajuster la sensibilité de façon logicielle puisque vous lisez une tension au lieu d'un bit à 0 ou 1.
+
+Le troisième montage utilise un ampli opérationnel rail-to-rail monté en comparateur pour connecter un des opto-transistors du Zumo à une entrée numérique du Arduino. Vous pouvez ajuster la sensibilité à l'aide d'un potentiomètre. Un ampli op est utilisé à la place d'un vrai comparateur car la majorité des comparateurs comportent une sortie open collector, ce qui oblige de rajouter une pullup à la sortie du comparateur... Au contraire, un ampli op comporte une sortie totem-pole qui fournit une vraie tension en sortie. Vous pouvez permuter les entrées du comparateur si vous désirez inverser les niveaux logique à la sortie du comparateur. Vous pouvez aussi monter votre comparateur en bascule de schmitt pour réduire le bruit à la sortie du comparateur.
 
 ### Senseur pyroélectrique
 
