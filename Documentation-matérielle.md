@@ -139,7 +139,7 @@ Pour le pinout, vous devez vous référer à la fois au plan du capteur et à l'
 
 Vous pouvez voir ci-dessous trois façons d'interfacer votre capteur Zumo à votre Arduino:
 
-<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Reflectancesensor_Zumo_hookup.png" width="700">
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Reflectancesensor_zumo_hookup.png" width="700">
 
 Le premier montage connecte un des opto-transistors du Zumo à une entrée numérique de votre Arduino. Vous ajustez la sensibilité en variant la valeur de la résistance de pullup.
 
