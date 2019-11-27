@@ -147,6 +147,14 @@ Le deuxième montage connecte un des opto-transistors du Zumo à une entrée ana
 
 Le troisième montage utilise un ampli opérationnel rail-to-rail monté en comparateur pour connecter un des opto-transistors du Zumo à une entrée numérique du Arduino. Vous pouvez ajuster la sensibilité à l'aide d'un potentiomètre. Un ampli op est utilisé à la place d'un vrai comparateur car la majorité des comparateurs comportent une sortie open collector, ce qui oblige de rajouter une pullup à la sortie du comparateur... Au contraire, un ampli op comporte une sortie totem-pole qui fournit une vraie tension en sortie. Vous pouvez permuter les entrées du comparateur si vous désirez inverser les niveaux logique à la sortie du comparateur. Vous pouvez aussi monter votre comparateur en bascule de schmitt pour réduire le bruit à la sortie du comparateur.
 
+#### Suiveur de ligne Lynxmotion
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Linefollower_lynx.jpg" width="400"><br>
+
+[Manuel de l'usager](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Linefollower_lynx.pdf) du suiveur de ligne Lynxmotion.
+
+Si vous regardez l'image ci-dessus, vous verrez que le pinout des sorties est déjà identifié sur le circuit: +5 et G pour l'alimentation (5Vdc et GND), L pour left sensor, C pour center sensor et R pour right sensor.
+
 ### Senseur pyroélectrique
 
 Ce type de capteur est utilisé pour détecter des sources de chaleur en mouvement. Différent modèles requièrent différentes interfaces. Il est cependant très difficile à utiliser, car les sources de chaleur sont très nombreuses dans un environnement normal.
