@@ -57,7 +57,7 @@ BoardInit() effectue les opérations suivantes:
   * initialise le contrôle des sonars et
 * initialise Digital 37 pour le récepteur de télécommande infrarouge.
 
-**Note:** BoarInit() n'utilise pas la librairie Wire.h, la librairie I2C standard de Arduino. Si vous en avez de besoin pour un senseur/actionneur que vous désirez ajouter à votre projet, vous devrez l'ajouter vous-même et appeler Wire.Begin() dans setup().
+**Note:** BoardInit() n'utilise pas la librairie Wire.h, la librairie I2C standard de Arduino. Si vous en avez de besoin pour un senseur/actionneur que vous désirez ajouter à votre projet, vous devrez l'ajouter vous-même et appeler Wire.Begin() dans setup().
 
 <br>
 
