@@ -122,7 +122,7 @@ Fonction pour lire le nombre du compteur de pulses de l'encodeur
 
 #### int32_t ENCODER_ReadReset(uint8_t id)
 
-Fonction pour réinitialiser le compteur de pulses de l'encodeur
+Fonction qui lit le nombre du compteur de pulses de l'encodeur puis le remet à zéro
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |--------|----------|------|-------------|
@@ -132,7 +132,7 @@ Fonction pour réinitialiser le compteur de pulses de l'encodeur
 
 #### void ENCODER_Reset(uint8_t id)
 
-Fonction pour réinitialiser le compteur de pulses de l'encodeur après avoir lu la valeur de celui-ci
+Fonction pour remettre à zéro le compteur de pulses de l'encodeur
 
 | Entrées / Sorties | Nom du paramètre | Type | Description |
 |---------|---------|------|-------------|
