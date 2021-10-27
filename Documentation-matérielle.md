@@ -24,6 +24,7 @@ Capteurs :
 * [Lecteur RFID](#lecteur-rfid)
 * [IMU](#imu)
 * [Encodeur Vex](#encodeur-vex)
+* [Détecteur de sifflet](#detecteur-de-sifflet)
 
 Actionneurs : 
 * [Servomoteur](#servomoteur)
@@ -201,6 +202,41 @@ Une [IMU (Inertial Measurement Unit)](https://www.robotshop.com/ca/fr/imu-2000-s
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/VexEncoder.jpg" width="200"><br>
 
 [L'encodeur en quadrature de Vex](https://www.robotshop.com/ca/fr/encodeur-optique-axe-moteur-vex.html) permet de connaître la position angulaire d'un arbre de la même manière que les encodeurs de roues de Robus. Ce senseur offre cependant une résolution beaucoup moindre que les encodeurs de roues de RobUS. Pour le connecter sur le Arduino-X, vous devrez d'abord modifier ses connecteurs en un seul connecteur Grove. Ensuite vous pourrez utiliser la classe [VexQuadEncoder](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#3e-encodeur-en-quadrature) de LibRobUS.
+
+### Détecteur de sifflet
+
+Le détecteur de sifflet est un circuit électronique qui permet à votre robot de détecter un signal sonore de 5kHz. Vous devez assembler ce circuit.
+
+[Schéma électrique du détecteur de sifflet.](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Detecteur_sifflet.pdf)<br>
+[Note d'application SLOA093.](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/SLOA093.pdf)
+
+#### Explication du circuit
+
+#### Microphone et amplificateur LM386
+Le LM386 (U1) amplifie le signal à ses bornes provenant du microphone (MIC). Tel que vu dans la ficher technique du LM386, la sortie sera centrée sur 2,5 V, soit Vcc/2.
+
+#### Intégrateur de bruit ambiant (D1, R2, R9, C5)
+En DC, la diode D1 provoquera une chute de tension d’environ 0,7 V. Cela chargera le condensateur C5 à une valeur constante d’environ 1,8 V. Lorsqu’un signal sera amplifié par le LM386 (c.-à-d. le bruit ambiant de la salle), la tension du condensateur aura tendance à augmenter proportionnellement à la force du signal. Cela vous permettra de savoir le niveau de bruit ambiant.
+
+#### Filtre passe-bande à bande étroite
+Ce filtre servira à isoler le 5 kHz présent dans le bruit ambiant et de l’amplifier d’un facteur d’environ 8. Lorsque le sifflet se fera entendre, il sera lui aussi amplifié d’un facteur 8. Il atténuera cependant beaucoup les autres fréquences qu’on ne veut pas détecter. La broche 3 de U2A sera à une tension constante de 2,5 V, générée par l’amplificateur suiveur U2B et le diviseur de potentiel R4 et R5. 
+
+Le signal à la broche 1 de U2A produira un signal presque nul lorsqu’il n’y a pas de sifflet et une sinusoïde de fréquence 5 kHz lorsque le sifflet se fait entendre; l’amplitude est proportionnelle à la force du sifflet au micro.
+
+#### Intégrateur de signal 5 kHz (D2, R8, R10, C9)
+Ce signal fonctionne de la même manière que l’intégrateur de bruit ambiant. Cependant sa valeur DC sera proportionnelle à la force du sifflet seulement.
+
+#### Signaux utilisables par le Arduino-X
+"INTENSITE_5KHZ" est un signal anologique dont le voltage indique la présence et l'intensité du sifflet.<br>
+"BRUIT_AMBIANT" est un signal analogique dont le voltage indique l'intensité du bruit ambiant.
+
+#### Où est-ce que je les branche sur le Arduino-X?
+Consultez le [schématique du Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf) pour savoir quelles entrées du ArduinoMega sont disponibles. De base vous voudrez connecter vos deux signaux sur deux entrées analogiques du ArduinoMega.
+
+#### Modifications
+Même si ce circuit fonctionne sans modification, vous pouvez y ajouter vos propres modifications pour améliorer ses performances. Si vous modifiez le circuit, validez avant la première mise sous tension qu’aucune pièce du circuit ou de ROBUS ne puisse être endommagée (ex: tension trop élevée ou inversée).
+
+À l’aide des signaux données et du niveau de bruit ambiant, c’est à vous à décider la méthode de prise de décision pour la détection du sifflet. Vous pouvez ajouter des comparateurs sur votre plaquette de montage ou prendre des décisions purement logicielles via les entrées analogiques.
 
 <br>
 
