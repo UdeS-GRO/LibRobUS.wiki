@@ -24,7 +24,7 @@ Capteurs :
 * [Lecteur RFID](#lecteur-rfid)
 * [IMU](#imu)
 * [Encodeur Vex](#encodeur-vex)
-* [Détecteur de sifflet](#detecteur-de-sifflet)
+* [Détecteur de sifflet](#détecteur-de-sifflet)
 
 Actionneurs : 
 * [Servomoteur](#servomoteur)
