@@ -38,6 +38,7 @@ Interfaces:
 * [Lecteur mp3](#lecteur-mp3)
 * [Bluetooth](#bluetooth)
 * [Écran LCD 20x4 lignes I2C](#Écran-lcd-sunfounder)
+* [Convertisseur numérique à analogique](#convertisseur-numérique-à-analogique)
 
 ## Capteurs
 ### Encodeur
@@ -293,4 +294,8 @@ Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/LCDI2C.png" width="200"><br>
 
-Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD pour Arduino de Sunfounder](https://www.robotshop.com/ca/fr/blindage-afficheur-lcd-2004-33v-avec-retroeclairage.html) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux [fonctions LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. 
+Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD pour Arduino de Sunfounder](https://www.robotshop.com/ca/fr/blindage-afficheur-lcd-2004-33v-avec-retroeclairage.html) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux [fonctions LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran.
+
+### Convertisseur numérique à analogique
+
+Le convertisseur numérique à analogique (DAC) permet de convertir une valeur numérique en une tension analogique. Les DAC sont très utilisés en audio et autrefois ils servaient aussi à générer les signaux vidéo provenant des ordinateurs. Un DAC coûte généralement assez cher. Si vous désirez générer une tension analogique qui varie à faible fréquence à partir de votre Arduino, vous pouvez monter un DAC pour les pauvres: [un réseau de résistances en échelle R-2R (R-2R DAC ladder network)](https://www.tek.com/en/blog/tutorial-digital-analog-conversion-r-2r-dac).
