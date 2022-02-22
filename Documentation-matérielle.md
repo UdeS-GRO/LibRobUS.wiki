@@ -37,7 +37,7 @@ Actionneurs :
 Interfaces:
 * [Lecteur mp3](#lecteur-mp3)
 * [Bluetooth](#bluetooth)
-* [Écran LCD 20x4 lignes I2C](#Écran-lcd-sunfounder)
+* [Écran LCD 20x4 lignes I2C](#ecran-lcd-sunfounder)
 * [Convertisseur numérique à analogique](#convertisseur-numérique-à-analogique)
 
 ## Capteurs
@@ -290,7 +290,7 @@ Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p
 [Wiki du module Bluetooth ELET114A](http://wiki.sunfounder.cc/index.php?title=ELET114A_Bluetooth_Module)<br>
 [Fiche technique ELET114A](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/ELET114A_Datasheet_v1.0.pdf)
 
-### Écran LCD Sunfounder
+### Ecran LCD Sunfounder
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/LCDI2C.png" width="200"><br>
 
