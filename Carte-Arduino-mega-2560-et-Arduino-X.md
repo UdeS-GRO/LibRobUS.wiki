@@ -35,6 +35,7 @@ Dans le cadre du projet de session de S1, vous utiliserez l'ArduinoMega 2560 com
 La carte [Arduino-X](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf) fut développée à l'université de Sherbrooke pour interfacer facilement un ArduinoMega 2560 avec vos projets. Le Arduino-X est une carte d'interface équipée de divers senseurs, périphériques et ports de communications.
 
 [LES PLANS SE TROUVENT ICI](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf).
+[<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Plan_Arduino-X.png">](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/Arduino-X_v01.pdf).
 
 ### Retirer le ArduinoMega du Arduino-X
 
