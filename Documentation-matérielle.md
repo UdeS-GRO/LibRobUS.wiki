@@ -118,6 +118,14 @@ La librairie Github pour l'utiliser se trouve [ICI](https://github.com/Seeed-Stu
 
 Un suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détectent les contrastes sur le plancher. Grâce à ce capteur il est possible de suivre une ligne noire sur un plancher clair.
 
+#### Suiveur de ligne APP3GEGI et APP5GRO
+
+Voici le schéma des PCB. Vous devez souder les résistances et capteurs. Par la suite, vous pouvez lire les valeurs de sorties des capteurs à l'aide de trois entrées analogiques ou fabriquer une système de trois comparateurs qui permettront d'utiliser des entrées numériques. 
+
+
+
+Voir la documentation sur les pages des APP concernés.
+
 #### Suiveur de ligne QTR-8A de Pololu
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/QTR-8A_back.jpg" width="400"><br>
