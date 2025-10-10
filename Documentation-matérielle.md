@@ -67,6 +67,8 @@ Pour des informations supplémentaires, n’hésitez pas à consulter le site ht
 
 Votre plateforme robotique possède quatre pare-choc interrupteur (avant, arrière, droit et gauche). Ce sont des interrupteurs reliés à une source 5v et qui sont directement connectés dans un port digital de l'Arduino. Ces interrupteurs permettent de savoir si le robot est en contact avec un obstacle. Pour les utiliser, référez-vous à la section [Commandes des périphériques sur l'Arduino X](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-des-périphériques-sur-larduino-x).
 
+***
+
 ### Senseur de couleur
 
 Permet de déterminer la couleur d'une surface placée devant ce capteur. Il est à noter que le point focal du senseur n'est que de quelques millimètres et que la luminosité changeante affecte la couleur. Il faut donc bien contrôler l'éclairage de la surface mesurée.
@@ -124,7 +126,7 @@ Un suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détecten
 
 Voici le schéma des PCB. Vous devez souder les résistances et capteurs. Par la suite, vous pouvez lire les valeurs de sorties des capteurs à l'aide de trois entrées analogiques ou fabriquer une système de trois comparateurs qui permettront d'utiliser des entrées numériques. 
 
-<img width="1000" height="595" alt="PCB" src="https://github.com/user-attachments/assets/822d62e8-1953-4722-a0c6-0120520a77df" />
+<img width="500" height="300" alt="PCB" src="https://github.com/user-attachments/assets/822d62e8-1953-4722-a0c6-0120520a77df" />
 
 Voir la documentation sur les pages des APP concernés.
 
