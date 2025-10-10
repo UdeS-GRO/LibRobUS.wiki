@@ -114,6 +114,8 @@ Le [Grove - Senseur de couleur I2C V2](https://www.robotshop.com/ca/fr/capteur-c
 
 La librairie Github pour l'utiliser se trouve [ICI](https://github.com/Seeed-Studio/Grove_I2C_Color_Sensor_TCS3472).
 
+***
+
 ### Suiveur de ligne
 
 Un suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détectent les contrastes sur le plancher. Grâce à ce capteur il est possible de suivre une ligne noire sur un plancher clair.
@@ -122,7 +124,7 @@ Un suiveur de ligne est composé d'une rangée d'opto-réflecteurs qui détecten
 
 Voici le schéma des PCB. Vous devez souder les résistances et capteurs. Par la suite, vous pouvez lire les valeurs de sorties des capteurs à l'aide de trois entrées analogiques ou fabriquer une système de trois comparateurs qui permettront d'utiliser des entrées numériques. 
 
-
+<img width="1000" height="595" alt="PCB" src="https://github.com/user-attachments/assets/822d62e8-1953-4722-a0c6-0120520a77df" />
 
 Voir la documentation sur les pages des APP concernés.
 
