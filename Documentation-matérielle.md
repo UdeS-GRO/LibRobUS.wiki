@@ -130,6 +130,9 @@ Voici le schéma des PCB. Vous devez souder les résistances et capteurs. Par la
 
 Voir la documentation sur les pages des APP concernés.
 
+Fichier STL pour impression et SLDPART Solidworks
+[Support Suiveur Ligne.zip](https://github.com/user-attachments/files/22951391/Support.Suiveur.Ligne.zip)
+
 #### Suiveur de ligne QTR-8A de Pololu
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/QTR-8A_back.jpg" width="400"><br>
