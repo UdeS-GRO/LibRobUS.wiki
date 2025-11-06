@@ -37,6 +37,7 @@ Actionneurs :
 Interfaces:
 * [Lecteur mp3](#lecteur-mp3)
 * [Bluetooth](#bluetooth)
+* [Écran LCD](#ecran-lcd)
 * [Écran LCD 20x4 lignes I2C](#ecran-lcd-I2C)
 * [Clavier matriciel](#clavier-matriciel)
 * [Convertisseur numérique à analogique](#convertisseur-numérique-à-analogique)
@@ -306,11 +307,17 @@ Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p
 [Wiki du module Bluetooth ELET114A](http://wiki.sunfounder.cc/index.php?title=ELET114A_Bluetooth_Module)<br>
 [Fiche technique ELET114A](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/ELET114A_Datasheet_v1.0.pdf)
 
+### Ecran LCD
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/LCD16x2.jpg" width="200"><br>
+
+Cet écran LCD permet d'afficher des caractères alphanumériques. Il est contrôlé via une interface parallèle. Vous devez vous référer à la datasheet spécifique au modèle que vous avez en main pour son branchement, puis utiliser la librairie **Liquid Crystal** disponible dans l'Arduino IDE pour le contrôler.
+
 ### Ecran LCD I2C
 
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/LCDI2C.png" width="200"><br>
 
-Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD avec interface I2C](https://ca.robotshop.com/fr/products/blindage-module-afficheur-seriel-iic-i2c-twi-2004-20x4-pour-arduino-uno-mega2560) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux [fonctions LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. Notez que les LCD disponibles au département ne comportent pas d'interface I2C.
+Cet écran LCD permet d'afficher des caractères alphanumériques. [L'écran LCD avec interface I2C](https://ca.robotshop.com/fr/products/blindage-module-afficheur-seriel-iic-i2c-twi-2004-20x4-pour-arduino-uno-mega2560), qui peut afficher 20 caractères sur 4 lignes, est contrôlé via le bus I2C. Référez-vous aux [fonctions LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. Notez que les LCD disponibles au département ne comportent pas d'interface I2C.
 
 ### Clavier Matriciel
 
