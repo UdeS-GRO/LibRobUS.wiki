@@ -38,6 +38,7 @@ Interfaces:
 * [Lecteur mp3](#lecteur-mp3)
 * [Bluetooth](#bluetooth)
 * [Écran LCD 20x4 lignes I2C](#ecran-lcd-I2C)
+* [Clavier matriciel](#clavier-matriciel)
 * [Convertisseur numérique à analogique](#convertisseur-numérique-à-analogique)
 
 ## Capteurs
@@ -280,7 +281,7 @@ La DEL (diode électroluminescente) est un semi-conducteur qui permet au courant
 
 ### Matrice de DEL
 
-Les matrices de DEL sont des tableaux de DEL qui permettent d’afficher des motifs grossiers en allumant certaines DEL et en laissant les autres éteintes. Leur utilisation est plutôt complexe car elle exige d’interfacer des transistors et de faire un balayage pour allumer une colonne une ligne à la fois.
+Les matrices de DEL sont des tableaux de DEL qui permettent d’afficher des motifs grossiers en allumant certaines DEL et en laissant les autres éteintes. Leur utilisation est plutôt complexe car elle exige d’interfacer des transistors et de faire un balayage pour allumer une seule DEL à la fois.
 
 ### Haut-parleur
 
@@ -310,6 +311,12 @@ Le [module MP3 V2.0 de SEEEDSTUDIO](https://www.seeedstudio.com/Grove-MP3-v2-0-p
 <img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/LCDI2C.png" width="200"><br>
 
 Cet écran LCD permet d'afficher des caractères alphanumériques. Dans le cadre de votre projet, vous pouvez utiliser [l'écran LCD avec interface I2C](https://ca.robotshop.com/fr/products/blindage-module-afficheur-seriel-iic-i2c-twi-2004-20x4-pour-arduino-uno-mega2560) qui possède 20 caractères sur 4 lignes. Cet écran est contrôlé via le bus I2C. Référez-vous aux [fonctions LCD](https://github.com/UdeS-GRO/LibRobUS/wiki/Librairie-libRobus#commandes-daffichage-sur-lcd) de la librairie libRobus pour contrôler cet écran. Notez que les LCD disponibles au département ne comportent pas d'interface I2C.
+
+### Clavier Matriciel
+
+<img src="https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/Images/Clavier_Matriciel.jpg" width="200"><br>
+
+Ces petits claviers de style téléphone permettent de taper des nombres. Leur utilisation est plutôt complexe car elle exige d’interfacer des transistors et de faire un balayage pour mesurer une touche à la fois. Nous avons deux modèles au département: [celui-ci](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/clavier16.pdf) et [celui-là](https://github.com/UdeS-GRO/LibRobUS-docs/blob/master/pdf/ECO%20-%20ECO.1XXXX.06%20(clavier%203x4%20ou%204x4).pdf).
 
 ### Convertisseur numérique à analogique
 
